@@ -1,0 +1,4 @@
+# Example 4: verify, then commit. The commit only happens if nothing failed.
+shell --every pytest -q
+git commit chore: example commit -- Replace this message with the real reason for the change.
+confirm REPLACE_WITH_YOUR_KEY

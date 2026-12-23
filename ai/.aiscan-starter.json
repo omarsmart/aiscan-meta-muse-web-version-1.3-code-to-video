@@ -1,0 +1,17 @@
+{
+  "version": "0f4ebccb5820",
+  "seeded": [
+    "examples/01-scan-a-folder.aiscan",
+    "examples/02-create-and-patch.aiscan",
+    "examples/03-memory-and-tasks.aiscan",
+    "examples/04-run-checks-and-commit.aiscan",
+    "examples/README.md",
+    "examples/aiignore-presets.txt",
+    "skills/commit-messages.md",
+    "skills/debugging.md",
+    "skills/lsp-debugging.md",
+    "skills/refactor-safely.md",
+    "skills/safe-patching.md",
+    "skills/scoping-context.md"
+  ]
+}

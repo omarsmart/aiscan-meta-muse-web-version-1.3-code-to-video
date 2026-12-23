@@ -1,0 +1,100 @@
+{
+  "applied_appends": {},
+  "applied_patches": {
+    "e86798ee80c1bb319ced440614d4c6d54cb415cf": {
+      "path": "remotion.config.ts",
+      "reason": "WebGL backend that works on this machine",
+      "pair_count": 1,
+      "applied_at": "2026-12-23T23:45:58.147840+00:00"
+    },
+    "86476a1ca4764b6008fc4468eeb72aba8b565c24": {
+      "path": "src/Root.tsx",
+      "reason": "register StudioTasks composition",
+      "pair_count": 2,
+      "applied_at": "2026-12-23T23:45:58.151173+00:00"
+    }
+  },
+  "applied_overwrites": {},
+  "applied_shell": {},
+  "shell_history": [
+    {
+      "command": "ls node_modules >/dev/null 2>&1 && echo \"node_modules present\" || npm i --loglevel=error; mkdir -p out && npx remotion still src/index.ts Scene out/scene.png --frame=150 && ls -lh out && git status --short --branch",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 1,
+      "elapsed": 185.268,
+      "ran_at": "2026-12-23T23:39:51.864032+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-003951-863563-17343.log"
+    },
+    {
+      "command": "npx remotion still src/index.ts Scene out/scene-egl.png --frame=150 --gl=egl && echo EGL_OK || echo EGL_FAIL; npx remotion still src/index.ts Scene out/scene-swiftshader.png --frame=150 --gl=swiftshader && echo SWIFTSHADER_OK || echo SWIFTSHADER_FAIL; ls -lh out",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 15.701,
+      "ran_at": "2026-12-23T23:42:19.255970+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-004219-255096-19000.log"
+    },
+    {
+      "command": "echo DISPLAY=$DISPLAY; ls /dev/dri 2>&1; which google-chrome google-chrome-stable chromium chromium-browser brave-browser 2>/dev/null; for gl in angle angle-egl swangle; do echo \"== gpu $gl\"; npx remotion gpu --gl=$gl 2>&1 | grep -iE \"GL renderer|GL vendor|error\" | head -4; done; npx remotion still src/index.ts Scene out/scene-swangle.png --frame=150 --gl=swangle >/dev/null 2>&1 && echo SWANGLE_OK || echo SWANGLE_FAIL; npx remotion still src/index.ts Scene out/scene-angle-egl.png --frame=150 --gl=angle-egl >/dev/null 2>&1 && echo ANGLE_EGL_OK || echo ANGLE_EGL_FAIL; ls -lh out",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 34.047,
+      "ran_at": "2026-12-23T23:43:45.446486+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 -c \"from PIL import Image; [print(f, Image.open(f).convert('RGB').getextrema()) for f in ['out/scene-angle-egl.png','out/scene-swangle.png']]\"",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.878,
+      "ran_at": "2026-12-23T23:44:16.365296+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts StudioTasks out/tasks.png --frame=170 && echo TASKS_STILL_OK || echo TASKS_STILL_FAIL; npx tsc --noEmit && echo TSC_OK || echo TSC_FAIL; ls -lh out",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 22.782,
+      "ran_at": "2026-12-23T23:46:20.979238+00:00",
+      "full_output_path": null
+    }
+  ],
+  "acked_anchor_rot": [],
+  "pack_runs": 5,
+  "aiscan_runs": {
+    "hash": "d94f728949ca2187",
+    "count": 1,
+    "first_at": "2026-12-24T00:47:07",
+    "last_at": "2026-12-24T00:47:07"
+  },
+  "section_hashes": {
+    "prompts": "227db230",
+    "memory": "697b3424",
+    "git_head": "da39a3ee",
+    "file:README.md:full": "e21f5ee5",
+    "file:package.json:full": "8b5dc641",
+    "file:remotion.config.ts:full": "dd20cafb",
+    "file:src/Root.tsx:full": "f47d471f",
+    "file:src/helpers/get-media-metadata.ts:full": "a2cfd091",
+    "file:src/helpers/layout.ts:full": "28fdff03",
+    "file:src/helpers/rounded-rectangle.ts:full": "98e5a68f",
+    "file:src/index.ts:full": "957e481d",
+    "file:tsconfig.json:full": "7ea819d1",
+    "tasks": "9123ba37",
+    "file:ai/profiles/main/diagnostics/shell_every-20261224-003951-863563-17343.log:1-90": "7e662c10",
+    "file:src/Phone.tsx:full": "2eb566ef",
+    "file:src/RoundedBox.tsx:full": "f555b99b",
+    "file:src/Scene.tsx:full": "f676222d"
+  },
+  "section_last_shown": {
+    "prompts": 2,
+    "memory": 1,
+    "tasks": 5
+  },
+  "validators_notice_shown": true,
+  "last_usage_hash": "4852b701be31"
+}

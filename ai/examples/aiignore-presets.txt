@@ -1,0 +1,38 @@
+# Starting points for ai/.aiignore. Copy the block you need into ai/.aiignore.
+# Gitignore-like: `name/` matches a directory at any depth, `*.ext` a glob.
+
+# --- Node / web ---
+node_modules/
+dist/
+build/
+.next/
+coverage/
+*.min.js
+*.map
+package-lock.json
+yarn.lock
+
+# --- Python ---
+__pycache__/
+.venv/
+venv/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# --- PHP / Laravel ---
+vendor/
+storage/logs/
+bootstrap/cache/
+
+# --- Android / Java ---
+.gradle/
+build/
+*.apk
+*.aab
+
+# --- Generic ---
+*.log
+*.sqlite
+*.db
+*.lock

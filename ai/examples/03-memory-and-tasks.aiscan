@@ -1,0 +1,3 @@
+# Example 3: remember a decision and track work.
+mem add [decision] [auth] Use short-lived tokens -- Access tokens last 15 minutes; refresh tokens rotate on every use.
+task add [pri:2] Add token rotation tests -- Cover expiry and reuse of an old refresh token.

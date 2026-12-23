@@ -1,0 +1,15 @@
+# ai/memories/active-mem.txt
+#
+# Lists which memory files (in ai/memories/) the pack loads, in order.
+# Comma-separated and/or one-per-line. `#` starts a comment.
+#
+# Example:
+#   main, cbt, hostel
+#
+# If this file is missing or empty, EVERY *.jsonl in ai/memories/
+# is loaded (alphabetical order). Missing names are skipped with a warning.
+#
+# Tag an entry to a specific store with the [in:<name>] bracket:
+#   mem add [in:cbt] [fact] [cbt] [imp:3] Title -- Body
+
+main

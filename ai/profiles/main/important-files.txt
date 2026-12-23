@@ -1,0 +1,4 @@
+# ai/important-files.txt — free-form notes about critical files
+#
+# These notes are embedded in every AI context pack, alongside the
+# full contents of every path listed in ai/.important-files.

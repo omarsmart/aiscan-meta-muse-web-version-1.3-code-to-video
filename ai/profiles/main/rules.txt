@@ -1,0 +1,7 @@
+
+# ai/rules.txt — legacy rules file
+#
+# This file is auto-appended to the RULES section of the pack IF PRESENT.
+# New projects should use ai/rules/*.md instead — files in that directory
+# are auto-loaded and concatenated in order (project.md, agent.md, then
+# alphabetical). This legacy file is kept for backwards compatibility.

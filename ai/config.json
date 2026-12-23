@@ -1,0 +1,231 @@
+{
+  "_comment": "aiscan settings for ALL profiles. A profile's own config.json overrides these keys. Keys starting with _ are ignored. Meaning of each key is under _help.",
+  "auto": false,
+  "scope_missing_abort": 5,
+  "rules": {
+    "every": 0,
+    "general": true
+  },
+  "always": {
+    "mem": {
+      "count": 0,
+      "every": 1
+    },
+    "files": []
+  },
+  "prompts": {
+    "show_last": 3,
+    "ask_ai": true,
+    "every": 0
+  },
+  "pack": {
+    "mode": "lean",
+    "delta": true,
+    "file_delta": true,
+    "slice_delta": false,
+    "preset": "",
+    "jit_reminders": true
+  },
+  "files": {
+    "every": 5,
+    "outline_gate": true,
+    "outline_gate_tokens": 3000
+  },
+  "budget": {
+    "memory": 600,
+    "memory_index": 200,
+    "grep": 0,
+    "files": 0,
+    "file": 0,
+    "memory_query": 0,
+    "symbols": 4000,
+    "default": 0,
+    "shell": 1500
+  },
+  "tree": {
+    "mode": "auto"
+  },
+  "memory": {
+    "pinned_limit": 8,
+    "pack_limit": 25,
+    "index_limit": 40,
+    "every": 5,
+    "auto_unpin_old_handovers": true
+  },
+  "tasks": {
+    "every": 5
+  },
+  "reviews": {
+    "every": 5
+  },
+  "skills": {
+    "every": 5,
+    "index": false
+  },
+  "specs": {
+    "pointers": false,
+    "auto_load": false
+  },
+  "build_steps": {
+    "auto_load": false
+  },
+  "important": {
+    "auto_load": false
+  },
+  "usage": {
+    "short": true,
+    "every": 0
+  },
+  "project": {
+    "guide": "short"
+  },
+  "review": {
+    "guide": "short",
+    "enabled": true,
+    "auto_create": "on-commit",
+    "auto_max_unreviewed": 8,
+    "allow_human_override": true,
+    "max_diff_bytes": 60000,
+    "skill": {
+      "reviewer": "review-start",
+      "fixer": "review-fix"
+    }
+  },
+  "verify": {
+    "enabled": false,
+    "quick": "",
+    "full": "",
+    "timeout": 300,
+    "max_lines": 300,
+    "block_commit": true
+  },
+  "symbol_index": {
+    "max_files": 2000,
+    "defs_per_file": 0,
+    "describe_limit": 25
+  },
+  "outline": {
+    "max_files": 200
+  },
+  "lsp": {
+    "max_results": 100
+  },
+  "git": {
+    "status_limit": 100,
+    "diff_limit": 100,
+    "commit_limit": 15,
+    "timeout": 30,
+    "sync_timeout": 120,
+    "fetch_timeout": 30,
+    "fetch_cooldown": 60
+  },
+  "bridge": {
+    "allow_run": false
+  },
+  "automation": {
+    "enabled": false,
+    "history_pct": 25,
+    "context_window": 0
+  },
+  "shell": {
+    "max_lines": 400
+  },
+  "grep": {
+    "max_lines": 1000
+  },
+  "parallel": {
+    "workers": 4,
+    "gate1": true,
+    "pack": true,
+    "lsp": true
+  },
+  "gate1": {
+    "cache": true,
+    "cache_max": 500
+  },
+  "_help": {
+    "auto": "true = skip .aiscan-key / confirm checking (never settable from .aiscan)",
+    "scope_missing_abort": "abort the run when this many scope paths do not exist; 0 = off",
+    "rules.every": "send the full rules every N packs (0 = off/no auto-load, 1 = every pack, N = every N packs)",
+    "rules.general": "include ai/rules/*.md (rules shared by every profile)",
+    "always.mem.count": "always show the top N non-pinned memories with bodies; 0 = off",
+    "always.mem.every": "...every N packs",
+    "always.files": "list of \"path:always\", \"path:off\" or \"path:N\" (every N packs); profile entries are added after these",
+    "prompts.show_last": "how many logged user prompts to show in the pack",
+    "prompts.ask_ai": "tell the AI to log each user request with `userprompt`",
+    "prompts.every": "repeat unchanged user prompt log every N packs (0 = only on change).",
+    "tasks.every": "repeat unchanged open-task list every N packs (changes always emit immediately).",
+    "reviews.every": "repeat unchanged reviews list every N packs (0 = on change only).",
+    "review.enabled": "true = closed-loop review harness: open reviews are re-injected into every pack as an obligation block and every mutation requires the acting AI's self-declared model name.",
+    "review.auto_create": "on-commit (default) = a successful git commit creates one review (idempotent by sha), or links to a review already claimed by a fixer. off = create reviews manually with `review open`.",
+    "review.auto_max_unreviewed": "8 (default) = on-commit auto-review creation is deferred once this many auto-created reviews are still unreviewed (0 = unlimited). Stops one unreviewed review stacking per commit.",
+    "review.allow_human_override": "true (default) = Studio may force a status transition past the evidence gates; the event is recorded as human and the review is flagged so stats never confuse it with AI attestation. Identity fields stay AI-only regardless. Edit ai/config.json by hand.",
+    "review.max_diff_bytes": "cap on the unified diff embedded in a reviewer brief (default 60000). Larger diffs are truncated with an explicit marker plus a paste-ready scan block.",
+    "review.skill.reviewer": "skill name injected into the reviewer brief (default review-start). Override per profile with ai/profiles/<p>/skills/<name>.md.",
+    "review.skill.fixer": "skill name injected into the fixer brief (default review-fix).",
+    "pack.mode": "pack density preset: lean (default, minimal boilerplate), standard (compact with context), full (verbose legacy pack).",
+    "pack.delta": "true (default) = collapse unchanged cadence sections to 1-line sha stubs on continuing runs.",
+    "pack.file_delta": "true = collapse unchanged file/slice blocks to sha stubs on continuing runs (seeded true for new projects; runtime default false for existing/no-config projects; first-seen and changed files render full; on-demand and full mode bypass).",
+    "pack.slice_delta": "true = explicit slices may also stub when the whole-file sha is unchanged (default false; agent preset always verbatim).",
+    "files.every": "repeat full file blocks every N packs when pack.file_delta is on (default 5; 0 = on change only).",
+    "files.outline_gate": "true (default) = first-seen bare files over files.outline_gate_tokens render as outline in lean/standard; explicit slice, full mode, on-demand, cadence-due, and changed files bypass.",
+    "files.outline_gate_tokens": "bare-file body token threshold for outline gate (default 3000; 0 = off; capped by budget.file when set).",
+    "pack.preset": "optional task preset (commit, patch, debug, handover, agent, status; blank = none). Agent is the lean automation preset: unchanged sections stub on hash, changed sections reappear, explicit load expands. Status is a minimal pack: STATE PULSE + tasks + compact git (works on fresh projects).",
+    "pack.jit_reminders": "true (default) = inject 1-line just-in-time reminders matching directives in .aiscan.",
+    "budget.memory": "max tokens for PROJECT MEMORY (0 = default byte cap).",
+    "budget.memory_index": "max tokens for MEMORY INDEX (0 = use memory.index_limit).",
+    "budget.grep": "max tokens for GREP RESULTS (0 = unlimited).",
+    "budget.files": "max tokens for FILE CONTENTS total across all rendered files (0 = unlimited; on-demand loads bypass).",
+    "budget.file": "max tokens per rendered file chunk (0 = unlimited; on-demand loads bypass).",
+    "budget.memory_query": "max tokens for MEMORY QUERY RESULTS (0 = unlimited; load memory expands).",
+    "budget.symbols": "max tokens for SYMBOL INDEX (default 4000; 0 = unlimited; scoped files first, breadth-first FQNs, omitted count shown; outline <path> for exact FQNs).",
+    "budget.default": "fallback max tokens per non-file section (0 = unlimited; load <section> expands).",
+    "tree.mode": "when to embed project tree: auto (default: only on --scan-all or --tree), always (any non-empty scope), off.",
+    "memory.pinned_limit": "max pinned memories kept/shown with full bodies (default 8; 0 = unlimited).",
+    "memory.pack_limit": "default number of memories rendered in PROJECT MEMORY (default 25).",
+    "memory.index_limit": "max title-only entries rendered in MEMORY INDEX (default 40; 0 = hide index).",
+    "memory.every": "repeat unchanged PROJECT MEMORY / MEMORY INDEX every N packs (default 5; 0 = on change only).",
+    "memory.auto_unpin_old_handovers": "true (default) = automatically unpin prior handover entries when a new pinned handover is saved.",
+    "skills.index": "include the skills index in the pack (default false; load on demand or schedule individual skills)",
+    "skills.every": "repeat unchanged SKILLS INDEX every N packs (default 5; 0 = on change only).",
+    "specs.pointers": "include the specs reference pointer list in the pack (default false; load on demand)",
+    "specs.auto_load": "auto-load specs named in ai/specs/auto-load.txt (default false; schedule via always.files instead)",
+    "build_steps.auto_load": "auto-load build-steps.txt into every pack (default false; schedule via always.files or load on demand)",
+    "important.auto_load": "auto-load .important-files / important-files.txt (default false; schedule via always.files or load on demand)",
+    "usage.short": "select compact usage guide (ai/guides/usage-short.md) instead of usage-full.md when usage guide is requested/scheduled.",
+    "usage.every": "send usage guide every N packs (0 = off/no auto-load default, 1 = every pack, N = every N packs; or schedule guide files via `always`).",
+    "project.guide": "usage guide embedded into `--project start|continue` prompts: short (default) | full | off.",
+    "review.guide": "usage guide embedded into reviewer/fixer briefs (`--project review|fixer` and Studio copy): short (default) | full | off.",
+    "verify.enabled": "true = auto-run verify.quick after file/patch directives and verify.full before every git commit; either failure blocks the commit (when verify.block_commit is true). false = only show detected commands in the pack header (no auto-run). Run `aiscan --verify-templates` for ready-to-paste recipes.",
+    "verify.quick": "command (or list of commands run in parallel) after file/patch directives complete. Use {files} for all written paths (e.g. `jest --findRelatedTests {files}`) or {test_files} for written test files only. Blank = auto-detect from project markers.",
+    "verify.full": "command (or list of commands run in parallel) immediately before a git commit. Failure blocks the commit unless verify.block_commit is false (e.g. [\"npx tsc --noEmit\", \"npx jest\"]). Blank = auto-detect.",
+    "verify.timeout": "per-command timeout in seconds (default 300). Either quick or full is killed and counted as failed after this long.",
+    "verify.max_lines": "max output lines kept when a verify command fails (default 300, head + tail; 0 = unlimited). Settable via `config set verify.max_lines 0`.",
+    "verify.block_commit": "true (default) = failed quick/full verify blocks git commit. false = run and report verify failures without blocking commits (useful when a repo has pre-existing baseline failures; edit ai/config.json directly).",
+    "symbol_index.max_files": "max files indexed in SYMBOL INDEX (default 2000; 0 = unlimited).",
+    "symbol_index.defs_per_file": "max symbol definitions per file in SYMBOL INDEX (default 0 = unlimited).",
+    "symbol_index.describe_limit": "max symbol names listed in file Summary header (default 25; 0 = unlimited).",
+    "outline.max_files": "max files expanded by an `outline` directive (default 200; 0 = unlimited).",
+    "lsp.max_results": "max locations shown per LSP refs/callers/diagnostics result (default 100; 0 = unlimited).",
+    "git.status_limit": "max changed paths shown in GIT STATE (default 100; 0 = unlimited).",
+    "git.diff_limit": "max files shown in GIT STATE diff --stat (default 100; 0 = unlimited).",
+    "git.commit_limit": "recent commits shown in GIT STATE (default 15; 0 = unlimited).",
+    "git.timeout": "timeout in seconds for local Studio git commands (default 30, range 5..600).",
+    "git.sync_timeout": "timeout in seconds for Studio git pull/push (default 120, range 10..600).",
+    "git.fetch_timeout": "timeout in seconds for Studio git fetch remote checks (default 30, range 5..300).",
+    "git.fetch_cooldown": "minimum seconds between automatic git fetches on /api/git/status (default 60; 0 disables auto-fetch; manual ?fetch=1 still works).",
+    "bridge.allow_run": "true = allow the Web AI Companion userscript to run .aiscan replies via POST /bridge/run with a separate run token (default false). SECURITY: this grants remote code execution on this machine to anyone holding the run token. Enable only on trusted machines, keep the token in the userscript manager's private storage, never share it. Edit ai/config.json by hand (not settable from .aiscan).",
+    "automation.enabled": "true = allow aiscan automation provider calls for this project (default false). SECURITY: provider replies can drive .aiscan runs in later phases; API keys stay in env or outside-repo settings, never in ai/config.json. Edit ai/config.json by hand (not settable from .aiscan).",
+    "automation.history_pct": "automation conversation history budget as a percent of the model context window (default 25, range 1..80). System prompt, current pack, and a response reserve are subtracted first; history shrinks before the pack ever does.",
+    "automation.context_window": "automation model context window in tokens (default 0 = use the provider catalog context length when available, else a 32000 fallback). Set this when the provider does not publish a context length.",
+    "shell.max_lines": "max output lines retained per shell stream (default 400, head + tail; 0 = unlimited).",
+    "budget.shell": "max tokens retained per shell stream (default 1500, head + preserved failure lines + tail; repeated/similar consecutive lines collapse; 0 = unlimited).",
+    "grep.max_lines": "max output lines retained per grep directive (default 1000; 0 = unlimited).",
+    "parallel.workers": "max worker threads for parallel stages (default 4, range 1..32; 1 forces sequential execution).",
+    "parallel.gate1": "true (default) = run Gate 1 preflight checks in parallel and reuse cached results on apply.",
+    "parallel.pack": "true (default) = run read-only git/pack assembly stages in parallel.",
+    "parallel.lsp": "true (default) = run independent language LSP pre-resolution and diagnostics in parallel.",
+    "gate1.cache": "true (default) = persist passing (ok=True) Gate 1 syntax check hashes across runs in ai/.aiscan_gate1_cache.json (hashes only, never source text).",
+    "gate1.cache_max": "max entries retained in the cross-run Gate 1 hash cache (default 500, LRU eviction; 0 = unlimited)."
+  }
+}

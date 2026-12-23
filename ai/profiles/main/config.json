@@ -1,0 +1,10 @@
+{
+  "_comment": "Overrides ai/config.json for this profile only. List just the keys you want to change; see _help in ai/config.json.",
+  "bridge": {
+    "allow_run": true
+  },
+  "automation": {
+    "enabled": true,
+    "context_window": 1000000
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "_comment": "aiscan Gate 1 write validators. Every shipped language is listed below as a real top-level key with its full spec, exactly like ai/config.json. The runtime re-reads this file on every run, so edits take effect immediately. To override the shipped default, edit any field. To disable a language for this project, set its enabled: false. To add a language, copy the shape below under a new top-level key. Keys starting with underscore are docs and never loaded.",
+
+  "_recipes": {
+    "add_new_language": "STEP 1: pick a name (lowercase, e.g. zig). STEP 2: copy the entire _example_zig object below. STEP 3: paste it into this file under a new top-level key with that name. STEP 4: set extensions to your language file extensions with the dot. STEP 5: set command to the argv of a tool that reads source on stdin and exits 0 for valid syntax. STEP 6: set requires to the executable name so aiscan can check if it is installed. STEP 7: save. The next aiscan run picks it up automatically; the next write to a .zig file runs zig ast-check and rejects if it fails.",
+    "disable_a_shipped_language": "Add a top-level key with enabled false. Example: php: {enabled: false}. This disables PHP validation for THIS PROJECT only; other projects are unaffected.",
+    "override_a_shipped_command": "Add only the field you want to change under the language key. Everything else stays from the shipped default. Example: typescript: {command: [npx, tsc, --noEmit]} changes only the command and keeps the extensions and timeout.",
+    "verify_before_saving": "Run which <name> for the requires field to confirm the tool is installed. If requires is not on PATH, aiscan silently skips this validator and writes go through unvalidated."
+  },
+
+  "_example_zig": {
+    "extensions": [".zig", ".zon"],
+    "command": ["zig", "ast-check"],
+    "requires": "zig",
+    "timeout": 10,
+    "enabled": true
+  },
+
+  "_example_generic": {
+    "extensions": [".REPLACE_EXT1", ".REPLACE_EXT2"],
+    "command": ["REPLACE_WITH_TOOL_NAME", "REPLACE_WITH_CHECK_ARGS"],
+    "requires": "REPLACE_WITH_EXECUTABLE_NAME",
+    "timeout": 10,
+    "enabled": true
+  },
+
+  "_field_reference": {
+    "extensions": "REQUIRED. Array of strings, each starting with a dot. Determines which writes get validated by this entry. Example: [.zig, .zon].",
+    "command": "REQUIRED for subprocess validators. Array of strings -- executable plus args. aiscan pipes file content to stdin. Exit 0 means valid; non-zero refuses the write with the tool stderr inline. Omit only for in-process validators (python, json, toml, xml are always built in and do not need an entry here).",
+    "requires": "OPTIONAL but recommended. Single string, executable name. aiscan calls which on it; if missing, this validator is silently skipped (writes proceed unvalidated). Omit only if the tool is guaranteed to be present.",
+    "timeout": "OPTIONAL. Integer seconds. Kill the command after this long, counted as failed. Default 5. Increase for slow compilers (rustc needs 30+).",
+    "enabled": "OPTIONAL. Boolean. Default true. Set false to disable this entry for the current project.",
+    "tier": "OPTIONAL, informational. a = in-process (fast), b = subprocess (default), c = slow opt-in. Does NOT control whether this validator runs -- enabled does. Safe to remove or ignore."
+  },
+
+  "_common_mistakes": {
+    "extension_without_dot": "extensions entries MUST start with a dot: .zig not zig.",
+    "typo_in_requires": "if requires names an executable that is not installed, aiscan silently skips the validator -- writes go through unvalidated for that extension. Verify with: which <name>",
+    "forgetting_command": "for a custom language with no shipped default, missing command means nothing validates. Every custom subprocess language needs a command.",
+    "wrong_key_name": "keys starting with an underscore are documentation only and never loaded. Name your language key something real (zig, not _zig)."
+  },
+
+  "python": {
+    "extensions": [".py", ".pyw"],
+    "python_callable": "compile_python",
+    "enabled": true,
+    "tier": "a"
+  },
+  "json": {
+    "extensions": [".json"],
+    "python_callable": "json_loads",
+    "enabled": true,
+    "tier": "a"
+  },
+  "toml": {
+    "extensions": [".toml"],
+    "python_callable": "toml_loads",
+    "enabled": true,
+    "tier": "a"
+  },
+  "xml": {
+    "extensions": [".xml"],
+    "python_callable": "xml_parse",
+    "enabled": true,
+    "tier": "a"
+  },
+  "bash": {
+    "extensions": [".sh", ".bash"],
+    "command": ["bash", "-n"],
+    "requires": "bash",
+    "timeout": 3,
+    "enabled": true,
+    "tier": "b"
+  },
+  "zsh": {
+    "extensions": [".zsh"],
+    "command": ["zsh", "-n"],
+    "requires": "zsh",
+    "timeout": 3,
+    "enabled": true,
+    "tier": "b"
+  },
+  "lua": {
+    "extensions": [".lua"],
+    "command": ["luac", "-p", "-"],
+    "requires": "luac",
+    "timeout": 3,
+    "enabled": true,
+    "tier": "b"
+  },
+  "javascript": {
+    "extensions": [".js", ".cjs"],
+    "command": ["npx", "esbuild", "--loader=js", "--log-level=error"],
+    "requires": "npx",
+    "timeout": 30,
+    "enabled": true,
+    "tier": "b"
+  },
+  "esm": {
+    "extensions": [".mjs"],
+    "command": ["node", "--check", "--input-type=module"],
+    "requires": "node",
+    "timeout": 30,
+    "enabled": true,
+    "tier": "b"
+  },
+  "typescript": {
+    "extensions": [".ts"],
+    "command": ["npx", "esbuild", "--loader=ts", "--log-level=error"],
+    "requires": "npx",
+    "timeout": 60,
+    "enabled": true,
+    "tier": "b"
+  },
+  "tsx": {
+    "extensions": [".tsx"],
+    "command": ["npx", "esbuild", "--loader=tsx", "--log-level=error"],
+    "requires": "npx",
+    "timeout": 60,
+    "enabled": true,
+    "tier": "b"
+  },
+  "jsx": {
+    "extensions": [".jsx"],
+    "command": ["npx", "esbuild", "--loader=jsx", "--log-level=error"],
+    "requires": "npx",
+    "timeout": 60,
+    "enabled": true,
+    "tier": "b"
+  },
+  "php": {
+    "extensions": [".php"],
+    "command": ["php", "-l"],
+    "requires": "php",
+    "timeout": 5,
+    "enabled": true,
+    "tier": "b"
+  },
+  "ruby": {
+    "extensions": [".rb"],
+    "command": ["ruby", "-c"],
+    "requires": "ruby",
+    "timeout": 5,
+    "enabled": true,
+    "tier": "b"
+  },
+  "perl": {
+    "extensions": [".pl", ".pm"],
+    "command": ["perl", "-c"],
+    "requires": "perl",
+    "timeout": 5,
+    "enabled": true,
+    "tier": "b"
+  },
+  "go": {
+    "extensions": [".go"],
+    "command": ["gofmt", "-e"],
+    "requires": "gofmt",
+    "timeout": 5,
+    "enabled": true,
+    "tier": "b"
+  },
+  "c": {
+    "extensions": [".c", ".h"],
+    "command": ["gcc", "-fsyntax-only", "-x", "c", "-"],
+    "requires": "gcc",
+    "timeout": 10,
+    "enabled": true,
+    "tier": "b"
+  },
+  "cpp": {
+    "extensions": [".cpp", ".cc", ".cxx", ".hpp", ".hxx"],
+    "command": ["g++", "-fsyntax-only", "-x", "c++", "-"],
+    "requires": "g++",
+    "timeout": 10,
+    "enabled": true,
+    "tier": "b"
+  },
+  "objc": {
+    "extensions": [".m"],
+    "command": ["clang", "-fsyntax-only", "-x", "objective-c", "-"],
+    "requires": "clang",
+    "timeout": 10,
+    "enabled": true,
+    "tier": "b"
+  },
+  "swift": {
+    "extensions": [".swift"],
+    "command": ["swiftc", "-parse", "-"],
+    "requires": "swiftc",
+    "timeout": 15,
+    "enabled": true,
+    "tier": "b"
+  },
+  "dart": {
+    "extensions": [".dart"],
+    "command": ["dart", "analyze", "--no-fatal-warnings", "-"],
+    "requires": "dart",
+    "timeout": 15,
+    "enabled": true,
+    "tier": "b"
+  },
+  "rust": {
+    "extensions": [".rs"],
+    "command": ["rustc", "--emit=metadata", "--crate-type=lib", "-o", "/dev/null"],
+    "requires": "rustc",
+    "timeout": 30,
+    "enabled": false,
+    "tier": "c"
+  },
+  "java": {
+    "extensions": [".java"],
+    "command": ["javac", "-d", "/tmp", "-"],
+    "requires": "javac",
+    "timeout": 30,
+    "enabled": false,
+    "tier": "c"
+  },
+  "kotlin": {
+    "extensions": [".kt", ".kts"],
+    "command": ["kotlinc", "-script", "/dev/stdin"],
+    "requires": "kotlinc",
+    "timeout": 30,
+    "enabled": false,
+    "tier": "c"
+  },
+  "csharp": {
+    "extensions": [".cs"],
+    "command": ["dotnet", "build", "--nologo"],
+    "requires": "dotnet",
+    "timeout": 60,
+    "enabled": false,
+    "tier": "c"
+  },
+
+  "_cli": "Inspect the active table any time: aiscan --validators. Skip Gate 1 for one run: add --no-validate-writes to .aiscan or pass it on the CLI. Delete this file (or any single language key) to reset to shipped defaults on the next run."
+}

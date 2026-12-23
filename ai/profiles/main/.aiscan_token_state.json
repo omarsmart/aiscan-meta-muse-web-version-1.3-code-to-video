@@ -1,0 +1,12 @@
+{
+  "reset_at": "2026-12-23T23:35:25.144493+00:00",
+  "window_limit": 1000000,
+  "warn_pct": 75,
+  "assume_multiplier": 0.5,
+  "cumulative_pack_tokens": 19939,
+  "cumulative_aiscan_tokens": 1059,
+  "last_pack_tokens": 1591,
+  "last_aiscan_tokens": 172,
+  "run_count": 5,
+  "last_run_at": "2026-12-23T23:44:16.604789+00:00"
+}

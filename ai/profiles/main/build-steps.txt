@@ -1,0 +1,9 @@
+# ai/build-steps.txt — install / build / run / test commands
+#
+# This file is embedded verbatim in every AI context pack.
+#
+# Example:
+#   Install:   pnpm install
+#   Dev:       pnpm dev
+#   Build:     pnpm build
+#   Test:      pnpm test

@@ -1,0 +1,16 @@
+# Example 2: create a file, then patch it. (Patches need the confirm key.)
+src
+
+file src/hello.py <<EOF
+def greet(name):
+    return "hello " + name
+EOF
+
+patch src/hello.py -- greet with punctuation <<PATCH
+@@@AISCAN:FIND@@@
+    return "hello " + name
+@@@AISCAN:REPLACE@@@
+    return "hello " + name + "!"
+PATCH
+
+confirm REPLACE_WITH_YOUR_KEY

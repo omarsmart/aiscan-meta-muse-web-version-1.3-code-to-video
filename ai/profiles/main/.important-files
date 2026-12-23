@@ -1,0 +1,4 @@
+# ai/.important-files — paths whose full contents are embedded in the pack
+#
+# One path per line, relative to the project root.
+# Lines starting with `#` are comments; blank lines are ignored.

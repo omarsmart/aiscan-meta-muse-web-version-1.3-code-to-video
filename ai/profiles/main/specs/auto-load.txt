@@ -1,0 +1,10 @@
+# ai/specs/auto-load.txt
+#
+# Lists spec files (ai/specs/*.md) whose CONTENTS should be embedded
+# in every pack. Everything else in ai/specs/ is listed as a pointer
+# only (path + title), and the AI reads it on demand.
+#
+# Comma or newline separated. `#` starts a comment.
+#
+# Example (uncomment to auto-load):
+# hint.md

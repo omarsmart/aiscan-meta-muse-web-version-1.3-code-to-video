@@ -1,0 +1,8 @@
+--no-tree
+--shell-timeout 300
+.gitignore
+package.json
+src/helpers/layout.ts
+src/helpers/get-media-metadata.ts
+mem add [in:main] [decision] [studio,tasks,remotion,webgl] [imp:4] T2 Tasks still renders clean -- StudioTasks 1920x1080 frame 170 TASKS_STILL_OK and tsc clean, angle-egl in remotion.config.ts; visual overflow verdict pending user look at out/tasks.png before closing T2
+shell --every git switch -c main 2>/dev/null || git switch main; git add -A -- . ':!out' ':!node_modules' ':!.remotion' ':!ai/profiles/main/diagnostics' ':!ai/profiles/main/contexts'; git status --short; git diff --cached --quiet && echo NOTHING_TO_COMMIT || git -c user.name="Aiscan x Muse Spark 1.3" -c user.email=codereel@localhost commit -m "Remotion studio: angle-egl WebGL fix, Studio shell and Tasks page" -m "Template Scene renders via angle-egl, swangle fallback. StudioTasks composition: design tokens, sidebar shell, line-clamped task cards, caption. Still frame 170 and tsc verified."; git log --oneline -1; git remote -v; ls -lh public

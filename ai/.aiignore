@@ -1,0 +1,8 @@
+# ai/.aiignore — patterns to exclude from AI context packs
+#
+# Gitignore-like semantics:
+#   name       → matches a file/dir named exactly `name`
+#   name/      → matches a DIRECTORY named `name` at any depth
+#   a/b        → anchored at project root
+#   *.ext      → glob against basename (and full relpath)
+# Bare words NEVER substring-match.

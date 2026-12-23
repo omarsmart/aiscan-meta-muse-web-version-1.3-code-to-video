@@ -1,0 +1,4 @@
+# Example 1: ask for context. Scope lines only, nothing else.
+# Paste something like this to get a pack of just these paths.
+src/
+README.md
