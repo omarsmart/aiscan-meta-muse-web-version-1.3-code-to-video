@@ -12,9 +12,38 @@
       "reason": "register StudioTasks composition",
       "pair_count": 2,
       "applied_at": "2026-12-23T23:45:58.151173+00:00"
+    },
+    "1a0c4a7b49d6bc7384ef3bad20463e75e3594aa0": {
+      "path": "src/Root.tsx",
+      "reason": "register Intro composition",
+      "pair_count": 2,
+      "applied_at": "2026-12-23T23:50:58.665004+00:00"
+    },
+    "2b1d70327b5478ea31905bc9b557aaccb455868e": {
+      "path": "src/studio/Intro.tsx",
+      "reason": "export Device and FadeUp, add side prop for outro mirror",
+      "pair_count": 3,
+      "applied_at": "2026-12-23T23:52:43.295006+00:00"
+    },
+    "5ad2bb2401d35746402b693a418573d5bd239e4d": {
+      "path": "src/Root.tsx",
+      "reason": "register Outro composition",
+      "pair_count": 2,
+      "applied_at": "2026-12-23T23:52:43.299220+00:00"
     }
   },
-  "applied_overwrites": {},
+  "applied_overwrites": {
+    "e24a601e0420be359865712528b1362372ef23a3": {
+      "path": "src/studio/Intro.tsx",
+      "backup_file": "20261224_005449-overwrite-Intro.tsx",
+      "applied_at": "2026-12-23T23:54:49.586964+00:00"
+    },
+    "1fcad505ac31a6a277a5825943a3d2b33ea29a61": {
+      "path": "src/studio/Outro.tsx",
+      "backup_file": "20261224_005449-overwrite-Outro.tsx",
+      "applied_at": "2026-12-23T23:54:49.589223+00:00"
+    }
+  },
   "applied_shell": {},
   "shell_history": [
     {
@@ -61,20 +90,56 @@
       "elapsed": 22.782,
       "ran_at": "2026-12-23T23:46:20.979238+00:00",
       "full_output_path": null
+    },
+    {
+      "command": "git switch -c main 2>/dev/null || git switch main; git add -A -- . ':!out' ':!node_modules' ':!.remotion' ':!ai/profiles/main/diagnostics' ':!ai/profiles/main/contexts'; git status --short; git diff --cached --quiet && echo NOTHING_TO_COMMIT || git -c user.name=\"Aiscan x Muse Spark 1.3\" -c user.email=codereel@localhost commit -m \"Remotion studio: angle-egl WebGL fix, Studio shell and Tasks page\" -m \"Template Scene renders via angle-egl, swangle fallback. StudioTasks composition: design tokens, sidebar shell, line-clamped task cards, caption. Still frame 170 and tsc verified.\"; git log --oneline -1; git remote -v; ls -lh public",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.43,
+      "ran_at": "2026-12-23T23:47:07.988906+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-004707-988120-21571.log"
+    },
+    {
+      "command": "npx remotion render src/index.ts StudioTasks public/tasks-screen.mp4 --log=error && echo SCREEN_VIDEO_OK || echo SCREEN_VIDEO_FAIL; ls -lh public; ffprobe -v error -show_entries stream=width,height,r_frame_rate -show_entries format=duration -of default=noprint_wrappers=1 public/tasks-screen.mp4; echo REMOTE_BEGIN; git remote -v; echo REMOTE_END; git status --short --branch",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 55.055,
+      "ran_at": "2026-12-23T23:48:56.835590+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Intro out/intro-45.png --frame=45 && echo INTRO45_OK || echo INTRO45_FAIL; npx remotion still src/index.ts Intro out/intro-150.png --frame=150 && echo INTRO150_OK || echo INTRO150_FAIL; npx tsc --noEmit && echo TSC_OK || echo TSC_FAIL; ls -lh out/intro-45.png out/intro-150.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 50.929,
+      "ran_at": "2026-12-23T23:51:49.595915+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Outro out/outro-120.png --frame=120 && echo OUTRO_OK && npx tsc --noEmit && echo TSC_OK && git add -A -- . ':!out' ':!node_modules' ':!.remotion' ':!ai/profiles/main/diagnostics' ':!ai/profiles/main/contexts' && git -c user.name=\"Aiscan x Muse Spark 1.3\" -c user.email=codereel@localhost commit -m \"Intro and outro: 3D tablet bookends with credits\" -m \"Device component with live Tasks screen texture and gentle sway. Intro title and credit panel, outro mirrored Omar Smart and AmadeTech credits. Stills and tsc verified, visual verdict pending.\" && git log --oneline -2 || echo CHAIN_FAIL; git status --short --branch",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 26.356,
+      "ran_at": "2026-12-23T23:53:09.658708+00:00",
+      "full_output_path": null
     }
   ],
   "acked_anchor_rot": [],
-  "pack_runs": 5,
+  "pack_runs": 7,
   "aiscan_runs": {
-    "hash": "d94f728949ca2187",
+    "hash": "02dafd96acac64b0",
     "count": 1,
-    "first_at": "2026-12-24T00:47:07",
-    "last_at": "2026-12-24T00:47:07"
+    "first_at": "2026-12-24T00:54:49",
+    "last_at": "2026-12-24T00:54:49"
   },
   "section_hashes": {
     "prompts": "227db230",
-    "memory": "697b3424",
-    "git_head": "da39a3ee",
+    "memory": "e61f9f47",
+    "git_head": "72027038",
     "file:README.md:full": "e21f5ee5",
     "file:package.json:full": "8b5dc641",
     "file:remotion.config.ts:full": "dd20cafb",
@@ -88,11 +153,15 @@
     "file:ai/profiles/main/diagnostics/shell_every-20261224-003951-863563-17343.log:1-90": "7e662c10",
     "file:src/Phone.tsx:full": "2eb566ef",
     "file:src/RoundedBox.tsx:full": "f555b99b",
-    "file:src/Scene.tsx:full": "f676222d"
+    "file:src/Scene.tsx:full": "f676222d",
+    "file:.gitignore:full": "aec949d1",
+    "file:package.json:1-60": "8b5dc641",
+    "file:src/helpers/get-media-metadata.ts:1-80": "a2cfd091",
+    "file:src/helpers/layout.ts:1-160": "28fdff03"
   },
   "section_last_shown": {
     "prompts": 2,
-    "memory": 1,
+    "memory": 6,
     "tasks": 5
   },
   "validators_notice_shown": true,

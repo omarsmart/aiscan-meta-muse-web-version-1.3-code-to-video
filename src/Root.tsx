@@ -1,6 +1,8 @@
 import { Composition, staticFile } from "remotion";
 import { Scene, myCompSchema } from "./Scene";
 import { TasksPage } from "./studio/TasksPage";
+import { Intro } from "./studio/Intro";
+import { Outro } from "./studio/Outro";
 import { getMediaMetadata } from "./helpers/get-media-metadata";
 
 // Welcome to the Remotion Three Starter Kit!
@@ -60,6 +62,52 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={240}
         width={1920}
         height={1080}
+      />
+      <Composition
+        id="Intro"
+        component={Intro}
+        fps={30}
+        durationInFrames={210}
+        width={1920}
+        height={1080}
+        defaultProps={{
+          mediaMetadata: null,
+          videoSrc: null,
+        }}
+        calculateMetadata={async ({ props }) => {
+          const videoSrc = staticFile("tasks-screen.mp4");
+          const mediaMetadata = await getMediaMetadata(videoSrc);
+          return {
+            props: {
+              ...props,
+              mediaMetadata,
+              videoSrc,
+            },
+          };
+        }}
+      />
+      <Composition
+        id="Outro"
+        component={Outro}
+        fps={30}
+        durationInFrames={180}
+        width={1920}
+        height={1080}
+        defaultProps={{
+          mediaMetadata: null,
+          videoSrc: null,
+        }}
+        calculateMetadata={async ({ props }) => {
+          const videoSrc = staticFile("tasks-screen.mp4");
+          const mediaMetadata = await getMediaMetadata(videoSrc);
+          return {
+            props: {
+              ...props,
+              mediaMetadata,
+              videoSrc,
+            },
+          };
+        }}
       />
     </>
   );
