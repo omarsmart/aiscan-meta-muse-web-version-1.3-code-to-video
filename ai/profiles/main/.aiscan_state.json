@@ -132,6 +132,12 @@
       "reason": "drop video props",
       "pair_count": 3,
       "applied_at": "2026-12-24T01:36:12.924795+00:00"
+    },
+    "3f9761e7d456c4cc7f0fe7182190846e2949f074": {
+      "path": "src/Root.tsx",
+      "reason": "remove starter Scene composition",
+      "pair_count": 3,
+      "applied_at": "2026-12-24T01:40:16.141127+00:00"
     }
   },
   "applied_overwrites": {
@@ -590,20 +596,47 @@
       "elapsed": 44.656,
       "ran_at": "2026-12-24T01:36:57.589459+00:00",
       "full_output_path": null
+    },
+    {
+      "command": "git log --oneline -3; git status --short; ls -lh public; npx remotion compositions src/index.ts; npx remotion still src/index.ts Showcase out/showcase-300.png --frame=300 && echo SHOWCASE_RUN_OK; ls -lh out/showcase-300.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 20.398,
+      "ran_at": "2026-12-24T01:39:11.299422+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "echo SCENE_CHECK; grep -nE 'Scene|phone\\.mp4|tablet\\.mp4|getMediaMetadata' src/Root.tsx || echo SCENE_REMOVED; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (cat /tmp/tsc.log; exit 1); npx remotion compositions src/index.ts; git diff --stat; git status --short",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 25.944,
+      "ran_at": "2026-12-24T01:40:42.087981+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "ls -R src/real | head -80; echo STUDIO_FILES; ls src/studio; echo AGENT_IMPORTS; grep -hE '^import' real-src-vite/views/agent.tsx; echo AGENT_ENDPOINTS; grep -RhoE '/api/automation/[a-z-]+' real-src-vite/views/agent.tsx real-src-vite/components/agent-*.tsx | sort -u; echo AGENT_COMPONENTS; ls real-src-vite/components/agent-*",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.178,
+      "ran_at": "2026-12-24T01:41:26.402100+00:00",
+      "full_output_path": null
     }
   ],
   "acked_anchor_rot": [],
-  "pack_runs": 14,
+  "pack_runs": 15,
   "aiscan_runs": {
-    "hash": "7f642b812d7ee12b",
+    "hash": "d7ee60cbabbb6440",
     "count": 1,
-    "first_at": "2026-12-24T02:36:12",
-    "last_at": "2026-12-24T02:36:12"
+    "first_at": "2026-12-24T02:41:26",
+    "last_at": "2026-12-24T02:41:26"
   },
   "section_hashes": {
     "prompts": "227db230",
-    "memory": "6c312824",
-    "git_head": "d986eedd",
+    "memory": "9b2ed03b",
+    "git_head": "22dc743b",
     "file:README.md:full": "e21f5ee5",
     "file:package.json:full": "8b5dc641",
     "file:remotion.config.ts:full": "dd20cafb",
@@ -613,7 +646,7 @@
     "file:src/helpers/rounded-rectangle.ts:full": "98e5a68f",
     "file:src/index.ts:full": "957e481d",
     "file:tsconfig.json:full": "7ea819d1",
-    "tasks": "5eed8bef",
+    "tasks": "0bea4efe",
     "file:ai/profiles/main/diagnostics/shell_every-20261224-003951-863563-17343.log:1-90": "7e662c10",
     "file:src/Phone.tsx:full": "2eb566ef",
     "file:src/RoundedBox.tsx:full": "f555b99b",
@@ -630,13 +663,15 @@
     "file:src/studio/RealRun.tsx:full": "9c5c6a2a",
     "file:src/studio/Showcase.tsx:full": "bb9cbb27",
     "file:src/studio/HookIntro.tsx:full": "98ff0640",
-    "file:src/studio/RunPage.tsx:full": "0348209f"
+    "file:src/studio/RunPage.tsx:full": "0348209f",
+    "reviews": "484043cd"
   },
   "section_last_shown": {
     "prompts": 2,
-    "memory": 11,
-    "tasks": 14,
-    "usage": 14
+    "memory": 15,
+    "tasks": 15,
+    "usage": 14,
+    "reviews": 15
   },
   "validators_notice_shown": true,
   "last_usage_hash": "4852b701be31"
