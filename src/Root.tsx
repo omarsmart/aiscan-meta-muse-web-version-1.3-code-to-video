@@ -3,6 +3,8 @@ import { Scene, myCompSchema } from "./Scene";
 import { TasksPage } from "./studio/TasksPage";
 import { Intro } from "./studio/Intro";
 import { Outro } from "./studio/Outro";
+import { RunPage } from "./studio/RunPage";
+import { RealRun } from "./studio/RealRun";
 import { getMediaMetadata } from "./helpers/get-media-metadata";
 
 // Welcome to the Remotion Three Starter Kit!
@@ -108,6 +110,22 @@ export const RemotionRoot: React.FC = () => {
             },
           };
         }}
+      />
+      <Composition
+        id="StudioRun"
+        component={RunPage}
+        fps={30}
+        durationInFrames={240}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="RealRun"
+        component={RealRun}
+        fps={30}
+        durationInFrames={240}
+        width={1920}
+        height={1080}
       />
     </>
   );
