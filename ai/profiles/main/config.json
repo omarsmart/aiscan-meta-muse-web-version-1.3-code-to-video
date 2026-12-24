@@ -6,5 +6,37 @@
   "automation": {
     "enabled": true,
     "context_window": 1000000
+  },
+  "usage": {
+    "every": 0,
+    "short": true
+  },
+  "rules": {
+    "every": 0
+  },
+  "skills": {
+    "index": false
+  },
+  "specs": {
+    "pointers": false,
+    "auto_load": false
+  },
+  "build_steps": {
+    "auto_load": false
+  },
+  "important": {
+    "auto_load": false
+  },
+  "tasks": {
+    "every": 5
+  },
+  "always": {
+    "mem": {
+      "count": 0,
+      "every": 1
+    },
+    "files": [
+      "ai/guides/usage-short.md:3"
+    ]
   }
 }

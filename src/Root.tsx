@@ -1,10 +1,11 @@
 import { Composition, staticFile } from "remotion";
 import { Scene, myCompSchema } from "./Scene";
 import { TasksPage } from "./studio/TasksPage";
-import { Intro } from "./studio/Intro";
+import { HookIntro as Intro } from "./studio/HookIntro";
 import { Outro } from "./studio/Outro";
 import { RunPage } from "./studio/RunPage";
 import { RealRun } from "./studio/RealRun";
+import { Showcase } from "./studio/Showcase";
 import { getMediaMetadata } from "./helpers/get-media-metadata";
 
 // Welcome to the Remotion Three Starter Kit!
@@ -76,17 +77,6 @@ export const RemotionRoot: React.FC = () => {
           mediaMetadata: null,
           videoSrc: null,
         }}
-        calculateMetadata={async ({ props }) => {
-          const videoSrc = staticFile("tasks-screen.mp4");
-          const mediaMetadata = await getMediaMetadata(videoSrc);
-          return {
-            props: {
-              ...props,
-              mediaMetadata,
-              videoSrc,
-            },
-          };
-        }}
       />
       <Composition
         id="Outro"
@@ -95,21 +85,6 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={180}
         width={1920}
         height={1080}
-        defaultProps={{
-          mediaMetadata: null,
-          videoSrc: null,
-        }}
-        calculateMetadata={async ({ props }) => {
-          const videoSrc = staticFile("tasks-screen.mp4");
-          const mediaMetadata = await getMediaMetadata(videoSrc);
-          return {
-            props: {
-              ...props,
-              mediaMetadata,
-              videoSrc,
-            },
-          };
-        }}
       />
       <Composition
         id="StudioRun"
@@ -124,6 +99,14 @@ export const RemotionRoot: React.FC = () => {
         component={RealRun}
         fps={30}
         durationInFrames={240}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="Showcase"
+        component={Showcase}
+        fps={30}
+        durationInFrames={1050}
         width={1920}
         height={1080}
       />

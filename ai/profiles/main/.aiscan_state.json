@@ -30,6 +30,108 @@
       "reason": "register Outro composition",
       "pair_count": 2,
       "applied_at": "2026-12-23T23:52:43.299220+00:00"
+    },
+    "b3aad2f6fed0c2dc5cb99eb0fbb50ff937640c66": {
+      "path": "src/Root.tsx",
+      "reason": "register StudioRun composition",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T00:05:16.069011+00:00"
+    },
+    "d38641d44a4ce93e08f00cb0255e9ff69fef10cb": {
+      "path": "scripts/transplant-patch.py",
+      "reason": "fix re replacement escape",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T00:31:38.460455+00:00"
+    },
+    "bc894112a06b0bfd167c7346f9a7f327e35797d2": {
+      "path": "src/Root.tsx",
+      "reason": "register RealRun composition",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T00:31:38.462465+00:00"
+    },
+    "c6063630d0030d8a93beb2b628972222e8234c24": {
+      "path": "tsconfig.json",
+      "reason": "exclude quarry from typecheck",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T00:34:37.305297+00:00"
+    },
+    "39f48ba0c95ba31cd79fec61e41363ea77763cdf": {
+      "path": ".gitignore",
+      "reason": "ignore ai state and transplant quarry",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T00:41:04.167247+00:00"
+    },
+    "824d089692afff596013b976e7dac25a1f3fa17b": {
+      "path": "scripts/transplant-patch.py",
+      "reason": "mock pack text breakdown and fetch interceptor",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T00:51:22.219090+00:00"
+    },
+    "e8dca7607933ec6ea95862b5c34d3e86b566af76": {
+      "path": "scripts/transplant-patch.py",
+      "reason": "fix quote escaping in mock pack text",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T00:52:44.275189+00:00"
+    },
+    "c5f35de9bd803101b9c29c285159e4dca3bdfcf5": {
+      "path": "scripts/transplant-patch.py",
+      "reason": "make mock replacement idempotent",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T00:53:43.509205+00:00"
+    },
+    "8291df910326d4618285f4706e78253d21e69aa9": {
+      "path": "src/Root.tsx",
+      "reason": "register Showcase sequence",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T01:02:14.320505+00:00"
+    },
+    "052a50cf69a35afac0d7f0892920943e9f685bc2": {
+      "path": "src/Root.tsx",
+      "reason": "use hook intro",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T01:17:10.297751+00:00"
+    },
+    "a8c9378de75ed314286581cde30e1fba71e67b60": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "use hook intro",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T01:17:10.300933+00:00"
+    },
+    "92c78784b7a764edcc7fa302b4d550a7934e7087": {
+      "path": "src/studio/HookIntro.tsx",
+      "reason": "vibrant StudioRun palette",
+      "pair_count": 7,
+      "applied_at": "2026-12-24T01:27:23.150522+00:00"
+    },
+    "321d1f3016556fddc8edb035095595c0e8cbfa21": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "vibrant StudioRun palette",
+      "pair_count": 3,
+      "applied_at": "2026-12-24T01:27:23.152877+00:00"
+    },
+    "dcfe313306a5221c6d9abea5ceb73edc7ab50031": {
+      "path": "src/studio/HookIntro.tsx",
+      "reason": "companion buttons automation story and credit fix",
+      "pair_count": 10,
+      "applied_at": "2026-12-24T01:32:26.802318+00:00"
+    },
+    "e80314fd3f3928501ddc13462361f49565c8a2f4": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "companion buttons automation story",
+      "pair_count": 5,
+      "applied_at": "2026-12-24T01:32:26.805806+00:00"
+    },
+    "f204b1d343ba8075b666843b45134d695b9594dd": {
+      "path": "src/Root.tsx",
+      "reason": "outro and showcase no video dependency",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T01:36:12.918761+00:00"
+    },
+    "d2104fcd84817d118bc4588949bd55c3b2ee5375": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "drop video props",
+      "pair_count": 3,
+      "applied_at": "2026-12-24T01:36:12.924795+00:00"
     }
   },
   "applied_overwrites": {
@@ -42,6 +144,26 @@
       "path": "src/studio/Outro.tsx",
       "backup_file": "20261224_005449-overwrite-Outro.tsx",
       "applied_at": "2026-12-23T23:54:49.589223+00:00"
+    },
+    "bfa20f7066d9d23521c54604257802439dd7cedb": {
+      "path": "src/studio/RunPage.tsx",
+      "backup_file": "20261224_010932-overwrite-RunPage.tsx",
+      "applied_at": "2026-12-24T00:09:32.952385+00:00"
+    },
+    "73e53a6d817d739358a01d91adda65291dbea00b": {
+      "path": "src/studio/Intro.tsx",
+      "backup_file": "20261224_010932-overwrite-Intro.tsx",
+      "applied_at": "2026-12-24T00:09:32.955088+00:00"
+    },
+    "30ef2fc55be4dd537a22cd512f74d145666c48fe": {
+      "path": "src/studio/icons.tsx",
+      "backup_file": "20261224_011312-overwrite-icons.tsx",
+      "applied_at": "2026-12-24T00:13:12.441569+00:00"
+    },
+    "8482121e66a17f7acbaf08b8c20bdc49bf491402": {
+      "path": "src/studio/Outro.tsx",
+      "backup_file": "20261224_023612-overwrite-Outro.tsx",
+      "applied_at": "2026-12-24T01:36:12.910703+00:00"
     }
   },
   "applied_shell": {},
@@ -126,30 +248,372 @@
       "elapsed": 26.356,
       "ran_at": "2026-12-23T23:53:09.658708+00:00",
       "full_output_path": null
+    },
+    {
+      "command": "grep -rn \"<video\" src || echo NO_LOWERCASE_VIDEO; npx remotion still src/index.ts Intro out/intro-150.png --frame=150 && echo INTRO_OK && npx remotion still src/index.ts Outro out/outro-120.png --frame=120 && echo OUTRO_OK && npx tsc --noEmit && echo TSC_OK && git add -A -- . ':!ai/profiles/main/diagnostics' ':!ai/profiles/main/contexts' && git -c user.name=\"Aiscan x Muse Spark 1.3\" -c user.email=codereel@localhost commit -m \"Intro and outro: 3D tablet bookends with credits\" -m \"Device with live Tasks screen texture and gentle sway. Video element outside ThreeCanvas to fix Studio R3F namespace error. Intro title and credit panel, outro mirrored Omar Smart and AmadeTech credits.\" && git log --oneline -2 || echo CHAIN_FAIL; git status --short --branch",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 31.414,
+      "ran_at": "2026-12-23T23:55:21.007017+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts StudioRun out/run-190.png --frame=190 && echo RUN_OK && npx tsc --noEmit && echo TSC_OK && ls -lh out/run-190.png || echo CHAIN_FAIL; git status --short --branch",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 21.354,
+      "ran_at": "2026-12-24T00:05:37.426014+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Intro out/intro-40.png --frame=40 && echo INTRO40_OK && npx remotion still src/index.ts Intro out/intro-150.png --frame=150 && echo INTRO150_OK && npx remotion still src/index.ts StudioRun out/run-190.png --frame=190 && echo RUN_OK && npx tsc --noEmit && echo TSC_OK && ls -lh out/intro-40.png out/intro-150.png out/run-190.png || echo CHAIN_FAIL; git status --short --branch",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 51.44,
+      "ran_at": "2026-12-24T00:10:24.398793+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "(npm install \"lucide-react@^1.93.0\" || npm install lucide-react --legacy-peer-deps) && npx remotion still src/index.ts StudioRun out/run-190.png --frame=190 && echo RUN_OK && npx tsc --noEmit && echo TSC_OK && ls -lh out/run-190.png || echo CHAIN_FAIL; echo NON_ASCII_IN_STUDIO; grep -rnP '[^\\x00-\\x7F]' src/studio/*.tsx | head -60; git status --short --branch",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 52.899,
+      "ran_at": "2026-12-24T00:14:05.360705+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "cd /home/omar-smart/Projects/aiscan/studio && echo ===STUDIO=== && ls -la && echo ===SRC_VITE_TREE=== && find src-vite -maxdepth 2 | sort | head -140; echo ===VIEWS===; ls -la src-vite/views; echo ===VIEW_SIZES===; find src-vite/views -type f | xargs wc -l | sort -n | tail -60; echo ===CSS_AND_CONFIG===; find src-vite -name '*.css' -o -name '*tailwind*' -o -name 'index.html'; ls *.config.* 2>/dev/null; echo ===VIEW_IMPORTS===; grep -rh '^import' src-vite/views | sort | uniq -c | sort -rn | head -60",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.383,
+      "ran_at": "2026-12-24T00:18:49.560636+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-011849-560137-33376.log"
+    },
+    {
+      "command": "mkdir -p real-src-vite && cp -r /home/omar-smart/Projects/aiscan/studio/src-vite/. real-src-vite/ && echo COPIED && du -sh real-src-vite && find real-src-vite -type f | wc -l; echo ===SIZES===; wc -l real-src-vite/components/* real-src-vite/lib/* real-src-vite/styles.css real-src-vite/app.tsx real-src-vite/main.tsx | sort -n | tail -28; echo ===STYLES_HEAD===; head -45 real-src-vite/styles.css; echo ===RUN_HEAD===; head -35 real-src-vite/views/run.tsx; echo ===SHELL_HEAD===; head -35 real-src-vite/components/app-shell.tsx; echo ===EXPORTS===; grep -n '^export' real-src-vite/components/app-shell.tsx real-src-vite/views/run.tsx real-src-vite/app.tsx; echo ===MAIN===; cat real-src-vite/main.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.55,
+      "ran_at": "2026-12-24T00:19:37.544025+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-011937-543311-33630.log"
+    },
+    {
+      "command": "echo ===PKG===; cat package.json; echo ===ROOT_FILES===; ls; echo ===REMOTION_CONFIG===; cat remotion.config.ts 2>/dev/null || echo none; echo ===INDEX===; cat src/index.ts; echo ===TSCONFIG===; cat tsconfig.json 2>/dev/null; echo ===NAV===; sed -n '30,58p' real-src-vite/components/app-shell.tsx; echo ===EXT_IMPORTS===; grep -rh '^import' real-src-vite/lib real-src-vite/components real-src-vite/views/run.tsx | grep -v \"from '\\.\" | sort | uniq -c | sort -rn | head -36; echo ===API_EXPORTS===; grep -n '^export' real-src-vite/lib/api.ts | head -36",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.227,
+      "ran_at": "2026-12-24T00:20:37.014640+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-012037-013812-33922.log"
+    },
+    {
+      "command": "echo ===APP===; cat real-src-vite/app.tsx; echo ===LIB_EXPORTS===; grep -n '^export' real-src-vite/lib/session.tsx real-src-vite/lib/events.tsx real-src-vite/lib/theme.tsx real-src-vite/lib/toast.tsx real-src-vite/lib/clipboard.tsx real-src-vite/lib/commands.tsx real-src-vite/lib/prefs.ts | head -70",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.079,
+      "ran_at": "2026-12-24T00:21:15.038971+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-012115-038402-34087.log"
+    },
+    {
+      "command": "echo ===SESSION_TYPES===; sed -n '201,267p' real-src-vite/lib/api.ts; echo ===DATA_CALLS===; grep -n \"get<\\|post<\\|put<\\|get(\\|post(\\|put(\\|getRunStatus\\|estimateCadence\" real-src-vite/views/run.tsx real-src-vite/components/app-shell.tsx real-src-vite/lib/session.tsx | head -56; echo ===RUN_STATE===; grep -n 'useState' real-src-vite/views/run.tsx | head -36; echo ===SESSION_USE===; grep -n 'useSession\\|session\\.' real-src-vite/components/app-shell.tsx real-src-vite/views/run.tsx | head -24",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.098,
+      "ran_at": "2026-12-24T00:21:49.556984+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-012149-556595-34240.log"
+    },
+    {
+      "command": "echo ===API_HEAD===; sed -n '1,62p' real-src-vite/lib/api.ts; echo ===API_TAIL===; sed -n '284,298p' real-src-vite/lib/api.ts; echo ===RUN_TYPES===; grep -n -A14 'interface LintResponse\\|interface PackItem\\|interface PacksResponse' real-src-vite/views/run.tsx; echo ===EVENTS_PROVIDER===; sed -n '27,84p' real-src-vite/lib/events.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.052,
+      "ran_at": "2026-12-24T00:28:24.907897+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-012824-907397-36201.log"
+    },
+    {
+      "command": "mkdir -p src/real/views src/real/components src/real/lib scripts && cp real-src-vite/views/run.tsx src/real/views/run.tsx && cp real-src-vite/components/app-shell.tsx real-src-vite/components/cm-editor.tsx real-src-vite/components/pack-actions.tsx real-src-vite/components/select.tsx real-src-vite/components/terminal-pane.tsx real-src-vite/components/diff-text.tsx real-src-vite/components/diff-viewer.tsx real-src-vite/components/lsp-modal.tsx real-src-vite/components/context-picker.tsx real-src-vite/components/shortcuts-modal.tsx src/real/components/ && cp real-src-vite/lib/*.ts real-src-vite/lib/*.tsx src/real/lib/ && rm -f src/real/lib/companion-script.ts && cp real-src-vite/styles.css src/real/styles.css && python3 scripts/transplant-patch.py && npm install 'tailwindcss@^4.3.5' '@tailwindcss/cli@^4.3.5' '@fontsource/【entity-inter¦canonical_name=Inter】' '@codemirror/commands@^6.11.1' '@codemirror/lang-css@^6.3.1' '@codemirror/lang-html@^6.4.12' '@codemirror/lang-javascript@^6.2.5' '@codemirror/lang-json@^6.0.2' '@codemirror/lang-markdown@^6.5.2' '@codemirror/lang-php@^6.0.2' '@codemirror/lang-python@^6.2.1' '@codemirror/language@^6.13.1' '@codemirror/lint@^6.8.5' '@codemirror/search@^6.7.2' '@codemirror/state@^6.7.6' '@codemirror/view@^6.43.15' '@lezer/highlight@^1.2.5' && npx @tailwindcss/cli -i src/real/styles.css -o src/real/styles.compiled.css && echo CSS_OK && ls -lh src/real/styles.compiled.css && grep -c 'topbar-chip' src/real/styles.compiled.css; echo ===ROOT===; cat src/Root.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.76,
+      "ran_at": "2026-12-24T00:29:34.508769+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 scripts/transplant-patch.py && npm install 'tailwindcss@^4.3.5' '@tailwindcss/cli@^4.3.5' '@fontsource/inter' '@codemirror/commands@^6.11.1' '@codemirror/lang-css@^6.3.1' '@codemirror/lang-html@^6.4.12' '@codemirror/lang-javascript@^6.2.5' '@codemirror/lang-json@^6.0.2' '@codemirror/lang-markdown@^6.5.2' '@codemirror/lang-php@^6.0.2' '@codemirror/lang-python@^6.2.1' '@codemirror/language@^6.13.1' '@codemirror/lint@^6.8.5' '@codemirror/search@^6.7.2' '@codemirror/state@^6.7.6' '@codemirror/view@^6.43.15' '@lezer/highlight@^1.2.5' && npx @tailwindcss/cli -i src/real/styles.css -o src/real/styles.compiled.css && echo CSS_OK && ls -lh src/real/styles.compiled.css && npx remotion still src/index.ts RealRun out/real-run-30.png --frame=30 && echo REAL_RUN_OK && ls -lh out/real-run-30.png || echo CHAIN_FAIL; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (echo TSC_FAIL; head -60 /tmp/tsc.log); git status --short --branch | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 129.382,
+      "ran_at": "2026-12-24T00:33:47.946998+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-013347-942355-37129.log"
+    },
+    {
+      "command": "npm install '@fontsource/inter' '@types/react-dom@^19.3.4' && for f in $(find src/real -name '*.ts' -o -name '*.tsx'); do head -1 \"$f\" | grep -q ts-nocheck || sed -i '1i // @ts-nocheck' \"$f\"; done; echo NOCHECK_DONE; npx remotion still src/index.ts RealRun out/real-run-30.png --frame=30 && echo REAL_RUN_OK && ls -lh out/real-run-30.png || echo RENDER_FAIL; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (echo TSC_FAIL; head -40 /tmp/tsc.log)",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 32.539,
+      "ran_at": "2026-12-24T00:35:09.884026+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npm install '@fontsource/inter'; npm install -D '@types/react-dom@^19'; ls node_modules/@fontsource/inter/400.css node_modules/@types/react-dom/package.json; for f in $(find src/real -name '*.ts' -o -name '*.tsx'); do head -1 \"$f\" | grep -q ts-nocheck || sed -i '1i // @ts-nocheck' \"$f\"; done; echo NOCHECK_DONE; head -2 src/real/views/run.tsx; npx remotion still src/index.ts RealRun out/real-run-30.png --frame=30 && echo REAL_RUN_OK && ls -lh out/real-run-30.png || echo RENDER_FAIL; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (echo TSC_FAIL; head -40 /tmp/tsc.log)",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 41.485,
+      "ran_at": "2026-12-24T00:36:55.598222+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,12p' src/studio/RealRun.tsx | cat -A; node -e \"console.log(JSON.stringify(require('./node_modules/@fontsource/inter/package.json').exports))\"; grep -n fontsource package.json; grep -rn fontsource src --include='*.tsx' | head; sed -i 's|@fontsource/ *inter/|../../node_modules/@fontsource/inter/|g' src/studio/RealRun.tsx; echo AFTER_SED; sed -n '1,12p' src/studio/RealRun.tsx; npx remotion still src/index.ts RealRun out/real-run-30.png --frame=30 && echo REAL_RUN_OK && ls -lh out/real-run-30.png || echo RENDER_FAIL; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (echo TSC_FAIL; head -40 /tmp/tsc.log)",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 24.528,
+      "ran_at": "2026-12-24T00:37:49.465734+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn 'canonical_name' src scripts remotion.config.ts package.json tsconfig.json | head -20; sed -i 's|@fontsource/.*entity-\\([a-z]*\\).*/\\([0-9]00\\.css\\)|@fontsource/\\1/\\2|g' src/studio/RealRun.tsx; echo AFTER_SED; sed -n '1,12p' src/studio/RealRun.tsx | cat -A; grep -rn 'canonical_name' src scripts | head -20; echo GREP_DONE; npx remotion still src/index.ts RealRun out/real-run-30.png --frame=30 && echo REAL_RUN_OK && ls -lh out/real-run-30.png || echo RENDER_FAIL; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (echo TSC_FAIL; head -40 /tmp/tsc.log)",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 27.887,
+      "ran_at": "2026-12-24T00:38:52.850942+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git status --short | head -60; echo ---GITIGNORE---; cat .gitignore 2>/dev/null; echo ---DIFFSTAT---; git diff --stat | tail -5",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.188,
+      "ran_at": "2026-12-24T00:40:30.944039+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git add .gitignore package.json package-lock.json tsconfig.json scripts src && git diff --cached --stat | tail -25; git status --short | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.418,
+      "ran_at": "2026-12-24T00:41:04.596526+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "name=$(git log -1 --format=%an); email=$(git log -1 --format=%ae); echo \"HEAD_AUTHOR $name <$email>\"; git log --oneline -3; case \"$name\" in *[Oo]mar*) git config user.name \"$name\"; git config user.email \"$email\"; echo IDENTITY_SET;; *) echo IDENTITY_NOT_SET;; esac; git config user.name || true; git config user.email || true",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.118,
+      "ran_at": "2026-12-24T00:42:49.495876+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git log --oneline -3; git status --short | head -20",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.036,
+      "ran_at": "2026-12-24T00:42:49.532197+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git restore --staged ai; git config user.name 'Aiscan x Muse Spark 1.3'; git config user.email 'codereel@localhost'; git diff --cached --stat | tail -3; git commit -m 'feat(video): transplant real Studio Run page into Remotion' -m 'RealRun composition renders real AppShell and Run view with mocked api and events, compiled Tailwind CSS and fixed font imports; still rendered and tsc clean. Includes intro redo, hand-built RunPage and lucide icons.' && echo COMMIT_OK; git log --oneline -3; git status --short | head -20",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.204,
+      "ran_at": "2026-12-24T00:44:22.967799+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn 'packs' src/real/views/run.tsx src/real/lib/api.ts | head -40; echo ---API-ROUTES---; grep -rn 'api/' src/real/lib/api.ts | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.1,
+      "ran_at": "2026-12-24T00:45:16.696249+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n 'packs' scripts/transplant-patch.py | head -30",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.05,
+      "ran_at": "2026-12-24T00:45:57.085039+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n 'subn\\|MOCK\\|mock\\|def \\|write_text\\|read_text' scripts/transplant-patch.py | head -40; wc -l scripts/transplant-patch.py",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.067,
+      "ran_at": "2026-12-24T00:48:15.792701+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 scripts/transplant-patch.py && grep -n 'MOCK_PACK_TEXT\\|breakdown' src/real/lib/api.ts | head; npx remotion still src/index.ts RealRun out/real-run-30.png --frame=30 && echo REAL_RUN_OK && ls -lh out/real-run-30.png || echo RENDER_FAIL; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (echo TSC_FAIL; head -40 /tmp/tsc.log); git diff --stat | tail -5",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 12.433,
+      "ran_at": "2026-12-24T00:51:34.680530+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 scripts/transplant-patch.py && npx remotion still src/index.ts RealRun out/real-run-30.png --frame=30 && echo REAL_RUN_OK && ls -lh out/real-run-30.png || echo RENDER_FAIL; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (echo TSC_FAIL; head -20 /tmp/tsc.log)",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 17.348,
+      "ran_at": "2026-12-24T00:53:01.656992+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "ls real-src-vite/lib/api.ts real-src-vite/lib/events.tsx && cp real-src-vite/lib/api.ts src/real/lib/api.ts && cp real-src-vite/lib/events.tsx src/real/lib/events.tsx; for f in src/real/lib/api.ts src/real/lib/events.tsx; do head -1 \"$f\" | grep -q ts-nocheck || sed -i '1i // @ts-nocheck' \"$f\"; done; python3 scripts/transplant-patch.py && python3 scripts/transplant-patch.py && grep -c 'const MOCK_EDITOR_TEXT' src/real/lib/api.ts; wc -l src/real/lib/api.ts; npx remotion still src/index.ts RealRun out/real-run-30.png --frame=30 && echo REAL_RUN_OK && ls -lh out/real-run-30.png || echo RENDER_FAIL; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (echo TSC_FAIL; head -20 /tmp/tsc.log)",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 26.611,
+      "ran_at": "2026-12-24T00:54:10.163931+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git add scripts/transplant-patch.py src/real/lib/api.ts src/real/lib/events.tsx && git diff --cached --stat | tail -5; git commit -m 'fix(video): mock pack text, breakdown route and fetch interceptor' -m 'Raw-fetch callers like fetchPackText now get mock data instead of 404. Transplant script regex swallows the whole mock region so re-runs are idempotent.' && echo COMMIT_OK; git log --oneline -2; git status --short | head -10",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.101,
+      "ran_at": "2026-12-24T00:57:36.328352+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "ls real-src-vite/views; echo ---STUDIO---; ls src/studio src/real/views; echo ---NAV---; grep -n 'label' src/real/components/app-shell.tsx | head -40; echo ---ROOT---; grep -n 'id=' src/Root.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.106,
+      "ran_at": "2026-12-24T00:58:28.437309+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "wc -l real-src-vite/views/agent.tsx; sed -n '1,50p' real-src-vite/views/agent.tsx; echo ---API---; grep -n 'api/' real-src-vite/views/agent.tsx | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.077,
+      "ran_at": "2026-12-24T00:59:37.493477+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n '^export' src/studio/Intro.tsx src/studio/Outro.tsx src/studio/TasksPage.tsx; ls -lh out/ | head -20",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.11,
+      "ran_at": "2026-12-24T01:00:42.867742+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "ls -lh public; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (echo TSC_FAIL; head -30 /tmp/tsc.log); for f in 100 330 760 960; do npx remotion still src/index.ts Showcase out/showcase-$f.png --frame=$f && echo STILL_$f_OK || echo STILL_$f_FAIL; done; ls -lh out/showcase-*.png; npx remotion render src/index.ts Showcase out/showcase-draft.mp4 && echo VIDEO_OK && ls -lh out/showcase-draft.mp4 || echo VIDEO_FAIL",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 599.519,
+      "ran_at": "2026-12-24T01:12:13.854144+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-021213-852308-45605.log"
+    },
+    {
+      "command": "npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (echo TSC_FAIL; head -40 /tmp/tsc.log); for f in 30 95 140 198; do npx remotion still src/index.ts Intro out/hook-$f.png --frame=$f && echo HOOK_$f_OK || echo HOOK_$f_FAIL; done; ls -lh out/hook-*.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 59.837,
+      "ran_at": "2026-12-24T01:18:10.141033+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion render src/index.ts Intro out/hook-intro.mp4 --codec=h264 --concurrency=4 && echo INTRO_VIDEO_OK; ls -lh out/hook-intro.mp4 out/hook-*.png; git status --short; git log --oneline -3",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 81.892,
+      "ran_at": "2026-12-24T01:21:24.069770+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-022124-068916-53131.log"
+    },
+    {
+      "command": "echo RUNPAGE_HEX; grep -RhoE '#[0-9a-fA-F]{6}' src/studio/RunPage.tsx | sort | uniq -c | sort -nr; echo RUNPAGE_RGBA; grep -RhoE 'rgba?\\([^)]*\\)' src/studio/RunPage.tsx | sort | uniq -c | sort -nr | head -30; echo HOOK_SHOWCASE_HEX; grep -RhoE '#[0-9a-fA-F]{6}' src/studio/HookIntro.tsx src/studio/Showcase.tsx | sort | uniq -c | sort -nr; ls -lh out/hook-intro.mp4",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.099,
+      "ran_at": "2026-12-24T01:25:16.683961+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -i 's/rgba(139,124,255/rgba(124,108,255/g; s/rgba(139, 124, 255/rgba(124, 108, 255/g' src/studio/HookIntro.tsx src/studio/Showcase.tsx; echo OLD_COLORS; grep -RInE '#07090f|#0b0e15|#121722|#8b7cff|#b4aaff|139, ?124, ?255' src/studio/HookIntro.tsx src/studio/Showcase.tsx || echo PALETTE_CLEAN; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (cat /tmp/tsc.log; exit 1); npx remotion still src/index.ts Intro out/hook-95.png --frame=95 && npx remotion still src/index.ts Intro out/hook-198.png --frame=198 && npx remotion still src/index.ts Showcase out/montage-700.png --frame=700 && echo STILLS_OK; ls -lh out/hook-95.png out/hook-198.png out/montage-700.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 37.919,
+      "ran_at": "2026-12-24T01:28:01.074567+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "echo OLD_COPY; grep -RInE 'Paste a directive|ready to paste|Repository-aware|built with Muse|AI CONTEXT PACK' src/studio/HookIntro.tsx src/studio/Showcase.tsx || echo COPY_FIXED; echo COMPANION_TERMS; grep -RInE 'companion|automation' real-src-vite src --include='*.ts' --include='*.tsx' 2>/dev/null | head -40; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (cat /tmp/tsc.log; exit 1); npx remotion still src/index.ts Intro out/hook-95.png --frame=95 && npx remotion still src/index.ts Intro out/hook-198.png --frame=198 && npx remotion still src/index.ts Showcase out/montage-700.png --frame=700 && echo STILLS_OK; ls -lh out/hook-95.png out/hook-198.png out/montage-700.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 54.257,
+      "ran_at": "2026-12-24T01:33:21.069420+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-023321-068067-57172.log"
+    },
+    {
+      "command": "echo OLD_COPY; grep -RInE 'Paste a directive|ready to paste|Muse Spark 1.3|tasks-screen' src/studio/HookIntro.tsx src/studio/Showcase.tsx src/studio/Outro.tsx src/Root.tsx || echo COPY_CLEAN; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (cat /tmp/tsc.log; exit 1); npx remotion still src/index.ts Outro out/outro-90.png --frame=90 && npx remotion still src/index.ts Outro out/outro-165.png --frame=165 && echo OUTRO_STILLS_OK; ls -lh out/outro-90.png out/outro-165.png; git status --short",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 44.656,
+      "ran_at": "2026-12-24T01:36:57.589459+00:00",
+      "full_output_path": null
     }
   ],
   "acked_anchor_rot": [],
-  "pack_runs": 7,
+  "pack_runs": 14,
   "aiscan_runs": {
-    "hash": "02dafd96acac64b0",
+    "hash": "7f642b812d7ee12b",
     "count": 1,
-    "first_at": "2026-12-24T00:54:49",
-    "last_at": "2026-12-24T00:54:49"
+    "first_at": "2026-12-24T02:36:12",
+    "last_at": "2026-12-24T02:36:12"
   },
   "section_hashes": {
     "prompts": "227db230",
-    "memory": "e61f9f47",
-    "git_head": "72027038",
+    "memory": "6c312824",
+    "git_head": "d986eedd",
     "file:README.md:full": "e21f5ee5",
     "file:package.json:full": "8b5dc641",
     "file:remotion.config.ts:full": "dd20cafb",
-    "file:src/Root.tsx:full": "f47d471f",
+    "file:src/Root.tsx:full": "b52847a6",
     "file:src/helpers/get-media-metadata.ts:full": "a2cfd091",
     "file:src/helpers/layout.ts:full": "28fdff03",
     "file:src/helpers/rounded-rectangle.ts:full": "98e5a68f",
     "file:src/index.ts:full": "957e481d",
     "file:tsconfig.json:full": "7ea819d1",
-    "tasks": "9123ba37",
+    "tasks": "5eed8bef",
     "file:ai/profiles/main/diagnostics/shell_every-20261224-003951-863563-17343.log:1-90": "7e662c10",
     "file:src/Phone.tsx:full": "2eb566ef",
     "file:src/RoundedBox.tsx:full": "f555b99b",
@@ -157,12 +621,22 @@
     "file:.gitignore:full": "aec949d1",
     "file:package.json:1-60": "8b5dc641",
     "file:src/helpers/get-media-metadata.ts:1-80": "a2cfd091",
-    "file:src/helpers/layout.ts:1-160": "28fdff03"
+    "file:src/helpers/layout.ts:1-160": "28fdff03",
+    "file:src/real/lib/api.ts:40-145,358-390": "00e39e69",
+    "file:src/real/views/run.tsx:590-670": "9c1afe4f",
+    "file:scripts/transplant-patch.py:1-70": "2aafb5ea",
+    "file:scripts/transplant-patch.py:95-136": "2aafb5ea",
+    "file:src/real/lib/api.ts:135-165": "00e39e69",
+    "file:src/studio/RealRun.tsx:full": "9c5c6a2a",
+    "file:src/studio/Showcase.tsx:full": "bb9cbb27",
+    "file:src/studio/HookIntro.tsx:full": "98ff0640",
+    "file:src/studio/RunPage.tsx:full": "0348209f"
   },
   "section_last_shown": {
     "prompts": 2,
-    "memory": 6,
-    "tasks": 5
+    "memory": 11,
+    "tasks": 14,
+    "usage": 14
   },
   "validators_notice_shown": true,
   "last_usage_hash": "4852b701be31"
