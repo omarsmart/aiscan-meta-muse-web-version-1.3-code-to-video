@@ -86,6 +86,27 @@ function mockFor(method: string, path: string): unknown {
       ],
     };
   }
+  if (clean.startsWith("/api/packs/") && clean.endsWith("/breakdown")) {
+    return {
+      totalTokens: 12053,
+      signalTokens: 9840,
+      signalPct: 82,
+      overheadTokens: 2213,
+      overheadPct: 18,
+      sections: [
+        { name: "FILE CONTENTS", tokens: 8120, pct: 67, kind: "files" },
+        { name: "PROJECT MEMORY", tokens: 1720, pct: 14, kind: "memory" },
+        { name: "TASKS", tokens: 640, pct: 5, kind: "tasks" },
+        { name: "GIT STATE", tokens: 520, pct: 4, kind: "git" },
+        { name: "SYMBOL INDEX", tokens: 1053, pct: 9, kind: "symbols" },
+      ],
+      files: [
+        { path: "src/studio/Intro.tsx", tokens: 2410, pct: 20 },
+        { path: "src/studio/Outro.tsx", tokens: 1480, pct: 12 },
+        { path: "src/real/views/run.tsx", tokens: 4230, pct: 35 },
+      ],
+    };
+  }
   if (clean === "/api/aiscan" && method === "GET") {
     return { text: MOCK_EDITOR_TEXT, hasLast: true };
   }
@@ -142,9 +163,47 @@ export async function request<T>(method: string, path: string, body?: unknown, r
   void retried;
   void ensureCsrf;
   void isBadCsrfError;
-  return mockFor(method, path) as T;
+    return mockFor(method, path) as T;
 }
-
+const MOCK_PACK_TEXT = [
+  "# ============================================================",
+  "# AI CONTEXT PACK",
+  "# ============================================================",
+  "# Generated: 2026-12-24T01:09:32+00:00",
+  "# Root: /home/omar-smart/Projects/videos/video-studio",
+  "# Content scope: src/studio/Intro.tsx, src/studio/Outro.tsx",
+  "# ============================================================",
+  "# STATE PULSE",
+  "# ============================================================",
+  "branch main, doing T2, reviews none",
+  "# ============================================================",
+  "# TASKS",
+  "# ============================================================",
+  "- [doing] T2 Studio shell and Tasks page",
+  "- [todo] T3 3D intro and outro",
+  "- [todo] T4 Remaining Studio pages",
+  "# ============================================================",
+  "# FILE CONTENTS",
+  "# ============================================================",
+  "### src/studio/Intro.tsx",
+  'import React from "react";',
+  "export const Intro = () => null;",
+].join("\n");
+if (typeof window !== "undefined" && !(window as unknown as { __mockFetch?: boolean }).__mockFetch) {
+  const realFetch = window.fetch.bind(window);
+  (window as unknown as { __mockFetch?: boolean }).__mockFetch = true;
+  window.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
+    const url = typeof input === "string" ? input : input instanceof URL ? input.href : input.url;
+    const path = url.startsWith("http") ? new URL(url).pathname : url.split("?")[0];
+    if (path.startsWith("/api/packs/") && !path.endsWith("/breakdown")) {
+      return new Response(MOCK_PACK_TEXT, { status: 200, headers: { "Content-Type": "text/plain" } });
+    }
+    if (path.startsWith("/api/")) {
+      return new Response(JSON.stringify(mockFor(init?.method ?? "GET", url)), { status: 200, headers: { "Content-Type": "application/json" } });
+    }
+    return realFetch(input, init);
+  }) as typeof window.fetch;
+}
 export const get = <T>(path: string): Promise<T> => request<T>('GET', path);
 export const post = <T>(path: string, body: unknown = {}): Promise<T> => request<T>('POST', path, body);
 export const put = <T>(path: string, body: unknown = {}): Promise<T> => request<T>('PUT', path, body);
