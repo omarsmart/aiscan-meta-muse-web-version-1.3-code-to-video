@@ -6,7 +6,6 @@
  */
 
 import { Config } from "@remotion/cli/config";
-
-Config.setRspack(true);
+Config.setInteractivityEnabled(false);
 Config.setChromiumOpenGlRenderer("angle-egl");
 Config.setVideoImageFormat("jpeg");

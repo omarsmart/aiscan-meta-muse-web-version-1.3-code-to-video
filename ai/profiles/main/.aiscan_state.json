@@ -1,5 +1,9 @@
 {
-  "applied_appends": {},
+  "applied_appends": {
+    "src/studio/PagesA.tsx": [
+      "10f8dce57a02db1ed901985f2bd11e653cdec1a8"
+    ]
+  },
   "applied_patches": {
     "e86798ee80c1bb319ced440614d4c6d54cb415cf": {
       "path": "remotion.config.ts",
@@ -138,6 +142,1428 @@
       "reason": "remove starter Scene composition",
       "pair_count": 3,
       "applied_at": "2026-12-24T01:40:16.141127+00:00"
+    },
+    "73760f4c68d1f02ef0890013efcfde2d3033963a": {
+      "path": "remotion.config.ts",
+      "reason": "disable rspack for studio preview",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T01:44:32.071339+00:00"
+    },
+    "e546346383253db91c37b62996c3839df9a2abb2": {
+      "path": "remotion.config.ts",
+      "reason": "disable studio interactivity for preview",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T01:56:58.058871+00:00"
+    },
+    "df32f624e3d1faf757bfe0e988bc5fd421ffd8af": {
+      "path": "src/studio/HookIntro.tsx",
+      "reason": "elegance intro",
+      "pair_count": 7,
+      "applied_at": "2026-12-24T02:12:19.559946+00:00"
+    },
+    "9d805792c519e18ddcb6a6a4f4f1a1089105a0de": {
+      "path": "src/studio/Outro.tsx",
+      "reason": "elegance outro",
+      "pair_count": 7,
+      "applied_at": "2026-12-24T02:12:19.563641+00:00"
+    },
+    "4ae0fbf6113c778a8dd0b721c5bed011080c90af": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "elegance captions montage",
+      "pair_count": 4,
+      "applied_at": "2026-12-24T02:12:19.607043+00:00"
+    },
+    "be7d0b862ac5cffdc234ec083b497d8398156ab3": {
+      "path": "src/studio/tokens.ts",
+      "reason": "vibrant elegant tokens",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T02:12:19.621261+00:00"
+    },
+    "6169cd60964dbae6334109edca77af3be7ae9b29": {
+      "path": "src/studio/HookIntro.tsx",
+      "reason": "remove unused raised",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T02:21:05.778842+00:00"
+    },
+    "8b6aa065ab00e479cd9d005341ade74290fa76e2": {
+      "path": "src/studio/Outro.tsx",
+      "reason": "remove unused raised",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T02:21:05.971566+00:00"
+    },
+    "df7bca540a5e034f414251534d0b7e14adc0f4f1": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "vibrant run scene caption",
+      "pair_count": 3,
+      "applied_at": "2026-12-24T02:21:05.973120+00:00"
+    },
+    "c662ef457b4f61c3786d68e08eb7f232802b873d": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "run scene logical scale fill frame",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T02:32:56.342766+00:00"
+    },
+    "6f8734427f685556a416dff6d1d77c85e8b8d982": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "proof captions theme vars caption size",
+      "pair_count": 13,
+      "applied_at": "2026-12-24T02:34:44.119787+00:00"
+    },
+    "3808bd9d6e9b1e3ba39fee5bd494da8a2d6bd780": {
+      "path": "src/studio/HookIntro.tsx",
+      "reason": "intro subtitle proof line",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T02:34:44.123162+00:00"
+    },
+    "654cd4cd23b6ff7bd8dbda809675a156025c8305": {
+      "path": "src/studio/RealRun.tsx",
+      "reason": "logical size match wrapper",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T02:42:06.909073+00:00"
+    },
+    "7db2484b72a0cedf0f370d3d84f53753ad4f737b": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "editor surface var",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T02:42:06.911196+00:00"
+    },
+    "833bd96b6821a5ad84fa83ff8f098e864d6d92dc": {
+      "path": "src/studio/RealRun.tsx",
+      "reason": "shell fills container not dvh",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T02:48:20.643035+00:00"
+    },
+    "ef246f87c29979d42715191aa72b9d49b450a810": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "import blueprint scenes",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T03:00:44.437381+00:00"
+    },
+    "5c5d455998e56f6a93fae5ed5a35fe4ff5449e7c": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "keep legacy intro exported",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T03:00:44.878156+00:00"
+    },
+    "733be8f0bbfe9efcda693be03c20c8c59d71ba12": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "keep legacy caption exported",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T03:00:45.210443+00:00"
+    },
+    "fe069559b737929e0b629356df850eaaefc39f7d": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "shorten run to blueprint pacing",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T03:00:45.650080+00:00"
+    },
+    "a8b6632f2ca271d83fc002ac6f0088c1fb128545": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "run caption pill replaces boxes",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T03:00:46.090873+00:00"
+    },
+    "d05e3ecf2b141158df74d449793798a54030f46c": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "blueprint sequence order",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T03:00:46.321512+00:00"
+    },
+    "06be0396820f06d8239021dffd637f2e5339e795": {
+      "path": "src/Root.tsx",
+      "reason": "import showcase frames",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T03:00:46.323633+00:00"
+    },
+    "601fa66b5c3d037d97a1f610902a23fc3a525f4d": {
+      "path": "src/Root.tsx",
+      "reason": "showcase duration from sequence",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T03:00:46.495636+00:00"
+    },
+    "bea7c84bd63f27bbdd0e274b5e255d5835d61068": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "import memory modes scenes",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:36:56.817219+00:00"
+    },
+    "1286627fed8a278b8a3b488a52de61aba116979a": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "keep montage exported",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:36:57.051333+00:00"
+    },
+    "301f3fc063f4937171543e925cd29d5c5552b5f2": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "frames include memory modes",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:36:57.175219+00:00"
+    },
+    "ad2ebe15d26a7ac16b63571e3b926b557a39a881": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "montage replaced by memory modes",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:36:57.348825+00:00"
+    },
+    "9c12f9064d25bd3b0bce85af4555624722f30181": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "import pages a",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:41:09.834432+00:00"
+    },
+    "4c75a1101989babe2fb19c3528ee52a3414580f8": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "frames include pages a",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:41:10.059858+00:00"
+    },
+    "55b387c03b4bd13faf2e6d02a048a9a8fe2dfff0": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "pages a after modes",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:41:10.230667+00:00"
+    },
+    "e4faa1791eb116a3835632ddc2b2f9547ca5e074": {
+      "path": "src/studio/ContextSafe.tsx",
+      "reason": "context panel below subheading",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:52:03.058413+00:00"
+    },
+    "9572bc5ba1f29dd8da64e51ac3d4bc0bc37337c7": {
+      "path": "src/studio/ContextSafe.tsx",
+      "reason": "context rows fit panel",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:52:03.458668+00:00"
+    },
+    "31dc18b4c6ec3f975f036d4330fd2136f4f72573": {
+      "path": "src/studio/ContextSafe.tsx",
+      "reason": "context row height fit",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:52:03.806740+00:00"
+    },
+    "2bc8c950f457bb9aa7b4eee8a67460dbe1d717b2": {
+      "path": "src/studio/ContextSafe.tsx",
+      "reason": "token line inside panel",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:52:04.093293+00:00"
+    },
+    "847a9d02ae019c85e4de469b3a18e7b07cd57a2c": {
+      "path": "src/studio/PagesA.tsx",
+      "reason": "memory grid spacing",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:52:04.386307+00:00"
+    },
+    "8aded662b47a41194e3047799cf8ca546d4947de": {
+      "path": "src/studio/PagesA.tsx",
+      "reason": "memory card height padding",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:52:04.726704+00:00"
+    },
+    "5adf52431b682b0e42d374f86dc2b18f34b53201": {
+      "path": "src/studio/PagesA.tsx",
+      "reason": "memory title line height",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:52:05.074203+00:00"
+    },
+    "b7bd0c51079071a25f1b9951b186e358acebbdf3": {
+      "path": "src/studio/PagesA.tsx",
+      "reason": "memory body two lines",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:52:05.521828+00:00"
+    },
+    "6f66dce030f95472a00ff6667c3a9a5a0fc6ba74": {
+      "path": "src/studio/PagesA.tsx",
+      "reason": "run scene imports",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:52:06.020384+00:00"
+    },
+    "46149cc3b0b13e807d746b2848639e97f1dabbba": {
+      "path": "src/studio/PagesA.tsx",
+      "reason": "cursor icon import",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:52:06.322959+00:00"
+    },
+    "0c6214588e0d23bfac68895ce763f282b6b25d42": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "import run scene2 pages b",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:52:06.327067+00:00"
+    },
+    "d800c8708675436e2f6352702a41d01339617a31": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "run longer animated",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:52:06.660440+00:00"
+    },
+    "3c5e5aab450895bfbda52631fdce8fdf623cd6e2": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "keep legacy run exported",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:52:07.042153+00:00"
+    },
+    "c479dbce941473e699bbec7dd038c1471d52256a": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "frames include pages b",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:52:07.372780+00:00"
+    },
+    "bcd57e98c7fbe99f63ae2674187431133fc61133": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "animated run in sequence",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:52:07.710371+00:00"
+    },
+    "6a900902d906fe829ec558c14e8d5b0be6fa064d": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "pages b after memory page",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T12:52:07.998641+00:00"
+    },
+    "8ee72ed4d7ad472f0f5c2b2aa8319616faf8b243": {
+      "path": "src/studio/PagesA.tsx",
+      "reason": "page frame duration prop",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:00:39.505405+00:00"
+    },
+    "a24cbd86489b2d4e15d7000c63b82c73c3a1982b": {
+      "path": "src/studio/PagesA.tsx",
+      "reason": "fade uses duration prop",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:00:39.838539+00:00"
+    },
+    "82fee3838ac7db1baa25e600512d39e938ac0b1f": {
+      "path": "src/studio/PagesA.tsx",
+      "reason": "run frame 240 fade",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:00:40.121429+00:00"
+    },
+    "a99cb05668c9c5a4baa709a27c63294a49fe699b": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "import pages c",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:00:40.124640+00:00"
+    },
+    "c08bde4965ce2800de06566b3e85f092d119155a": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "frames include pages c",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:00:40.401314+00:00"
+    },
+    "f1cf5ca8b5a1dad8d7e9bbead0d84965ef796f0b": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "pages c after library",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:00:40.639634+00:00"
+    },
+    "bf9f48992b31ddff9dd68949ee35ec80b4ee454f": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "import finale scenes",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:10:29.983280+00:00"
+    },
+    "ea93a9af601958e80adedd60856af57f69f4ba11": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "frames include finale",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:10:30.209972+00:00"
+    },
+    "52707fb6242831c136ef3a9c8d096653de04b060": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "finale after settings",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:10:30.440123+00:00"
+    },
+    "e2250068f9c474311897fd08364384b8168b0164": {
+      "path": "src/studio/PagesA.tsx",
+      "reason": "chip never wraps",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:25:36.437258+00:00"
+    },
+    "b4ab19e9933e7f228d653213348e59c31fe9ecb1": {
+      "path": "src/real/lib/api.ts",
+      "reason": "mock history library reviews",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:34:23.188238+00:00"
+    },
+    "2dade5848093a57cac6a273b11a11a9f2eb6d7d2": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "import real pages",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:34:23.190877+00:00"
+    },
+    "4879fc74b126b501b6efacdca5929e3a4a8faefe": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "real reviews in sequence",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:34:23.364920+00:00"
+    },
+    "a9ecec7ab4ee13ac5432ec840892b4c60d5f0b81": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "real library in sequence",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:34:23.545992+00:00"
+    },
+    "6bfcd043015f3611d52f5da3065c92791b644ead": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "real history in sequence",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:34:23.776600+00:00"
+    },
+    "09755e1270a83bd290dc2a9b78b3ed676aa70c79": {
+      "path": "src/real/lib/api.ts",
+      "reason": "mock all remaining pages",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:51:45.273318+00:00"
+    },
+    "135edd0e2366faf416d5470bd6adfbe6ba046d90": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "import all real pages",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T13:51:45.276810+00:00"
+    },
+    "7b72b34de823436b86e25e74e0236e64752952f0": {
+      "path": "src/real/lib/api.ts",
+      "reason": "agent look shell fields",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T14:03:10.713211+00:00"
+    },
+    "3792e49bfbab9b5a6b62e0cb41c45dd76b2c426c": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "vibrant skin override",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T14:08:14.101446+00:00"
+    },
+    "488b7e37c85058984078de8c4d33ce2e226514b9": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "complete vibrant skin actual vars",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T14:13:26.388299+00:00"
+    },
+    "94956e98b7318ba241bc25330a9462f6a9028d94": {
+      "path": "src/real/lib/api.ts",
+      "reason": "agent provider fields",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T14:21:42.574680+00:00"
+    },
+    "11cec9a44e7c0d9739c88156c53db8710c56e57a": {
+      "path": "src/real/lib/api.ts",
+      "reason": "tokens estimated",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T14:21:42.755076+00:00"
+    },
+    "da332b1a75c5c2dcab5a10e58f18d9c70322b6b1": {
+      "path": "src/real/lib/api.ts",
+      "reason": "config groups for settings",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T14:34:51.297322+00:00"
+    },
+    "fdfd9503054159e2af3ac2b83b9db15b3524516e": {
+      "path": "src/real/lib/api.ts",
+      "reason": "agent transcripts seed",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T14:34:51.476632+00:00"
+    },
+    "7c8c0fccc37d629eabb966d99110ca7cae62d30b": {
+      "path": "src/real/lib/api.ts",
+      "reason": "config wrapper shape",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T14:43:24.113893+00:00"
+    },
+    "221df100b9ef01189d35985d0f9f47307db0a717": {
+      "path": "src/real/lib/api.ts",
+      "reason": "config subroutes guard",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T14:43:24.342223+00:00"
+    },
+    "1539a2e6cdcaeb97d1c1f40d8952a5cb8a00a454": {
+      "path": "src/real/lib/api.ts",
+      "reason": "config spec help scopes",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T14:58:06.833486+00:00"
+    },
+    "0a2fc43e40769c08355b7af00b4c1aaf53a0b1ca": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "indicator wraps card not word",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T14:59:56.336101+00:00"
+    },
+    "0771192350bb71705775bbf1b5af962e27662f98": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "label flips below near top",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T14:59:56.561422+00:00"
+    },
+    "c4b618cd04adae81d0bbe7cb0452f3023b24f08a": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "search anchor text",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T14:59:56.793500+00:00"
+    },
+    "ec79cdccf21268387ae66cce313924f68ae3f4e1": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "nav order rail data",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:02:08.712152+00:00"
+    },
+    "71f603bd390075a6a0c4696e48dc6b9aac7d51ad": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "nav order rail render",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:02:08.888995+00:00"
+    },
+    "f2a3910cf70a606c336db3a5378bb3e7da904a11": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "violet wash not black fade",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:06:29.247537+00:00"
+    },
+    "17b96391a0278b344579653ada67d120131b40dd": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "wash color",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:06:29.683405+00:00"
+    },
+    "1e459459a4689864fabb4dab526a32569a1f47af": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "drifting sparkles",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:06:29.912152+00:00"
+    },
+    "9b346f27281e6bf02d056d36d5726322c6c1b33f": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "stop climb at element size",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:06:48.387891+00:00"
+    },
+    "07efe35951b9461256a2b50fb198cb383b4b86d5": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "label on top edge always",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:06:48.785466+00:00"
+    },
+    "fe5e694b3d79ba2b71a4d7ae2f607827746a8c12": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "search anchors are real elements",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:06:48.959943+00:00"
+    },
+    "a7abd184c42836a568e0e4033690e9c3c71488b7": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "agent second anchor is the chip",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:06:49.187669+00:00"
+    },
+    "5e6c1368ee5604e113627aa2bcc7858645ef2042": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "reviews anchor not heading",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:06:49.470807+00:00"
+    },
+    "b84fb25f7da80f67e285d8d684f01e0dfdd79497": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "anchor alternatives",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:08:56.806208+00:00"
+    },
+    "3a237318f6269e055143ea0c18a75d9a66b72211": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "fallback anchor wording",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:08:57.195826+00:00"
+    },
+    "71c48ad7c1cd6662aa75396a70e3bff45d107461": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "library fallback",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:08:57.428039+00:00"
+    },
+    "58f63008c203d2e458c2b28c76eeb4d5ba535367": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "history fallback",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:08:57.602239+00:00"
+    },
+    "0eab943157cf194e83e288c2b30819ba49c35410": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "packs fallback",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:08:57.776601+00:00"
+    },
+    "0919c91ff6a0bde4ac61116f41991068f22362e7": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "settings fallback",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:08:57.947932+00:00"
+    },
+    "db8d98b8b5f637d99db5f24cbccdeae2cee7a945": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "ring grow in",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:09:53.489937+00:00"
+    },
+    "7658d087fdbe9bbcf9f3bf10a9a26297af055ea3": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "label slide in",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:09:53.716706+00:00"
+    },
+    "de5713e9fa12f7953c57240f9e6c8ba38b64543f": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "mock top sheen",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:09:53.890106+00:00"
+    },
+    "ede6765e3140c87ec69d2aefd6233b5ca47122ac": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "find elements earlier",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:13:56.896347+00:00"
+    },
+    "cc7f0fead7f69e9b298aa195505dbf752db0bb18": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "staggered page entrance",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:13:57.179333+00:00"
+    },
+    "86f491974ad38684c8b3dd49f5056f40a163ac8b": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "nav element ref",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:15:41.324468+00:00"
+    },
+    "49a819fb5041af8dc9a947ba372377fe0772d20e": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "find active nav item",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:15:41.549317+00:00"
+    },
+    "bce89d680fc5595e906688c88b479b50e67e44fc": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "animate active nav item",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T15:15:41.776815+00:00"
+    },
+    "da09bb6513b46d7e96d577152a26dff157ec87d7": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "ghost page name",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:00:45.732837+00:00"
+    },
+    "01abf908b5d5a6081dde48038b94747daa8112ea": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "caption breathing dot",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:00:45.900870+00:00"
+    },
+    "8f35a1ee9f6910a0950547782435ba5f55c7ae32": {
+      "path": "src/real/lib/api.ts",
+      "reason": "choice spec options array",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:10:07.389065+00:00"
+    },
+    "0706a58f1c4001b6023340b19cea7ab487769fba": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "exit timing",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:12:10.373451+00:00"
+    },
+    "4f073034a366a3e73e4113a39c5a93d35caecc97": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "mock exit ease",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:12:10.651531+00:00"
+    },
+    "785f06b88e1f317fd4d0e49bb0d2f22dce3f46af": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "rail exit fade",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:12:10.939545+00:00"
+    },
+    "bcf0a68eb83175da9a02194e7aecb09197419651": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "caption exit fade",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:12:11.227714+00:00"
+    },
+    "ab6f90bc29612a113a7eb539879c99717bccfa5e": {
+      "path": "src/real/lib/api.ts",
+      "reason": "spec options everywhere",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:16:03.691042+00:00"
+    },
+    "b6869eb87d592830541b4727ec0f6906e19ad6a9": {
+      "path": "src/real/lib/api.ts",
+      "reason": "config list fields",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:16:03.855536+00:00"
+    },
+    "7fdf916777447da066b3fce1f407f2dcdc119a48": {
+      "path": "src/real/lib/api.ts",
+      "reason": "cadence endpoint exact shape",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:23:16.845502+00:00"
+    },
+    "2d9b9ec4b1536ebb00c0e0eb2fb86ddd32870481": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "drop invented pages imports",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:29:31.446779+00:00"
+    },
+    "3426a1ca225502223e4dc411cb55a64f8014813f": {
+      "path": "src/real/lib/api.ts",
+      "reason": "cadence settings values",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:29:31.454676+00:00"
+    },
+    "b4b35bcd434214b7de37c537cdb7578f4f92ecbd": {
+      "path": "src/real/lib/api.ts",
+      "reason": "find endpoint for suggestions",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:29:31.741755+00:00"
+    },
+    "58f7e68e853ad1c057dcbf4ee6fb2bda89670357": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "ghost parallax faster",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:30:05.420207+00:00"
+    },
+    "8d6961bf852a5e2c68507e7361e32abe9fc83360": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "orb parallax",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:30:05.600448+00:00"
+    },
+    "dec40e6ad365210359c83c6cf5447a55395d2ac1": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "floor glow",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:30:05.770169+00:00"
+    },
+    "6ab15f7397f5e04df1f3bf3ac5b34a37c3cdee4a": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "pills parallax counter",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:30:05.941423+00:00"
+    },
+    "5d6c40e82f84c7139d0a2ff41bd6a37498414f1e": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "hero centers state",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:30:30.784223+00:00"
+    },
+    "c1a44cfa285bd9192b40e351e03629638d482f03": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "measure hero centers",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:30:30.960011+00:00"
+    },
+    "545e8417453be43afd3cb02bde09c9e1d21f8026": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "tilt toward hero",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:30:31.135518+00:00"
+    },
+    "59cb70ead52b2784bfd1c32becf1cf16864a7885": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "apply hero tilt",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:30:31.308215+00:00"
+    },
+    "bc04c3d4a041437e64573f476eceef49dd90a84e": {
+      "path": "src/studio/Finale.tsx",
+      "reason": "drop dead PagesA import",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:37:19.422666+00:00"
+    },
+    "43c02c74810e0368dd4e5ebdee340ba207b877f5": {
+      "path": "src/studio/Finale.tsx",
+      "reason": "local Chip and Reveal",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:37:19.647210+00:00"
+    },
+    "f3843babf81d6db9bad69828ca0e941bb123784a": {
+      "path": "src/studio/Finale.tsx",
+      "reason": "bridge directives current files",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T16:37:19.923021+00:00"
+    },
+    "d91191e7681675aad2e22b0920f3ad755ae38363": {
+      "path": "src/real/views/settings.tsx",
+      "reason": "guard suspect maps",
+      "pair_count": 6,
+      "applied_at": "2026-12-24T16:41:19.823082+00:00"
+    },
+    "3e15687210adcac98ed9d8ade0d2e9909d923a54": {
+      "path": "src/real/lib/api.ts",
+      "reason": "find suggestions key",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:41:19.831420+00:00"
+    },
+    "07a6ae6657e0e2e8997f8987d74980841d08d885": {
+      "path": "src/real/views/settings.tsx",
+      "reason": "guard cfg effective",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T16:45:17.118098+00:00"
+    },
+    "909bc5374f169bdeb0c8dc06a0d92490a556fa07": {
+      "path": "src/real/lib/api.ts",
+      "reason": "cfg effective values",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:46:08.561471+00:00"
+    },
+    "9bd037d2b7aad2472d2c3c6da69924e1624dc077": {
+      "path": "src/real/lib/api.ts",
+      "reason": "scopes warnings path flat",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:46:08.735847+00:00"
+    },
+    "699082ea9cd90074b45a342b64ca04b9a1150008": {
+      "path": "src/studio/Finale.tsx",
+      "reason": "Reveal fill opt-in",
+      "pair_count": 3,
+      "applied_at": "2026-12-24T16:47:42.277977+00:00"
+    },
+    "977151eaa79585717f773cc3344c765ada194f6e": {
+      "path": "src/studio/Finale.tsx",
+      "reason": "chip strong and default color",
+      "pair_count": 3,
+      "applied_at": "2026-12-24T16:48:51.253961+00:00"
+    },
+    "d84fee00a977f15220f959bec0b3a87332d45736": {
+      "path": "src/studio/Finale.tsx",
+      "reason": "proof log current receipts",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T16:48:51.427892+00:00"
+    },
+    "f1f540e20d9d5d1e94251fd8972e36a4707badb8": {
+      "path": "src/real/lib/api.ts",
+      "reason": "tokens numeric fields",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T16:58:59.840013+00:00"
+    },
+    "0c76e505b7958ae7cd5de597ae5e1a8aa1efb2d1": {
+      "path": "src/studio/TitleProblem.tsx",
+      "reason": "problem card body repeat",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T17:01:02.852339+00:00"
+    },
+    "205a2aabf6c01fb98c25d3b18a7fe326d1ba620d": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "nav focus no clip",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T17:09:03.089519+00:00"
+    },
+    "35c05e0517c402499deb9ac902b5c4c7062598b9": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "hero scale no clip",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T17:10:06.945504+00:00"
+    },
+    "955adbd90d7a4d5210daaf986c66673e603e40da": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "enhance hero indicator",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T17:56:08.893817+00:00"
+    },
+    "313660f43f2ff1d34b1cd7968f1803719ccdf3a2": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "enhance nav indicator",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T17:56:27.620650+00:00"
+    },
+    "ea34d879ef5fe28cd937077b7791f777a1f902db": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "enhance top indicator line",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T17:57:24.422300+00:00"
+    },
+    "f91f23380a24c35a0384d21cb076cdd1de77f3e6": {
+      "path": "src/studio/kit.tsx",
+      "reason": "enhance progress bar",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T18:00:51.676562+00:00"
+    },
+    "cfc588ee566a4392ff7fb911a569cbbf443ab04d": {
+      "path": "src/real/lib/api.ts",
+      "reason": "short agent model name",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T18:24:13.410793+00:00"
+    },
+    "fed55d8e6ce84d7a402189e5fc1c1289bbbae08e": {
+      "path": "src/real/lib/api.ts",
+      "reason": "seed agent session",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T18:24:13.705504+00:00"
+    },
+    "81dcff0904f16207767577721fafc6c6dcf6a3a7": {
+      "path": "src/real/lib/api.ts",
+      "reason": "agent transcript events",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T18:24:13.996447+00:00"
+    },
+    "e9521c3653789a94f01a9f90a40f36392481ba22": {
+      "path": "src/real/lib/api.ts",
+      "reason": "run log lines match agent block",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T18:24:14.394462+00:00"
+    },
+    "0c14043640664783acbf805e45c13e95538e74bc": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "pin run log inside mock",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T18:24:14.403915+00:00"
+    },
+    "ffa38ead9f44973056a95d6074658e0d5b0f974b": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "agent hero targets",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T18:24:14.685208+00:00"
+    },
+    "ebcef2ff712f78ecbd2316ca44466c3c2f6b98a6": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "agent caption",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T18:24:14.978854+00:00"
+    },
+    "19bf0ca3e4e2a9a06b248ece26d5ef2f03302126": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "shorten saved model pref",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T18:36:59.502755+00:00"
+    },
+    "677dd4fbc4462edc117e26119824c4a3f202e6c4": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "run log lane",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T18:36:59.788031+00:00"
+    },
+    "302b9c40173eec8237028c608cc4debf3e34645d": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "agent hero targets block",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T18:37:00.157884+00:00"
+    },
+    "e78e5a52f9726c2750e11600a7eb0f1a9c4c313b": {
+      "path": "src/real/lib/api.ts",
+      "reason": "agent session real goal",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T18:37:00.179875+00:00"
+    },
+    "e67fdb7f0789acda63222c8d578b473182d5a0d2": {
+      "path": "src/real/lib/api.ts",
+      "reason": "agent transcript goal",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T18:37:00.479080+00:00"
+    },
+    "fccdd5051e2754e05fcf2cfa148d1fe7bb0e2191": {
+      "path": "src/real/lib/api.ts",
+      "reason": "append real agent response",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T18:37:00.709579+00:00"
+    },
+    "5a0bb9e5673cacf87abaff88c4df7a0e98d6c681": {
+      "path": "src/real/lib/api.ts",
+      "reason": "run log turn 23",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T18:37:00.934807+00:00"
+    },
+    "454634dc5a80ad74c129f36e45cc2153606fa7da": {
+      "path": "src/real/lib/api.ts",
+      "reason": "agent transcript matches the real turn 23 exchange",
+      "pair_count": 3,
+      "applied_at": "2026-12-24T18:58:46.850675+00:00"
+    },
+    "d0c0abc383f2f95c48e3677ca985f41794d2b7ec": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "agent starts at top, highlights block then Run OK, scrolls to appended response",
+      "pair_count": 8,
+      "applied_at": "2026-12-24T18:58:46.869586+00:00"
+    },
+    "5efe53909744da9cca7f77beab6724a3703604b1": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "agent scene gets 180 frames for scroll and response hold",
+      "pair_count": 3,
+      "applied_at": "2026-12-24T18:58:46.885280+00:00"
+    },
+    "78e585d2e63f9105f71ff12701296cfd346d7ca2": {
+      "path": "src/real/views/search.tsx",
+      "reason": "search mounts already searched so receipts are on screen",
+      "pair_count": 3,
+      "applied_at": "2026-12-24T19:02:18.857614+00:00"
+    },
+    "20c3b0267c3080b953d26f9789bb90cd3d14a75e": {
+      "path": "src/real/lib/api.ts",
+      "reason": "real tree, real editor content, agent search receipts",
+      "pair_count": 3,
+      "applied_at": "2026-12-24T19:02:18.861183+00:00"
+    },
+    "dfc6e1782ec571222fb9565576921071583ea66f": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "hero targets and files caption match what is on screen",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T19:02:18.863617+00:00"
+    },
+    "2c8065bd8d44aeac205363682d0058be6fdf6934": {
+      "path": "src/real/lib/api.ts",
+      "reason": "library seed matches real skills starter kit and prompt log",
+      "pair_count": 3,
+      "applied_at": "2026-12-24T19:06:26.948823+00:00"
+    },
+    "649ec66c4e5e202581bfeeb54994ade18e631575": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "library caption and hero targets match real screen",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T19:06:26.951243+00:00"
+    },
+    "b43ad6b9c8c84f8fcd86fbc1781e186cde3696fa": {
+      "path": "src/real/lib/api.ts",
+      "reason": "agent seed matches real layout",
+      "pair_count": 7,
+      "applied_at": "2026-12-24T19:16:53.925978+00:00"
+    },
+    "eda7db95f4a685be69cf148904b30a0b909a4bfe": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "agent layout proportions and log below user card",
+      "pair_count": 3,
+      "applied_at": "2026-12-24T19:16:53.928718+00:00"
+    },
+    "d6d079cfac48146d4febd2f4f3f0adb0b3930751": {
+      "path": "src/real/components/agent-timeline.tsx",
+      "reason": "block expanded like real screenshot",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T19:17:48.885774+00:00"
+    },
+    "d0a6080c69a4c7423a4b78adb15b5f7972870597": {
+      "path": "src/real/lib/api.ts",
+      "reason": "run log 43 entries",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T19:17:48.889242+00:00"
+    },
+    "c3817066bbab360e2fe36461b921bca1d48760be": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "natural edge margin and autopilot caption",
+      "pair_count": 3,
+      "applied_at": "2026-12-24T19:27:34.615671+00:00"
+    },
+    "7d7ee9df728499370936108c94c7f90be3cbf0d6": {
+      "path": "src/real/lib/api.ts",
+      "reason": "files tree and editor match real view",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T19:27:34.622474+00:00"
+    },
+    "59c6f59543b6d202b1f1d76f2cee02de03392300": {
+      "path": "src/real/views/files.tsx",
+      "reason": "initial tree state matches real view",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T19:27:34.665165+00:00"
+    },
+    "db40a5d29b22a868cd3959abf4c1517f3ed86199": {
+      "path": "src/real/lib/api.ts",
+      "reason": "git status log show match real view",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T19:42:46.802834+00:00"
+    },
+    "965ba83dbb1a26545ff4bf386e57d7c36bdf5ea9": {
+      "path": "src/real/views/git.tsx",
+      "reason": "auto select vibrant palette commit",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T19:42:46.808762+00:00"
+    },
+    "3f9fe7de133afb7700b5f766364557429e58530c": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "git caption matches screen",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T19:42:46.812222+00:00"
+    },
+    "a1453bdfc31c6e613e9af5e741e3865384909d83": {
+      "path": "src/real/views/tasks.tsx",
+      "reason": "show done by default",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T19:49:07.119171+00:00"
+    },
+    "6fde35648e86d4a409220ca17aa8a546114c0224": {
+      "path": "src/real/lib/api.ts",
+      "reason": "tasks match real board",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T19:49:07.141793+00:00"
+    },
+    "37fae140246d96f83faaa69caf7bf4321730ddaa": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "tasks caption matches screen",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T19:49:07.154326+00:00"
+    },
+    "665a97614844b13cd1748acab0e1e392c5f11893": {
+      "path": "src/real/lib/api.ts",
+      "reason": "reviews match real view",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T19:54:43.045556+00:00"
+    },
+    "fc66297002f7c4172b80305f8b3e51ee26539a4d": {
+      "path": "src/real/views/reviews.tsx",
+      "reason": "auto select R2",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T19:54:43.058962+00:00"
+    },
+    "df53cb174418f8b6ba05aefa88c2c15903fa48dd": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "reviews caption matches screen",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T19:54:43.067605+00:00"
+    },
+    "44f2a8dfb70688806ac95ffe9f7596cdfc42653b": {
+      "path": "src/real/lib/api.ts",
+      "reason": "history matches real view",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T19:59:15.084073+00:00"
+    },
+    "be092e4dbb6d19b377681015e12260fe94d3bf25": {
+      "path": "src/real/lib/api.ts",
+      "reason": "history diff matches eda7db95",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T19:59:15.753857+00:00"
+    },
+    "c4b90b2d5055f597d25aabe2f873b6928b63ac1d": {
+      "path": "src/real/views/history.tsx",
+      "reason": "auto select eda7db95",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T19:59:15.784984+00:00"
+    },
+    "9bdfc90226f861497e73d83908a635970eac236d": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "history caption matches screen",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T19:59:15.825583+00:00"
+    },
+    "3a25b305ef7ae7eaf69b234718d908102fe3801a": {
+      "path": "src/real/lib/api.ts",
+      "reason": "packs match real view",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:04:10.566530+00:00"
+    },
+    "d998a3558a4542ea6b325898f5a8cdc615d7a841": {
+      "path": "src/real/lib/api.ts",
+      "reason": "pack breakdown matches newest pack",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:04:11.339048+00:00"
+    },
+    "6b72a96ab3a6e0cdf61bb5374bd27ca69426b544": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "packs caption matches screen",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:04:11.378345+00:00"
+    },
+    "9fdb715d01c4532aa03177d0c576cc62b37daedb": {
+      "path": "src/real/lib/api.ts",
+      "reason": "overview open tasks match real view",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:10:46.635562+00:00"
+    },
+    "9dadb7b4d54cdd703be8746cbf5995244690ad34": {
+      "path": "src/real/views/overview.tsx",
+      "reason": "overview reviews query",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:10:46.648780+00:00"
+    },
+    "c74177ac2a22a3c76a3d7e0b9597ab54d9f49669": {
+      "path": "src/real/lib/api.ts",
+      "reason": "overview reviews match real view",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:10:47.346377+00:00"
+    },
+    "5a254fae81359938fa9a6e9cc65621ba1f11cb32": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "overview scrolls down",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:10:47.360324+00:00"
+    },
+    "395f79bb9f498be6e586542bb751bda5392f2014": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "overview longer scene caption",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:10:48.192816+00:00"
+    },
+    "578104f801c3bd74edef0de8686ecd5b1e8f5099": {
+      "path": "src/real/lib/api.ts",
+      "reason": "cadence entry scope and problem fields",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:17:50.201828+00:00"
+    },
+    "2d4017c84589f4c560e56001c38245d16bdac2d5": {
+      "path": "src/real/lib/api.ts",
+      "reason": "cadence entries match real 46",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:17:50.652001+00:00"
+    },
+    "c5d1ef6c85bc5cf2344ea4746d917ddb743f8774": {
+      "path": "src/real/lib/api.ts",
+      "reason": "cadence summary next pack 27",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:17:51.348515+00:00"
+    },
+    "ef48fc0df6f986d527af7e005fed9596a959753c": {
+      "path": "src/real/views/settings.tsx",
+      "reason": "open on context cadence",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:17:51.363613+00:00"
+    },
+    "2c1e90c3e01715b496e6faf7a50c9ba1301d6858": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "settings hero targets cadence",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:17:51.375281+00:00"
+    },
+    "512d656650ed50b17a21d28c5b7c6288d2b616d4": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "settings caption cadence",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:17:51.917555+00:00"
+    },
+    "4447bc626428758d3897e85faff2f6390eb78470": {
+      "path": "src/real/lib/api.ts",
+      "reason": "overview T2 real title priority",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:17:52.776736+00:00"
+    },
+    "be416f5787b8267ca6e349b3b0b0aae9451ece05": {
+      "path": "src/studio/Finale.tsx",
+      "reason": "bridge settings icons",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:25:58.870787+00:00"
+    },
+    "b15a7e7b086bded9b13cc27a36c26ea0ff49c1c3": {
+      "path": "src/studio/Finale.tsx",
+      "reason": "bridge settings scene after bridge",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:25:59.441603+00:00"
+    },
+    "942d991e3e12964849b6c9d027293019f46cdc1e": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "import bridge settings scene",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:25:59.458916+00:00"
+    },
+    "c60d16cdaa401e5902d88ca8a7c7f574e23cbcfc": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "frames include bridge settings and overview scroll",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:25:59.991515+00:00"
+    },
+    "2c16f50b43621e7ac136c28d62b8f12452e6507d": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "overview sequence 180",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:26:00.593772+00:00"
+    },
+    "e8915a415deb1418bd8fc0cf9dd5b68bb3feb3f6": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "bridge settings next to bridge",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:26:01.419459+00:00"
+    },
+    "1a4479cae0aa529c35327f429104cc8ad5c1a499": {
+      "path": "src/studio/Finale.tsx",
+      "reason": "bridge settings standalone imports",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:34:42.955647+00:00"
+    },
+    "a9f0e5f8c683c3beaab2be171c8c1e21ded67cae": {
+      "path": "src/studio/Finale.tsx",
+      "reason": "meta logo top left chat",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:40:11.504907+00:00"
+    },
+    "00713a93d4a705d4ef2172e2c5788ac387df866b": {
+      "path": "src/studio/Finale.tsx",
+      "reason": "meta logo mark",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T20:40:12.163789+00:00"
+    },
+    "330555c92f3628530af5645a92d9b586393e3545": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "wire 8 missing README pages",
+      "pair_count": 7,
+      "applied_at": "2026-12-24T21:12:16.933232+00:00"
+    },
+    "a205b0c9b81cd247934a171f41337ce99549a1ab": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "uniform button heights per row on Run page",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T21:34:33.211278+00:00"
+    },
+    "dc89d61042e7a3238edcd7a546fbf69a663531fa": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "run actionbar clipboard width and compact rows",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T21:42:40.785672+00:00"
+    },
+    "feafc376feb99714983ef6b4f8181c84886785c9": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "sidebar nav compact to stop bottom clipping",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T21:42:40.960961+00:00"
+    },
+    "fdee71f301eeca383391c965ecf065750df8ea5f": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "force desktop run layout and equal clipboard widths",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T21:52:53.677806+00:00"
+    },
+    "8f2be4c8e481327e00ec4e431e6214850ca714f5": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "import mobile scenes",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T22:22:26.876769+00:00"
+    },
+    "2150288865f9098475ca71066c80b91a8b7b75a4": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "add mobile frames to total",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T22:22:27.057592+00:00"
+    },
+    "9e79700bccb3d55b90f3abc4a72ee6eb22203d70": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "insert mobile sequences before proof",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T22:22:27.235462+00:00"
+    },
+    "1cddb0ed6fbb177440cf67c86e33506350e24a1d": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "use real desktop bridge scene",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T22:35:35.401246+00:00"
+    },
+    "8dd4dad96d42ea2e9c48cfc83e83c5cb50e84395": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "drop bridge settings import",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T22:44:53.106878+00:00"
+    },
+    "52ce0c18e2b7542dbf81e2c1ce8106c72d9e3526": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "remove bridge settings frames from total",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T22:44:53.227531+00:00"
+    },
+    "839d5bb99b10cbc7432c60906a9a98c9f9a8ac65": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "remove old bridge settings sequence",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T22:44:53.401956+00:00"
+    },
+    "6420edb3a98544d888d3395699a3437dac561439": {
+      "path": "src/studio/Finale.tsx",
+      "reason": "restore proof log lines and stats",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T22:49:08.267990+00:00"
+    },
+    "dea1fec4e05b8e88d7dfb832a22b62f8323349d0": {
+      "path": "src/studio/Finale.tsx",
+      "reason": "de-volatile proof memory stats",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T22:50:52.593570+00:00"
+    },
+    "828b60dfff9641fc0f148b22a1829bea381e237f": {
+      "path": "src/studio/Finale.tsx",
+      "reason": "de-volatile proof memory stat card",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T22:50:52.771741+00:00"
+    },
+    "1f536eb0cac17307554f430568435007a782106b": {
+      "path": "src/studio/BridgeReal.tsx",
+      "reason": "elegant 3d tilt bridge frame steps sheen",
+      "pair_count": 4,
+      "applied_at": "2026-12-24T23:01:30.343352+00:00"
+    },
+    "102816303553847a7ca23fc266da45649757a2d7": {
+      "path": "src/studio/Mobile.tsx",
+      "reason": "elegant 3d phones turn inward sheen",
+      "pair_count": 3,
+      "applied_at": "2026-12-24T23:01:30.347717+00:00"
+    },
+    "d18c786d117e36a7804980e42877da54a51a497f": {
+      "path": "src/studio/MissingPages.tsx",
+      "reason": "elegant 3d terminal panel and cards",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T23:01:30.351703+00:00"
+    },
+    "fcdc9d0d2f0b410c36b15a37e8f7fc0fc408e64f": {
+      "path": "src/studio/Finale.tsx",
+      "reason": "elegant 3d reveal tilt proof wall",
+      "pair_count": 5,
+      "applied_at": "2026-12-24T23:01:30.366759+00:00"
+    },
+    "0abcff00c4996811d8ba5319272a80c409716e89": {
+      "path": "src/studio/TitleProblem.tsx",
+      "reason": "intro world class 3d stage find anchors",
+      "pair_count": 6,
+      "applied_at": "2026-12-24T23:13:23.711589+00:00"
+    },
+    "4ac59389e347cc70d1299ea3e5de516a4181f414": {
+      "path": "src/studio/TitleProblem.tsx",
+      "reason": "intro mock desktop swing balance",
+      "pair_count": 4,
+      "applied_at": "2026-12-24T23:18:08.063518+00:00"
+    },
+    "ced8466aadf31c2c25fddd87ac6b11b62aaea4dd": {
+      "path": "src/Root.tsx",
+      "reason": "RunScreen composition for desktop texture",
+      "pair_count": 1,
+      "applied_at": "2026-12-24T23:27:08.098222+00:00"
+    },
+    "2de40e8a0e3bd6ae87102f7917ef50de53fbfb01": {
+      "path": "src/studio/TitleProblem.tsx",
+      "reason": "desktop3d imports and timing",
+      "pair_count": 2,
+      "applied_at": "2026-12-24T23:27:08.102760+00:00"
+    },
+    "6ccfbad46538285d1e9f944218675f1a28ccb477": {
+      "path": "src/studio/Desktop3D.tsx",
+      "reason": "brighten run screen texture",
+      "pair_count": 4,
+      "applied_at": "2026-12-24T23:34:43.447825+00:00"
+    },
+    "b22b6e39e63912a1a07db3a1eefc4fd6ac70f256": {
+      "path": "scripts/make-voice.py",
+      "reason": "fix overlapping voice segments, comma phrasing, earlier starts",
+      "pair_count": 7,
+      "applied_at": "2026-12-25T00:53:19.473059+00:00"
+    },
+    "2dd2bffb3162005ebcaaad9963684c867e8b3214": {
+      "path": "scripts/make-voice.py",
+      "reason": "shorten lsp project-modes and tight segments",
+      "pair_count": 5,
+      "applied_at": "2026-12-25T00:54:06.445423+00:00"
+    },
+    "1007cf234e4185d4b291f247be7e12c9c12daa84": {
+      "path": "scripts/make-voice.py",
+      "reason": "lsp segment drop callers to clear 5 frame overlap",
+      "pair_count": 1,
+      "applied_at": "2026-12-25T00:54:55.077281+00:00"
+    },
+    "2dddfe838d875bb38939ef96cdc13a1ac51f6b6a": {
+      "path": "src/studio/Showcase.tsx",
+      "reason": "wire Ezinne voice segments and ducked music bed",
+      "pair_count": 3,
+      "applied_at": "2026-12-25T01:19:19.589385+00:00"
+    },
+    "6c89a2c13975f60df11f6c7c4c09cb237afc51b2": {
+      "path": "src/studio/RealRun.tsx",
+      "reason": "deterministic settle (fonts ready + double rAF) and disable wall-clock CSS animation/transition inside studio root",
+      "pair_count": 1,
+      "applied_at": "2026-12-25T18:33:53.093268+00:00"
+    },
+    "8e7c8fa3c497404a753d3c4a03137e9c60c54a0b": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "replace wall-clock delayRender timer with frame-quantized double rAF; memoize offsetHeight to stop per-frame forced reflow",
+      "pair_count": 2,
+      "applied_at": "2026-12-25T18:34:34.015302+00:00"
+    },
+    "77167e8e2d3e5481868eeaeb2b438f0c7b26e71f": {
+      "path": "src/studio/RealPage.tsx",
+      "reason": "move per-frame style writes to useLayoutEffect and make delayRender release cancel-safe",
+      "pair_count": 3,
+      "applied_at": "2026-12-25T18:35:50.530918+00:00"
     }
   },
   "applied_overwrites": {
@@ -170,9 +1596,65 @@
       "path": "src/studio/Outro.tsx",
       "backup_file": "20261224_023612-overwrite-Outro.tsx",
       "applied_at": "2026-12-24T01:36:12.910703+00:00"
+    },
+    "8cb510d295d5893fbd48586796a71d488c703db0": {
+      "path": "src/studio/RealPage.tsx",
+      "backup_file": "20261224_145145-overwrite-RealPage.tsx",
+      "applied_at": "2026-12-24T13:51:45.230572+00:00"
+    },
+    "10dea045b3ac07e09a5ffe4e52bf320fa03de2ec": {
+      "path": "src/real/lib/companion-script.ts",
+      "backup_file": "20261224_145731-overwrite-companion-script.ts",
+      "applied_at": "2026-12-24T13:57:31.597470+00:00"
+    },
+    "a068495f2fee6519c7e8a00a3780aaf5fedfe546": {
+      "path": "src/studio/RealPage.tsx",
+      "backup_file": "20261224_152142-overwrite-RealPage.tsx",
+      "applied_at": "2026-12-24T14:21:42.568635+00:00"
+    },
+    "8f13e2818b2699feaa782ea8e227e719760be487": {
+      "path": "src/studio/RealPage.tsx",
+      "backup_file": "20261224_153451-overwrite-RealPage.tsx",
+      "applied_at": "2026-12-24T14:34:51.291114+00:00"
+    },
+    "de93f22f7a72725532e9a38d52ec5cf7de62aaf0": {
+      "path": "src/studio/RealPage.tsx",
+      "backup_file": "20261224_154324-overwrite-RealPage.tsx",
+      "applied_at": "2026-12-24T14:43:24.102431+00:00"
+    },
+    "0edb93fa0c96f6d92af7d25480c47daf1f9cfab2": {
+      "path": "src/studio/RealPage.tsx",
+      "backup_file": "20261224_155259-overwrite-RealPage.tsx",
+      "applied_at": "2026-12-24T14:52:59.166001+00:00"
+    },
+    "5a71ccc439f351c10ff58b8a14bad188ce4563b2": {
+      "path": "src/studio/RealPage.tsx",
+      "backup_file": "20261224_155806-overwrite-RealPage.tsx",
+      "applied_at": "2026-12-24T14:58:06.826464+00:00"
+    },
+    "688fc1b6ed224c4b1453dbadad91211fab013f78": {
+      "path": "src/studio/RealPage.tsx",
+      "backup_file": "20261224_161156-overwrite-RealPage.tsx",
+      "applied_at": "2026-12-24T15:11:56.361250+00:00"
+    },
+    "060b0629e937cc2d2a5b40f0c3aa6a03134efd32": {
+      "path": "src/Root.tsx",
+      "backup_file": "20261224_172931-overwrite-Root.tsx",
+      "applied_at": "2026-12-24T16:29:31.434354+00:00"
+    },
+    "5c907dc70db5643083e659a8e2cf6a270b83ff08": {
+      "path": "src/studio/Showcase.tsx",
+      "backup_file": "20261224_175543-overwrite-Showcase.tsx",
+      "applied_at": "2026-12-24T16:55:43.577983+00:00"
     }
   },
-  "applied_shell": {},
+  "applied_shell": {
+    "dfdd00d03bb6168a84b8b856b7ce807fc434b1ab": {
+      "command": "python3 scripts/port_light_themes.py && cd /home/omar-smart/Projects/aiscan && git diff --stat && npm run build:studio > /tmp/build-light.log 2>&1 && npm run check:studio > /tmp/check-light.log 2>&1 && node studio/smoke.mjs > /tmp/smoke-light.log 2>&1; rc=$?; echo CHAIN_EXIT=$rc; tail -5 /tmp/build-light.log 2>/dev/null; tail -3 /tmp/check-light.log 2>/dev/null; tail -20 /tmp/smoke-light.log 2>/dev/null; if [ $rc -eq 0 ]; then python3 -m unittest tests.test_companion_ui_280 > /tmp/comp-light.log 2>&1; crc=$?; echo COMPANION_TEST_EXIT=$crc; tail -10 /tmp/comp-light.log; if [ $crc -eq 0 ]; then git add studio/src-vite/styles.css studio/src-vite/lib/theme.tsx studio/src-vite/views/settings.tsx studio/src-vite/components/app-shell.tsx studio/src-vite/lib/companion-script.ts aiscan/_data/studio_assets.py && git commit -m \"feat(studio): warm Paper and cool Mist light themes\" -m \"Replace clinical white light theme with warm low-glare Paper (#f4f0e8/#fffcf4) and add cool Mist (#eef2f6/#fbfdff). Tone down light shell glows and agent card shadows, soften custom light-theme line/shadow, align companion dock light theme, and wire Mist into Settings, command palette, and companion theme cycle.\" && git log --oneline -2 && git status --short; else echo COMMIT_SKIPPED_COMPANION_TEST; fi; else echo COMMIT_SKIPPED; fi",
+      "cwd": ".",
+      "applied_at": "2026-12-25T18:21:34.845314+00:00"
+    }
+  },
   "shell_history": [
     {
       "command": "ls node_modules >/dev/null 2>&1 && echo \"node_modules present\" || npm i --loglevel=error; mkdir -p out && npx remotion still src/index.ts Scene out/scene.png --frame=150 && ls -lh out && git status --short --branch",
@@ -623,30 +2105,2874 @@
       "elapsed": 0.178,
       "ran_at": "2026-12-24T01:41:26.402100+00:00",
       "full_output_path": null
+    },
+    {
+      "command": "node -v; npm -v; npm ls remotion @remotion/cli @remotion/studio @remotion/renderer react react-dom --depth=0 || true; ls node_modules/@remotion; echo CONFIG; cat remotion.config.ts 2>/dev/null || echo NO_REMOTION_CONFIG; echo INDEX; cat src/index.ts; echo SCRIPTS; ls scripts 2>/dev/null || echo NO_SCRIPTS; npx remotion still src/index.ts StudioTasks out/tasks-60.png --frame=60 && npx remotion still src/index.ts StudioRun out/studio-run-60.png --frame=60 && npx remotion still src/index.ts RealRun out/real-run-60.png --frame=60 && echo ALL_STILLS_OK; ls -lh out/tasks-60.png out/studio-run-60.png out/real-run-60.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 31.589,
+      "ran_at": "2026-12-24T01:43:16.593374+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "cat remotion.config.ts; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (cat /tmp/tsc.log; exit 1); npx remotion compositions src/index.ts; npx remotion still src/index.ts Intro out/hook-198.png --frame=198 && echo WEBPACK_STILL_OK; echo NODE_VERSION; node -v; npm ls remotion @remotion/cli @remotion/studio --depth=1 2>/dev/null | tail -25",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 153.081,
+      "ran_at": "2026-12-24T01:47:05.156064+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "echo BROWSERS; which google-chrome google-chrome-stable chromium chromium-browser firefox brave 2>/dev/null || true; google-chrome --version 2>/dev/null || true; chromium --version 2>/dev/null || true; firefox --version 2>/dev/null || true; echo NODE_VERSIONS; ls ~/.nvm/versions/node 2>/dev/null || true; ls ~/.local/share/fnm/node-versions 2>/dev/null || true; which fnm volta mise asdf n 2>/dev/null || true; echo STUDIO_LINE_6080; awk 'NR>=6060 && NR<=6100 {printf \"%d: %s\\n\", NR, $0}' node_modules/@remotion/studio/dist/esm/index-cgxwg10s.mjs | cut -c1-240",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 20.763,
+      "ran_at": "2026-12-24T01:49:52.040364+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "cat remotion.config.ts; grep -rn \"defaultProps\" src/Root.tsx src/studio || echo NO_DEFAULT_PROPS",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.079,
+      "ran_at": "2026-12-24T01:56:58.142074+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 scripts/fix-credit.py; echo CREDIT_LINES; grep -rn \"Muse\" src || true; echo BUILDER_LINES; grep -rn \"Omar Smart\" src || true; grep -rn \"AmadeTech\" src || true; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (cat /tmp/tsc.log; exit 1)",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 17.484,
+      "ran_at": "2026-12-24T02:10:46.653453+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "perl -0777 -pi -e 's/Video Made with AiScan x Web version of Muse 1\\.3, web version/Video Made with AiScan x Web version of Muse 1.3/g; s/Made using the web version of Muse Spark 1\\.3/Video Made with AiScan x Web version of Muse 1.3/g; s/Muse Spark 1\\.3 web-version credit/Web version of Muse 1.3 credit/g' src/studio/HookIntro.tsx src/studio/Outro.tsx src/studio/Intro.tsx src/studio/TasksPage.tsx; echo CREDIT_LINES; grep -rn \"Muse\" src || true; echo BUILDER_LINES; grep -rn \"Omar Smart\" src || true; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || (cat /tmp/tsc.log; exit 1); npx remotion still src/index.ts Intro out/elegance-intro.png --frame=198 && npx remotion still src/index.ts Outro out/elegance-outro.png --frame=165 && npx remotion still src/index.ts Showcase out/elegance-montage.png --frame=700 && echo ELEGANCE_STILLS_OK; ls -lh out/elegance-intro.png out/elegance-outro.png out/elegance-montage.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 202.656,
+      "ran_at": "2026-12-24T02:15:42.284947+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "echo CSS_VARS; grep -rhoE -- \"--[a-zA-Z0-9-]+:\" src/real src/studio 2>/dev/null | sort | uniq -c | sort -nr | head -40; echo THEME_FILE_VARS; grep -n -- \"--\" src/real/lib/theme.tsx | head -60; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || cat /tmp/tsc.log; npx remotion still src/index.ts Showcase out/elegance-run.png --frame=300 && npx remotion still src/index.ts Showcase out/elegance-montage.png --frame=700 && echo RUN_STILLS_OK; ls -lh out/elegance-run.png out/elegance-montage.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 87.554,
+      "ran_at": "2026-12-24T02:22:33.529830+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "echo CAPTIONS; grep -rnE 'Automation|Caption|title:|sub:|title=|sub=' src/studio --include='*.tsx' | head -100; echo CSS_FILES; find src/real src/studio -name '*.css' -print; echo HEIGHT_RULES; grep -rnE '100vh|100dvh|height: *100%|min-height|flex: *1|flex-1|h-screen|h-full' src/real src/studio --include='*.css' --include='*.tsx' | head -120; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || cat /tmp/tsc.log; npx remotion still src/index.ts Showcase out/run-fill.png --frame=300 && echo RUN_FILL_OK; ls -lh out/run-fill.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 38.981,
+      "ran_at": "2026-12-24T02:33:35.329162+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-033335-327499-78908.log"
+    },
+    {
+      "command": "echo REAL_FILES; ls src/real; echo ROOT_HEIGHT; grep -rnE 'h-screen|100vh|100dvh|height:|minHeight' src/real src/studio/RealRun.tsx --include='*.tsx' | head -80; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || cat /tmp/tsc.log; npx remotion still src/index.ts Showcase out/run-caption.png --frame=510 && npx remotion still src/index.ts Showcase out/montage-caption.png --frame=700 && echo CAPTION_STILLS_OK; ls -lh out/run-caption.png out/montage-caption.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 74.442,
+      "ran_at": "2026-12-24T02:35:58.571442+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "echo SHELL_CLASSES; grep -n 'className' src/real/components/app-shell.tsx | head -40; echo CSS_HEIGHT; grep -nE '100vh|100dvh|height: 100%|min-height: 100%' src/real/styles.css | head -60; echo CSS_SHELL; grep -nE '^\\.(app|shell|layout|keep-view|workspace|main|sidebar|content|view)' src/real/styles.css | head -60; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || cat /tmp/tsc.log; npx remotion still src/index.ts Showcase out/run-caption2.png --frame=510 && echo RUN2_OK; ls -lh out/run-caption2.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 60.694,
+      "ran_at": "2026-12-24T02:43:07.611712+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-034307-609401-82259.log"
+    },
+    {
+      "command": "echo COMPILED_SHELL; grep -o '\\.studio-shell{[^}]*}' src/real/styles.compiled.css | head -3; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || cat /tmp/tsc.log; npx remotion still src/index.ts Showcase out/run-fill3.png --frame=390 && npx remotion still src/index.ts Showcase out/run-fill4.png --frame=510 && echo FILL_OK; ls -lh out/run-fill3.png out/run-fill4.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 81.732,
+      "ran_at": "2026-12-24T02:49:42.381668+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "echo SRC; ls src src/studio; echo COMPOSITIONS; grep -rn 'Composition' src --include='*.tsx' --include='*.ts' | head -40; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || cat /tmp/tsc.log",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 16.349,
+      "ran_at": "2026-12-24T02:56:54.946617+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "echo ROOT; cat -n src/Root.tsx; echo SHOWCASE; cat -n src/studio/Showcase.tsx; npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || cat /tmp/tsc.log",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 10.52,
+      "ran_at": "2026-12-24T02:58:54.908299+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-035854-907513-88403.log"
+    },
+    {
+      "command": "npx tsc --noEmit > /tmp/tsc.log 2>&1 && echo TSC_OK || cat /tmp/tsc.log; mkdir -p out/stills; for spec in title:105 problem:255 run:465 context:615 safe:765; do name=${spec%%:*}; fr=${spec##*:}; npx remotion still src/index.ts Showcase out/stills/bp-$name.png --frame=$fr > /tmp/still-$name.log 2>&1 && echo STILL_OK $name $fr || tail -20 /tmp/still-$name.log; done; ls -lh out/stills/bp-*.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 158.262,
+      "ran_at": "2026-12-24T03:03:24.761778+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "mkdir -p out/stills; for spec in memory:915 modes:1065; do name=${spec%%:*}; fr=${spec##*:}; npx remotion still src/index.ts Showcase out/stills/bp-$name.png --frame=$fr > /tmp/still-$name.log 2>&1 && echo STILL_OK $name $fr || tail -20 /tmp/still-$name.log; done; ls -lh out/stills/bp-memory.png out/stills/bp-modes.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 46.227,
+      "ran_at": "2026-12-24T12:37:43.579175+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "mkdir -p out/stills; for spec in agent:1185 files:1305 search:1425 memorypage:1545; do name=${spec%%:*}; fr=${spec##*:}; npx remotion still src/index.ts Showcase out/stills/bp-$name.png --frame=$fr > /tmp/still-$name.log 2>&1 && echo STILL_OK $name $fr || tail -20 /tmp/still-$name.log; done; ls -lh out/stills/bp-agent.png out/stills/bp-files.png out/stills/bp-search.png out/stills/bp-memorypage.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 114.913,
+      "ran_at": "2026-12-24T12:43:05.152038+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "mkdir -p out/stills; for spec in run:495 context:645 memorypage:1575 tasks:1695 notes:1815 reviews:1935 library:2055; do name=${spec%%:*}; fr=${spec##*:}; npx remotion still src/index.ts Showcase out/stills/bp-$name.png --frame=$fr > /tmp/still-$name.log 2>&1 && echo STILL_OK $name $fr || tail -20 /tmp/still-$name.log; done; ls -lh out/stills/bp-run.png out/stills/bp-context.png out/stills/bp-memorypage.png out/stills/bp-tasks.png out/stills/bp-notes.png out/stills/bp-reviews.png out/stills/bp-library.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 243.424,
+      "ran_at": "2026-12-24T12:56:11.431368+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "mkdir -p out/stills; for spec in run:495 history:2175 git:2295 packs:2415 overview:2535 settings:2655; do name=${spec%%:*}; fr=${spec##*:}; npx remotion still src/index.ts Showcase out/stills/bp-$name.png --frame=$fr > /tmp/still-$name.log 2>&1 && echo STILL_OK $name $fr || tail -20 /tmp/still-$name.log; done; ls -lh out/stills/bp-run.png out/stills/bp-history.png out/stills/bp-git.png out/stills/bp-packs.png out/stills/bp-overview.png out/stills/bp-settings.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 228.875,
+      "ran_at": "2026-12-24T13:04:29.528860+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "mkdir -p out/stills; for spec in bridge:2820 proof:2970 wall:3120 outro:3300; do name=${spec%%:*}; fr=${spec##*:}; npx remotion still src/index.ts Showcase out/stills/bp-$name.png --frame=$fr > /tmp/still-$name.log 2>&1 && echo STILL_OK $name $fr || tail -20 /tmp/still-$name.log; done; ls -lh out/stills/bp-bridge.png out/stills/bp-proof.png out/stills/bp-wall.png out/stills/bp-outro.png; grep -n Outro src/studio/Showcase.tsx; tail -n 45 src/studio/Showcase.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 173.961,
+      "ran_at": "2026-12-24T13:13:24.419713+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "echo ===REAL===; find src/real -type f | sort; echo ===STUDIO===; ls -lh src/studio; echo ===VIEWS===; find /home/omar-smart/Projects/aiscan/studio/src-vite/views -maxdepth 2 -type f | sort; echo ===VIEW_LINES===; wc -l /home/omar-smart/Projects/aiscan/studio/src-vite/views/* 2>/dev/null | tail -30; echo ===RUN_BUTTONS===; grep -rn \"Add context\" /home/omar-smart/Projects/aiscan/studio/src-vite/views | head -5; grep -rn \"Authorize this run\" /home/omar-smart/Projects/aiscan/studio/src-vite/views | head -5; echo ===CHIP===; grep -n -A 18 \"const Chip\" src/studio/PagesA.tsx; echo ===PAGEFRAME===; grep -n -A 40 \"const PageFrame\" src/studio/PagesA.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.412,
+      "ran_at": "2026-12-24T13:23:41.547573+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-142341-526000-22711.log"
+    },
+    {
+      "command": "echo ===REALRUN===; cat src/studio/RealRun.tsx; echo ===PAGEFRAME_REST===; sed -n '85,140p' src/studio/PagesA.tsx; echo ===SRC_COMPONENTS===; ls /home/omar-smart/Projects/aiscan/studio/src-vite/components; echo ===SRC_LIB===; ls /home/omar-smart/Projects/aiscan/studio/src-vite/lib; echo ===IMPORTS_ALL===; grep -h \"^import\" /home/omar-smart/Projects/aiscan/studio/src-vite/views/*.tsx | sort | uniq -c | sort -rn | head -50; echo ===IMPORTS_HISTORY===; grep \"^import\" /home/omar-smart/Projects/aiscan/studio/src-vite/views/history.tsx; echo ===IMPORTS_LIBRARY===; grep \"^import\" /home/omar-smart/Projects/aiscan/studio/src-vite/views/library.tsx; echo ===IMPORTS_REVIEWS===; grep \"^import\" /home/omar-smart/Projects/aiscan/studio/src-vite/views/reviews.tsx; echo ===RUN_DIFF_LINES===; wc -l src/real/views/run.tsx /home/omar-smart/Projects/aiscan/studio/src-vite/views/run.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.218,
+      "ran_at": "2026-12-24T13:24:47.033412+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-142447-032801-22966.log"
+    },
+    {
+      "command": "SRC=/home/omar-smart/Projects/aiscan/studio/src-vite; cp -n $SRC/views/*.tsx src/real/views/; cp -n $SRC/components/agent-*.tsx $SRC/components/agent-types.ts src/real/components/; cp -n $SRC/lib/companion-script.ts src/real/lib/; echo ===VIEWS_NOW===; ls src/real/views; echo ===COMPONENTS_NOW===; ls src/real/components; echo ===VIEW_EXPORTS===; grep -rn \"^export\" src/real/views/*.tsx; echo ===APPSHELL_VIEW_TYPE===; grep -n \"activeView\" src/real/components/app-shell.tsx | head -10; echo ===API_MOCK===; wc -l src/real/lib/api.ts; grep -n \"^export\" src/real/lib/api.ts; echo ===ENDPOINTS===; grep -rhoE \"'/[a-zA-Z0-9/_-]+\" src/real/views/*.tsx | sort -u | head -80",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.331,
+      "ran_at": "2026-12-24T13:25:36.773267+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-142536-772751-23152.log"
+    },
+    {
+      "command": "echo ===MOCK_KEYS===; grep -n \"mock\\|fixture\\|interceptor\\|window.fetch\\|globalThis.fetch\" src/real/lib/api.ts src/real/lib/events.tsx src/real/lib/session.tsx | head -30; echo ===API_20_120===; sed -n '20,120p' src/real/lib/api.ts; echo ===HISTORY_CALLS===; grep -n -B2 -A5 \"api/history\" src/real/views/history.tsx; echo ===LIBRARY_CALLS===; grep -n -B2 -A5 \"api/skills\" src/real/views/library.tsx | head -40; echo ===REVIEWS_CALLS===; grep -n -B2 -A5 \"api/reviews\" src/real/views/reviews.tsx | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.157,
+      "ran_at": "2026-12-24T13:29:28.052323+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-142928-051790-23988.log"
+    },
+    {
+      "command": "echo ===MOCK_REST===; sed -n '120,165p' src/real/lib/api.ts; echo ===HISTORY_TYPES===; sed -n '1,84p' src/real/views/history.tsx; echo ===LIBRARY_TYPES===; sed -n '1,128p' src/real/views/library.tsx | grep -n -A12 \"interface\\|type .*=\"; echo ===REVIEWS_TYPES===; sed -n '1,90p' src/real/views/reviews.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.07,
+      "ran_at": "2026-12-24T13:33:11.346553+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-143311-343989-24816.log"
+    },
+    {
+      "command": "mkdir -p out/stills; for spec in reviews:1935 library:2055 history:2175; do name=${spec%%:*}; fr=${spec##*:}; npx remotion still src/index.ts Showcase out/stills/real-$name.png --frame=$fr > /tmp/still-real-$name.log 2>&1 && echo STILL_OK real-$name $fr || tail -25 /tmp/still-real-$name.log; done; ls -lh out/stills/real-reviews.png out/stills/real-library.png out/stills/real-history.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 98.665,
+      "ran_at": "2026-12-24T13:36:02.446423+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "for v in agent files search memory; do echo ===$v TYPES===; sed -n '1,100p' src/real/views/$v.tsx | grep -n -A10 \"interface\\|^type \"; echo ===$v CALLS===; grep -n \"get<\\|post<\\|patch<\\|del<\\|put<\\|get(\\|post(\" src/real/views/$v.tsx | head -25; done",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.185,
+      "ran_at": "2026-12-24T13:37:40.855901+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "perl -pi -e 'if (/\\/api\\/notes/../\\/api\\/git\\/status/) { s/body:/content:/g; s/tags:/pinned: true, tags:/g }' src/real/lib/api.ts; mkdir -p out/stills; for spec in agent:1215 notes:1815 git:2295 packs:2415 overview:2535 settings:2655; do name=${spec%%:*}; fr=${spec##*:}; npx remotion still src/index.ts Showcase out/stills/real-$name.png --frame=$fr > /tmp/still-real-$name.log 2>&1 && echo STILL_OK real-$name $fr || tail -18 /tmp/still-real-$name.log; done; ls -lh out/stills/real-*.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 171.206,
+      "ran_at": "2026-12-24T14:06:01.938165+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -oE -- \"--[a-z0-9-]+\" src/real/styles.css | sort -u | head -60; mkdir -p out/stills; for spec in run:495 memory:1575 tasks:1695 library:2055; do name=${spec%%:*}; fr=${spec##*:}; npx remotion still src/index.ts Showcase out/stills/real-$name.png --frame=$fr > /tmp/still-real-$name.log 2>&1 && echo STILL_OK real-$name $fr || tail -18 /tmp/still-real-$name.log; done; ls -lh out/stills/real-run.png out/stills/real-memory.png out/stills/real-tasks.png out/stills/real-library.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 130.79,
+      "ran_at": "2026-12-24T14:10:24.900391+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 -c \"import pathlib; p=pathlib.Path('src/studio/Showcase.tsx'); s=p.read_text(); s=s.replace('<RealRunPage />','<RunScene2 />'); s=s if ('RunScene2 } from' in s or 'RunScene2,' in s) else s.replace('from \\\"./RealPage\\\";','from \\\"./RealPage\\\";\\nimport { RunScene2 } from \\\"./PagesA\\\";',1); p.write_text(s)\"; grep -n \"RunScene2\" src/studio/Showcase.tsx; mkdir -p out/stills; for fr in 420 480 540 600; do npx remotion still src/index.ts Showcase out/stills/run-anim-$fr.png --frame=$fr > /tmp/still-run-anim-$fr.log 2>&1 && echo STILL_OK run-anim $fr || tail -18 /tmp/still-run-anim-$fr.log; done; for spec in memory:1575 tasks:1695 library:2055; do name=${spec%%:*}; fr=${spec##*:}; npx remotion still src/index.ts Showcase out/stills/real-$name.png --frame=$fr > /tmp/still-real-$name.log 2>&1 && echo STILL_OK real-$name $fr || tail -18 /tmp/still-real-$name.log; done; ls -lh out/stills/run-anim-*.png out/stills/real-memory.png out/stills/real-tasks.png out/stills/real-library.png",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 214.284,
+      "ran_at": "2026-12-24T14:17:00.686472+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 -c \"import pathlib; p=pathlib.Path('src/studio/Showcase.tsx'); s=p.read_text(); s=s.replace('<RunScene2 />','<RealRunPage />'); p.write_text(s)\"; grep -n \"RealRunPage\" src/studio/Showcase.tsx; mkdir -p out/stills; for fr in 420 480 540 600; do npx remotion still src/index.ts Showcase out/stills/run-anim-$fr.png --frame=$fr > /tmp/still-run-anim-$fr.log 2>&1 && echo STILL_OK run-anim $fr || tail -18 /tmp/still-run-anim-$fr.log; done; npx remotion still src/index.ts Showcase out/stills/real-agent.png --frame=1215 > /tmp/still-real-agent.log 2>&1 && echo STILL_OK real-agent 1215 || tail -18 /tmp/still-real-agent.log; ls -lh out/stills/run-anim-*.png out/stills/real-agent.png 2>/dev/null",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 148.584,
+      "ran_at": "2026-12-24T14:24:11.343774+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "mkdir -p out/stills; for spec in run-cam-440:440 run-cam-520:520 run-cam-610:610 real-agent:1215 real-memory:1575 real-settings:2655; do name=${spec%%:*}; fr=${spec##*:}; npx remotion still src/index.ts Showcase out/stills/$name.png --frame=$fr > /tmp/still-$name.log 2>&1 && echo STILL_OK $name $fr || tail -18 /tmp/still-$name.log; done; ls -lh out/stills/run-cam-*.png out/stills/real-agent.png out/stills/real-memory.png out/stills/real-settings.png 2>/dev/null",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 2,
+      "elapsed": 176.039,
+      "ran_at": "2026-12-24T14:37:47.519518+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "mkdir -p out/stills; for spec in run-mock-480:480 run-mock-610:610 real-agent:1215 real-memory:1575 real-settings:2655; do name=${spec%%:*}; fr=${spec##*:}; npx remotion still src/index.ts Showcase out/stills/$name.png --frame=$fr > /tmp/still-$name.log 2>&1 && echo STILL_OK $name $fr || tail -18 /tmp/still-$name.log; done; ls -lh out/stills/run-mock-*.png out/stills/real-agent.png out/stills/real-memory.png out/stills/real-settings.png 2>/dev/null",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 2,
+      "elapsed": 151.331,
+      "ran_at": "2026-12-24T14:45:55.676522+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1400,1460p' src/real/views/settings.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.07,
+      "ran_at": "2026-12-24T16:21:23.665394+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"cadence\\|Cadence\" src/real/views/settings.tsx | head -70; echo ---API---; grep -n \"cadence\\|Cadence\" src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.05,
+      "ran_at": "2026-12-24T16:22:09.607909+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '42,100p' src/real/views/settings.tsx; echo ---API---; sed -n '425,455p' src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.043,
+      "ran_at": "2026-12-24T16:22:48.396220+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git status --short | head -60; echo ---ROOT---; ls -la; echo ---SIZES---; du -sh out src public assets 2>/dev/null; echo ---SRC---; find src -type f | sort; echo ---OUT---; find out -type f 2>/dev/null | head -80",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.423,
+      "ran_at": "2026-12-24T16:25:48.025221+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-172547-959656-46477.log"
+    },
+    {
+      "command": "sed -n '1372,1400p' src/real/views/settings.tsx; echo ---IMPORTS---; grep -h \"^import\" src/index.ts src/Root.tsx src/studio/Showcase.tsx; echo ---STUDIO-REFS---; grep -rn \"PagesA\\|PagesB\\|PagesC\\|ContextSafe\\|MemoryModes\\|TitleProblem\\|Finale\\|RunPage\\|TasksPage\\|StudioShell\\|RealRun\\|Intro\\|Phone\\|Scene\\|RoundedBox\" src/Root.tsx src/studio/Showcase.tsx src/studio/HookIntro.tsx src/studio/Outro.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.067,
+      "ran_at": "2026-12-24T16:27:06.015779+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '462,482p' src/real/views/settings.tsx; echo ---SETS---; sed -n '1338,1378p' src/real/views/settings.tsx; echo ---PAGEFRAMES---; grep -n \"PAGE_FRAMES\\|AgentPage\\|TasksPageScene\\|HistoryPage\" src/studio/Showcase.tsx; echo ---PUBLIC---; find public -type f; echo ---SHELL-ICONS---; grep -rln \"StudioShell\\|from \\\"./icons\\\"\\|from \\\"./tokens\\\"\" src/studio src/Root.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.25,
+      "ran_at": "2026-12-24T16:28:33.924007+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "cat src/Root.tsx; echo ---CADMAP---; sed -n '1296,1340p' src/real/views/settings.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.066,
+      "ran_at": "2026-12-24T16:29:04.994490+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "rm -rf out demo.gif scripts/fix-credit.py real-src-vite public/tasks-screen.mp4 public/tablet.mp4 public/phone.mp4 src/Phone.tsx src/Scene.tsx src/RoundedBox.tsx src/helpers src/studio/PagesA.tsx src/studio/PagesB.tsx src/studio/PagesC.tsx src/studio/Intro.tsx src/studio/RunPage.tsx src/studio/TasksPage.tsx src/studio/StudioShell.tsx src/studio/icons.tsx src/studio/tokens.ts; echo DELETED; git status --short | head -50; du -sh . --exclude=node_modules --exclude=.git",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.639,
+      "ran_at": "2026-12-24T16:29:32.391653+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"export\\|<Sequence\\|const.*FRAMES\" src/studio/Showcase.tsx | head -40; echo ---FINALE---; wc -l src/studio/Finale.tsx src/studio/HookIntro.tsx src/studio/Outro.tsx; grep -n \"export\\|const.*=\" src/studio/Finale.tsx | head -30",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.109,
+      "ran_at": "2026-12-24T16:31:26.795593+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,142p' src/studio/Finale.tsx; echo ---TAIL---; sed -n '327,415p' src/studio/Showcase.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.049,
+      "ran_at": "2026-12-24T16:33:43.956175+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-173343-955581-48622.log"
+    },
+    {
+      "command": "grep -rn \"PagesA\\|PagesB\\|PagesC\\|StudioShell\\|from \\\"./icons\\\"\\|from \\\"./tokens\\\"\" src --include=\"*.tsx\" --include=\"*.ts\"; echo ---KIT---; grep -n \"export\" src/studio/kit.tsx | head -30",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.417,
+      "ran_at": "2026-12-24T16:36:17.664021+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1380,1415p' src/real/views/settings.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.07,
+      "ran_at": "2026-12-24T16:37:20.002697+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -i 's/PagesA/RealPage/g; s/PagesB/Showcase/g; s/PagesC/Finale/g' src/real/lib/api.ts; grep -rn \"PagesA\\|PagesB\\|PagesC\" src --include=\"*.tsx\" --include=\"*.ts\" || echo NO-STALE-REFS",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.039,
+      "ran_at": "2026-12-24T16:37:20.041662+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"\\.map(\" src/real/views/settings.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.038,
+      "ran_at": "2026-12-24T16:39:58.660373+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn \"AiScan x\\|Muse 1.3\\|Omar Smart\\|AmadeTech\\|amadetech\" src/studio --include=\"*.tsx\"",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.04,
+      "ran_at": "2026-12-24T16:41:42.511781+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn \"caption\" src/studio/RealPage.tsx src/studio/Showcase.tsx | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.068,
+      "ran_at": "2026-12-24T16:43:56.900862+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1500,1550p' src/real/views/settings.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.048,
+      "ran_at": "2026-12-24T16:44:24.966502+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"config\" src/real/lib/api.ts | head; echo ---; sed -n '/api\\/config/,+34p' src/real/lib/api.ts | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.069,
+      "ran_at": "2026-12-24T16:45:17.190983+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn \"FRAMES =\\|FRAMES=\" src/studio --include=\"*.tsx\" | grep -v RealPage",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.041,
+      "ran_at": "2026-12-24T16:46:35.095732+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"Reveal\" src/studio/Finale.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.051,
+      "ran_at": "2026-12-24T16:48:05.640705+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '155,250p' src/studio/Finale.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.046,
+      "ran_at": "2026-12-24T16:48:27.082443+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn \"still\\|STILL\\|PagesA\\|PagesB\\|PagesC\\|StudioShell\" src/studio --include=\"*.tsx\" | grep -v \"distill\"; echo ---IMPORTS---; grep -rn \"^import\" src/studio/*.tsx | grep -v \"react\\|remotion\\|lucide\"",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.055,
+      "ran_at": "2026-12-24T16:49:47.738478+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"RunScene\\|Montage\\|IntroAny\\|Caption\\|RealRun\\|Intro\" src/studio/Showcase.tsx | head -30; wc -l src/studio/Showcase.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.176,
+      "ran_at": "2026-12-24T16:50:06.286944+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,60p' src/studio/Showcase.tsx; echo ---ENDMONTAGE---; sed -n '300,330p' src/studio/Showcase.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.107,
+      "ran_at": "2026-12-24T16:52:12.358816+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,60p' src/studio/Showcase.tsx; echo ---ENDMONTAGE---; sed -n '300,330p' src/studio/Showcase.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.052,
+      "ran_at": "2026-12-24T16:55:20.575355+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1675,1725p' src/real/views/settings.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.05,
+      "ran_at": "2026-12-24T16:58:07.301465+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"token\" src/real/lib/api.ts | head -20",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.074,
+      "ran_at": "2026-12-24T16:58:23.887450+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "awk 'NR>=1700 && (/\\.map\\(|toLocaleString|toFixed|\\.join\\(|\\.length/)' src/real/views/settings.tsx; grep -n \"toLocaleString\\|toFixed\" src/real/views/settings.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.076,
+      "ran_at": "2026-12-24T17:00:14.778887+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"caption\\|title\\|kicker\\|Paste\\|paste\\|manual\\|Manual\" src/studio/HookIntro.tsx | head -30",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.052,
+      "ran_at": "2026-12-24T17:00:30.449921+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \">\\|caption\\|title\" src/studio/TitleProblem.tsx | grep -v \"style\\|div\\|span\" | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.053,
+      "ran_at": "2026-12-24T17:00:43.049929+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn \"CaptionPill text\\|caption=\" src/studio/ContextSafe.tsx src/studio/MemoryModes.tsx src/studio/Outro.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.049,
+      "ran_at": "2026-12-24T17:01:19.312473+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git status --short | grep -v \"^ M ai/\" ; echo ---; git diff --stat | tail -5",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.154,
+      "ran_at": "2026-12-24T17:01:31.598016+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"nav\" src/studio/RealPage.tsx | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.043,
+      "ran_at": "2026-12-24T17:07:54.139903+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '190,245p' src/studio/RealPage.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.112,
+      "ran_at": "2026-12-24T17:09:30.100261+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"CaptionPill\\|>.*[A-Za-z]\" src/studio/Outro.tsx | grep -v \"style\\|div\\|span\\|=>\" | head -30",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.065,
+      "ran_at": "2026-12-24T17:25:20.431674+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"CaptionPill\\|>.*[A-Za-z]\" src/studio/Outro.tsx | grep -v \"style\\|div\\|span\\|=>\" | head -30",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.121,
+      "ran_at": "2026-12-24T17:53:38.867380+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '185,266p' src/studio/Outro.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.038,
+      "ran_at": "2026-12-24T17:54:12.229963+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"sweep\" src/studio/RealPage.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.053,
+      "ran_at": "2026-12-24T17:56:45.119618+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '320,352p' src/studio/RealPage.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.04,
+      "ran_at": "2026-12-24T17:57:03.904546+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '137,155p' src/studio/kit.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.067,
+      "ran_at": "2026-12-24T17:58:52.023249+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn \"Start a conversation\" src | head -20; echo ---; find src -iname \"*agent*\" | head -20; echo ---; grep -ni \"agent\" src/studio/RealPage.tsx | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.549,
+      "ran_at": "2026-12-24T18:07:09.339902+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rln \"Autopilot\" src --include=*.tsx | head; echo ---; grep -ni \"agent\" src/real/lib/api.ts | head -60",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.073,
+      "ran_at": "2026-12-24T18:07:09.413524+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"api\\.\\|useState\\|useEffect\\|session\\|messages\\|timeline\\|Timeline\" src/real/views/agent.tsx | head -70",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.102,
+      "ran_at": "2026-12-24T18:08:08.773962+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,80p' src/real/components/agent-types.ts; echo ---; grep -n \"agent\" src/real/lib/api.ts | sed -n '1,10p'; grep -cn \"\" src/real/views/agent.tsx src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.076,
+      "ran_at": "2026-12-24T18:08:08.850345+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '100,215p' src/real/views/agent.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.103,
+      "ran_at": "2026-12-24T18:08:28.101692+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"automation\\|AgentStatus\\|AgentEvent\" src/real/lib/api.ts src/real/components/agent-types.ts | head -40; echo ---; sed -n '80,170p' src/real/components/agent-types.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.08,
+      "ran_at": "2026-12-24T18:08:28.182393+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '255,300p' src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.043,
+      "ran_at": "2026-12-24T18:09:02.258628+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"event ===\\|event !==\\|case '\\|ev.event\\|\\.event\" src/real/components/agent-timeline.tsx | head -40; echo ---; grep -cn \"\" src/real/components/agent-timeline.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.037,
+      "ran_at": "2026-12-24T18:09:02.296061+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '180,392p' src/real/components/agent-timeline.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.104,
+      "ran_at": "2026-12-24T18:09:19.318499+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-190919-304523-14998.log"
+    },
+    {
+      "command": "grep -n \"className=\\\"agent\" src/real/views/agent.tsx | head -50; echo ---; grep -n \"LogPanel\\|ledger\\|waiting_input\\|status ===\" src/real/views/agent.tsx | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.225,
+      "ran_at": "2026-12-24T18:10:01.417248+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '68,106p' src/real/views/agent.tsx; echo ===; sed -n '495,580p' src/real/views/agent.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.129,
+      "ran_at": "2026-12-24T18:10:52.650940+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '795,980p' src/real/views/agent.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.016,
+      "ran_at": "2026-12-24T18:10:52.668360+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-191052-667561-15361.log"
+    },
+    {
+      "command": "grep -rn \"LogPanel\\|agent-log\" src/real --include=*.tsx | head -20; echo ---; grep -n \"pending\" src/real/components/agent-timeline.tsx | head -20",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.164,
+      "ran_at": "2026-12-24T18:12:19.938078+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"AgentFloatingLog\" src/real/components/agent-timeline.tsx; sed -n '480,530p' src/real/components/agent-timeline.tsx; echo ---; sed -n '1,60p' src/real/components/agent-log-panel.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.073,
+      "ran_at": "2026-12-24T18:14:42.013141+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"getRunStatus\\|run-status\\|/api/run\" src/real/lib/api.ts | head; echo ---; grep -n \"collapsed\\|lines.length\\|return null\\|Run log\" src/real/components/agent-log-panel.tsx | head -30",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.078,
+      "ran_at": "2026-12-24T18:14:58.933527+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn \"agent-float-log\\|agent-card\\|agent-toolbar\" src/studio/ | head -20; echo ---; sed -n '137,155p' src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.122,
+      "ran_at": "2026-12-24T18:15:22.154915+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn \"agent-float-log\" src/real --include=*.css | head; grep -rln \"agent-float-log\" src/real | head; echo ---; grep -n \"var(--\\|--accent\\|skin\\|vibrant\" src/studio/RealPage.tsx | head -30",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.066,
+      "ran_at": "2026-12-24T18:21:21.348470+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '30,75p' src/studio/RealPage.tsx; echo ---; sed -n '5930,5960p' src/real/styles.compiled.css",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.055,
+      "ran_at": "2026-12-24T18:21:37.477979+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '458,482p' src/real/components/agent-timeline.tsx; echo ---; grep -n \"agent-main\\|agent-scroll\\|agent-timeline\\|agent-dock\" src/real/styles.compiled.css | head",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.052,
+      "ran_at": "2026-12-24T18:21:58.515443+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"const clean\" src/real/lib/api.ts; sed -n '1,40p' src/real/lib/api.ts; echo ---; sed -n '240,320p' src/studio/RealPage.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.021,
+      "ran_at": "2026-12-24T18:21:58.536863+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '4685,4745p' src/real/styles.compiled.css; echo ---; sed -n '5050,5075p' src/real/styles.compiled.css",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.051,
+      "ran_at": "2026-12-24T18:22:15.353305+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"^\\.agent-card {\\|^\\.agent-pane\\|^\\.agent-toolbar {\\|^\\.agent-reply-box\" src/real/styles.compiled.css; awk '/^\\.agent-card \\{/,/^\\}/' src/real/styles.compiled.css | head -20; awk '/^\\.agent-pane/,/^\\}/' src/real/styles.compiled.css | head -30",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.105,
+      "ran_at": "2026-12-24T18:22:27.772507+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,180p' src/real/components/agent-timeline.tsx | grep -n \"verbs\\|kinds\\|directive\\|BlockCard\\|summary\"",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.041,
+      "ran_at": "2026-12-24T18:22:56.522577+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '57,180p' src/real/components/agent-timeline.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.041,
+      "ran_at": "2026-12-24T18:23:10.266595+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "awk '/^\\.agent-card-user/,/^\\}/' src/real/styles.compiled.css; awk '/^\\.agent-outcome-pill/,/^\\}/' src/real/styles.compiled.css | head -14; echo ---; grep -rn \"getPrefJson\\|automation.form\" src/real/lib/*.ts src/real/views/agent.tsx | head -20",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.114,
+      "ran_at": "2026-12-24T18:32:52.655394+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,90p' src/real/lib/prefs.ts; echo ---; sed -n '235,255p' src/real/views/agent.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.047,
+      "ran_at": "2026-12-24T18:34:12.068396+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '70,105p' src/studio/RealPage.tsx; echo ---; grep -n \"caption=\" src/studio/RealPage.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.06,
+      "ran_at": "2026-12-24T18:37:21.676535+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"api/search\\|api/files\\|api/library\\|api/skills\\|api/tree\" src/real/lib/api.ts; echo ---; grep -rn \"Results appear here\" src/real/views/*.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.099,
+      "ran_at": "2026-12-24T18:37:59.707570+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"secrets\\|\\.env\\|guard\" src/real/lib/api.ts | head -20",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.018,
+      "ran_at": "2026-12-24T18:37:59.725723+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '336,370p' src/real/lib/api.ts; echo ---; sed -n '1,115p' src/real/views/search.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.049,
+      "ran_at": "2026-12-24T18:39:44.074543+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-193944-073977-23342.log"
+    },
+    {
+      "command": "sed -n '130,250p' src/studio/RealPage.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.039,
+      "ran_at": "2026-12-24T18:40:27.303388+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '318,346p' src/real/lib/api.ts; echo ---; grep -rn \"RealHistory\" src/real/lib/api.ts src/studio/RealPage.tsx | head",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.056,
+      "ran_at": "2026-12-24T18:40:57.398893+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "ls -1; echo ---; sed -n '400,430p' src/studio/Showcase.tsx; echo ---; wc -c src/studio/Showcase.tsx package.json README.md .aiscan .aiignore 2>/dev/null",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 1,
+      "elapsed": 0.108,
+      "ran_at": "2026-12-24T18:46:05.305381+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,45p' src/studio/Showcase.tsx; echo ---; ls public scripts src",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.114,
+      "ran_at": "2026-12-24T18:46:42.281879+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"automation/transcript\\|automation/sessions\\|messages\\|events\\|turn\" src/real/lib/api.ts | head -60",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.067,
+      "ran_at": "2026-12-24T18:51:30.087536+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"agent-timeline\\|AgentTimeline\\|overflow\\|scroll\" src/real/views/agent.tsx src/real/components/agent-timeline.tsx | head -80",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.036,
+      "ran_at": "2026-12-24T18:51:30.123982+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"agent\" src/studio/RealPage.tsx | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.019,
+      "ran_at": "2026-12-24T18:51:30.143478+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '301,318p' src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.06,
+      "ran_at": "2026-12-24T18:54:46.682725+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '372,490p' src/real/components/agent-timeline.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.019,
+      "ran_at": "2026-12-24T18:54:46.702067+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '400,425p' src/studio/RealPage.tsx; echo ---; grep -n \"RealAgent\\|PAGE_FRAMES\\|RUN_FRAMES\" src/studio/Showcase.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.013,
+      "ran_at": "2026-12-24T18:54:46.714822+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '90,132p' src/studio/RealPage.tsx; echo ---; sed -n '250,400p' src/studio/RealPage.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.06,
+      "ran_at": "2026-12-24T18:56:17.785699+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-195617-782468-26958.log"
+    },
+    {
+      "command": "sed -n '44,58p' src/studio/Showcase.tsx; echo ---; grep -n \"prose\" src/real/components/agent-timeline.tsx | head -20",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.071,
+      "ran_at": "2026-12-24T18:56:17.856884+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "ls src/real/views; echo ---; grep -n \"api/skills\\|api/history\\|api/backups\\|api/overview\\|api/library\" src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.08,
+      "ran_at": "2026-12-24T19:05:11.208465+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '179,245p' src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.012,
+      "ran_at": "2026-12-24T19:05:11.220282+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn \"Starter\\|Templates\\|importable\\|Import by\\|by link\" src/real/views/*.tsx | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.04,
+      "ran_at": "2026-12-24T19:05:11.260698+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"user_message\\|Autopilot\\|autopilot\\|supervised\\|float-log\\|Run log\" src/real/components/agent-timeline.tsx src/real/views/agent.tsx src/real/lib/api.ts | head -80",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.144,
+      "ran_at": "2026-12-24T19:08:40.368988+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '170,372p' src/real/components/agent-timeline.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.03,
+      "ran_at": "2026-12-24T19:08:40.400437+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-200840-399708-30305.log"
+    },
+    {
+      "command": "grep -rn \"AgentFloatingLog\\|agent-card-user\\|agent-float-log\" src/real | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.213,
+      "ran_at": "2026-12-24T19:09:11.661302+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '276,306p' src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.019,
+      "ran_at": "2026-12-24T19:09:11.681083+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '4826,4850p' src/real/styles.compiled.css; echo ---; sed -n '5924,5960p' src/real/styles.compiled.css; echo ---; grep -rn \"agent-timeline\" src/real/styles.compiled.css | head",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.075,
+      "ran_at": "2026-12-24T19:10:18.775702+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn \"AgentFloatingLog\" src/real --include=*.tsx; grep -rln \"agent-float-log\" src/real --include=*.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.021,
+      "ran_at": "2026-12-24T19:10:18.796693+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '4705,4740p' src/real/styles.compiled.css; echo ---; sed -n '1,220p' src/real/components/agent-log-panel.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.069,
+      "ran_at": "2026-12-24T19:10:53.767921+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-201053-767376-30865.log"
+    },
+    {
+      "command": "grep -n \"getRunStatus\\|run/status\\|lines:\" src/real/lib/api.ts | head -20; sed -n '150,178p' src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.08,
+      "ran_at": "2026-12-24T19:11:42.944525+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '128,156p' src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.037,
+      "ran_at": "2026-12-24T19:13:07.343706+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"showcase-polish\\|Inspect and tell\\|turn: 23\\|turn: 24\\|total_tokens\" src/real/lib/api.ts | head -30",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.087,
+      "ran_at": "2026-12-24T19:14:00.291004+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '280,345p' src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.042,
+      "ran_at": "2026-12-24T19:14:19.190163+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"agent-timeline\\|agent-float-log\\|agent-card\" src/studio/RealPage.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.05,
+      "ran_at": "2026-12-24T19:14:35.973074+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '60,74p' src/studio/RealPage.tsx; echo ---; sed -n '208,250p' src/studio/RealPage.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.052,
+      "ran_at": "2026-12-24T19:14:49.917488+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"defaultOpen\" src/real/components/agent-timeline.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.059,
+      "ran_at": "2026-12-24T19:16:53.993113+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn \"supervised block\" src/studio; grep -rn \"api/tree\\|getTree\\|api/file\\|getFile\" src/real/views/files.tsx src/real/lib/api.ts | head -20",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.171,
+      "ran_at": "2026-12-24T19:22:05.023017+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '330,400p' src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.005,
+      "ran_at": "2026-12-24T19:22:05.028658+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn \"supervised block\" src/studio; ls src/real/views; grep -rln \"Target:\" src/real/views src/real/components | head",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.101,
+      "ran_at": "2026-12-24T19:23:22.097590+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn \"ignored\\|protected\" src/real/lib/api.ts | head; grep -rn \"entries\" src/real/views/files.tsx 2>/dev/null | head -20",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.033,
+      "ran_at": "2026-12-24T19:23:22.131149+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '600,660p' src/real/lib/api.ts; grep -n \"interface TreeEntry\" -A 12 src/real/lib/api.ts src/real/views/files.tsx | head -30",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.051,
+      "ran_at": "2026-12-24T19:24:12.543465+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"expanded\\|selected\\|openFile\\|initial\\|usage\" src/real/views/files.tsx | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.021,
+      "ran_at": "2026-12-24T19:24:12.564527+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,60p' src/real/lib/api.ts; sed -n '1120,1180p' src/real/views/files.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.044,
+      "ran_at": "2026-12-24T19:24:30.100582+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '56,96p' src/real/lib/api.ts; sed -n '1018,1045p' src/real/views/files.tsx; grep -n \"pendingOpen\\|showIgnored\" src/real/views/files.tsx | head -20",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.069,
+      "ran_at": "2026-12-24T19:25:02.265076+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,40p' src/studio/Showcase.tsx; grep -rn \"FilesView\" src/real --include=*.tsx | head",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.137,
+      "ran_at": "2026-12-24T19:26:05.748014+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"const \\[tabs\\|const \\[activeTab\\|setActiveTab\" src/real/views/files.tsx | head; sed -n '1045,1076p' src/real/views/files.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.098,
+      "ran_at": "2026-12-24T19:26:59.663674+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"get<\\|post<\\|/api/git\" src/real/views/git.tsx | head -30; grep -n \"interface.*{\" src/real/views/git.tsx | head -20",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.075,
+      "ran_at": "2026-12-24T19:31:55.463809+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"git\" src/real/lib/api.ts | head -20",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.036,
+      "ran_at": "2026-12-24T19:31:55.500336+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"get<\\|post<\\|/api/git\" src/real/views/git.tsx | head -30; grep -n \"^interface\\|^type \" src/real/views/git.tsx | head -20",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.131,
+      "ran_at": "2026-12-24T19:35:16.064994+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"git\" src/real/lib/api.ts | head -20; grep -n \"caption=.*Git\\|view=.git\" src/studio/RealPage.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.072,
+      "ran_at": "2026-12-24T19:35:16.136852+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"get<\\|post<\\|/api/git\" src/real/views/git.tsx | head -30; grep -n \"^interface\\|^type \" src/real/views/git.tsx | head -20",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.16,
+      "ran_at": "2026-12-24T19:36:11.019634+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"git\" src/real/lib/api.ts | head -20; grep -n \"caption=.*Git\\|view=.git\" src/studio/RealPage.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.084,
+      "ran_at": "2026-12-24T19:36:11.104357+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '35,105p' src/real/views/git.tsx; echo ---API---; sed -n '488,522p' src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.089,
+      "ran_at": "2026-12-24T19:37:02.569541+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"available\\|changes\\|commit.when\\|\\.when\\|inspector\\|setInspector\\|selectedCommit\" src/real/views/git.tsx | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.135,
+      "ran_at": "2026-12-24T19:37:57.491480+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '704,830p' src/real/views/git.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.076,
+      "ran_at": "2026-12-24T19:41:16.587005+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-204116-586402-37719.log"
+    },
+    {
+      "command": "sed -n '130,210p' src/real/views/git.tsx; sed -n '260,300p' src/real/views/git.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.091,
+      "ran_at": "2026-12-24T19:41:48.063759+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"showDone\\|Show done\" src/real/views/tasks.tsx | head; grep -n \"api/tasks\" src/real/lib/api.ts src/real/views/tasks.tsx | head",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.235,
+      "ran_at": "2026-12-24T19:47:31.338880+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"Verify template\\|Batch 1\\|Full showcase\" src/real/lib/api.ts | head",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.046,
+      "ran_at": "2026-12-24T19:47:31.385174+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '470,494p' src/real/lib/api.ts; grep -n \"caption=.*Tasks\\|view=.tasks\" src/studio/RealPage.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.126,
+      "ran_at": "2026-12-24T19:48:11.883689+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"review\" src/real/lib/api.ts | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.152,
+      "ran_at": "2026-12-24T19:53:45.900620+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"type Review\\|interface Review\\|useState\\|const load\\|selected\\|payload\\|Brief\\|findings\\|files\" src/real/views/reviews.tsx | head -90",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.047,
+      "ran_at": "2026-12-24T19:53:45.948264+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '252,300p' src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.094,
+      "ran_at": "2026-12-24T19:54:01.099765+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '30,180p' src/real/views/reviews.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.024,
+      "ran_at": "2026-12-24T19:54:01.124235+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"history\" src/real/lib/api.ts | head -30",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.109,
+      "ran_at": "2026-12-24T19:58:15.789757+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"interface.*Entry\\|type.*Entry\\|useState\\|const load\\|selected\\|activeId\\|setSelected\\|diff\" src/real/views/history.tsx | head -70",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.078,
+      "ran_at": "2026-12-24T19:58:15.867703+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '189,220p' src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.151,
+      "ran_at": "2026-12-24T19:58:33.079834+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '19,45p' src/real/views/history.tsx; sed -n '108,210p' src/real/views/history.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.078,
+      "ran_at": "2026-12-24T19:58:33.157993+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"packs\\|Pack\" src/real/lib/api.ts | head -30",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.119,
+      "ran_at": "2026-12-24T20:02:28.586318+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"interface.*Pack\\|type.*Pack\\|useState\\|const load\\|tokens\\|size\\|format\" src/real/views/packs.tsx | head -70",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.082,
+      "ran_at": "2026-12-24T20:02:28.668357+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '76,112p' src/real/lib/api.ts",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.084,
+      "ran_at": "2026-12-24T20:03:39.843441+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '22,90p' src/real/views/packs.tsx; grep -n \"fmtTs\\|fmtBytes\\|approxTokens\\|parts\" src/real/views/packs.tsx | head -30",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.073,
+      "ran_at": "2026-12-24T20:03:39.916756+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"get<\\|get(\\|fetch\\|api/\" src/real/views/overview.tsx | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.129,
+      "ran_at": "2026-12-24T20:07:34.462255+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"overview\\|scroll\" src/studio/RealPage.tsx src/studio/Showcase.tsx | head -60",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.041,
+      "ran_at": "2026-12-24T20:07:34.503822+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '180,330p' src/studio/RealPage.tsx",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.262,
+      "ran_at": "2026-12-24T20:07:59.739556+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_every-20261224-210759-738693-44980.log"
+    },
+    {
+      "command": "sed -n '140,260p' src/real/views/overview.tsx; grep -n \"clean =\\|const clean\\|function mock\\|status=open\" src/real/lib/api.ts | head",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.203,
+      "ran_at": "2026-12-24T20:07:59.942786+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"duration\\|anim\\|TARGETS\\|targets\" src/studio/RealPage.tsx | head -50",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.104,
+      "ran_at": "2026-12-24T20:08:42.033430+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"overflow-y-auto\\|studio-main\" src/real/views/overview.tsx src/real/AppShell.tsx src/studio/RealPage.tsx | head -40",
+      "cwd": ".",
+      "mode": "every",
+      "rc": 0,
+      "elapsed": 0.043,
+      "ran_at": "2026-12-24T20:08:42.076902+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 -c \"import pathlib; p=pathlib.Path('src/studio/Finale.tsx'); s=p.read_text(); r=pathlib.Path('bridge-settings-replacement.txt').read_text(); a=s.index('const BridgeField'); b=s.index('const LOG_LINES'); p.write_text(s[:a]+r.rstrip()+'\\n'+s[b:]); pathlib.Path('bridge-settings-replacement.txt').unlink(); print('spliced bridge settings standalone')\"",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.445,
+      "ran_at": "2026-12-24T20:34:43.426073+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/bridge-settings-3120.png --frame=3120",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 94.526,
+      "ran_at": "2026-12-24T20:42:11.318433+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/missing-install-370.png --frame=370",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 63.767,
+      "ran_at": "2026-12-24T21:13:50.616043+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/missing-directives-730.png --frame=730",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 32.804,
+      "ran_at": "2026-12-24T21:14:23.420606+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/missing-lsp-1150.png --frame=1150",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 29.278,
+      "ran_at": "2026-12-24T21:14:52.698559+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/missing-profiles-1270.png --frame=1270",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 32.754,
+      "ran_at": "2026-12-24T21:15:25.452301+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/missing-token-1390.png --frame=1390",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 15.819,
+      "ran_at": "2026-12-24T21:19:01.812178+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/missing-projectmodes-1810.png --frame=1810",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 25.294,
+      "ran_at": "2026-12-24T21:19:27.105899+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/missing-remote-3610.png --frame=3610",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 30.066,
+      "ran_at": "2026-12-24T21:19:57.171960+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/missing-export-3730.png --frame=3730",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 37.232,
+      "ran_at": "2026-12-24T21:20:34.404570+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/run-align-420.png --frame=420",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 33.026,
+      "ran_at": "2026-12-24T21:35:19.559855+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/run-align-510.png --frame=510",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 27.416,
+      "ran_at": "2026-12-24T21:43:08.385547+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/run-align-540.png --frame=540",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 21.451,
+      "ran_at": "2026-12-24T21:46:33.734620+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/run-align-540b.png --frame=540",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 31.033,
+      "ran_at": "2026-12-24T21:53:24.717808+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "ls -lt public public/mobile 2>/dev/null | head -60",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.146,
+      "ran_at": "2026-12-24T22:13:04.962309+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 -c \"from PIL import Image;import os,glob; [print(p, Image.open(p).size) for p in sorted(glob.glob('public/**/*.*',recursive=True)) if p.lower().endswith(('.png','.jpg','.jpeg','.webp'))]\"",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.568,
+      "ran_at": "2026-12-24T22:13:05.530417+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "unzip -l \"public/aiscan phone images.zip\"",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.096,
+      "ran_at": "2026-12-24T22:13:24.126034+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "mkdir -p public/mobile && unzip -o \"public/aiscan phone images.zip\" -d public/mobile && find public/mobile -type f | sort",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.116,
+      "ran_at": "2026-12-24T22:13:24.242042+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 -c \"from PIL import Image;import glob; [print(p, Image.open(p).size) for p in sorted(glob.glob('public/mobile/**/*.*',recursive=True)) if p.lower().endswith(('.png','.jpg','.jpeg','.webp'))]\"",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.369,
+      "ran_at": "2026-12-24T22:13:24.611134+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "mv \"public/mobile/aiscan phone images\"/*.jpg public/mobile/ && rmdir \"public/mobile/aiscan phone images\" && ls -1 public/mobile",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.147,
+      "ran_at": "2026-12-24T22:21:11.260892+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,160p' src/studio/Showcase.tsx",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.035,
+      "ran_at": "2026-12-24T22:21:43.398192+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,140p' src/studio/kit.tsx",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.007,
+      "ran_at": "2026-12-24T22:21:43.405004+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,120p' src/studio/Finale.tsx",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.007,
+      "ran_at": "2026-12-24T22:21:43.412778+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_once-20261224-232143-412278-76832.log"
+    },
+    {
+      "command": "grep -n \"SHOWCASE_FRAMES\" -r src",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.01,
+      "ran_at": "2026-12-24T22:21:43.422680+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn \"_FRAMES = \\|_FRAMES=\" src/studio/TitleProblem.tsx src/studio/ContextSafe.tsx src/studio/MemoryModes.tsx src/studio/Showcase.tsx",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.053,
+      "ran_at": "2026-12-24T22:22:27.298382+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"fps\" src/Root.tsx",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.06,
+      "ran_at": "2026-12-24T22:26:51.497698+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/mobile-terminals-4230.png --frame=4230 && npx remotion still src/index.ts Showcase out/mobile-studio-4365.png --frame=4365 && npx remotion still src/index.ts Showcase out/mobile-bridge-4560.png --frame=4560",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 111.07,
+      "ran_at": "2026-12-24T22:28:42.568408+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '60,210p' src/studio/Finale.tsx",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.037,
+      "ran_at": "2026-12-24T22:34:42.867771+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_once-20261224-233442-867286-81490.log"
+    },
+    {
+      "command": "ls -lt public | head -20",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.116,
+      "ran_at": "2026-12-24T22:34:42.983596+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 -c \"from PIL import Image; im=Image.open('public/bridge-desktop.png'); print(im.size, round(im.size[0]/im.size[1],3))\"",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.499,
+      "ran_at": "2026-12-24T22:35:04.248317+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "tesseract public/bridge-desktop.png stdout 2>/dev/null | head -40",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.019,
+      "ran_at": "2026-12-24T22:35:04.267570+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/bridge-real-3900.png --frame=3900",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 29.135,
+      "ran_at": "2026-12-24T22:36:04.548066+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '400,580p' src/studio/Finale.tsx",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.039,
+      "ran_at": "2026-12-24T22:39:49.607005+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,160p' src/studio/Outro.tsx",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.01,
+      "ran_at": "2026-12-24T22:39:49.617143+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/proof-4690.png --frame=4690 && npx remotion still src/index.ts Showcase out/feature-wall-4840.png --frame=4840 && npx remotion still src/index.ts Showcase out/outro-5010.png --frame=5010",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 62.312,
+      "ran_at": "2026-12-24T22:40:51.929452+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 scripts/remove_old_bridge.py",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.12,
+      "ran_at": "2026-12-24T22:44:53.529378+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/mobile-after-bridge-4050.png --frame=4050",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 23.215,
+      "ran_at": "2026-12-24T22:45:16.744829+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git diff -- src/studio/Finale.tsx | grep -n -B2 -A14 \"LOG_LINES\" || true",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.063,
+      "ran_at": "2026-12-24T22:48:10.008607+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/proof-4510.png --frame=4510 && npx remotion still src/index.ts Showcase out/feature-wall-4660.png --frame=4660 && npx remotion still src/index.ts Showcase out/outro-4830.png --frame=4830",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 80.873,
+      "ran_at": "2026-12-24T22:50:29.146332+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still src/index.ts Showcase out/proof-4510b.png --frame=4510",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 26.301,
+      "ran_at": "2026-12-24T22:51:19.080766+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/3d-missing-370.png --frame=370",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 40.899,
+      "ran_at": "2026-12-24T23:02:11.287550+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/3d-bridge-3900.png --frame=3900",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 25.842,
+      "ran_at": "2026-12-24T23:02:37.130093+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/3d-mobile-terminals-4230.png --frame=4230",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 42.159,
+      "ran_at": "2026-12-24T23:03:19.289360+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/3d-mobile-studio-4365.png --frame=4365",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 36.935,
+      "ran_at": "2026-12-24T23:03:56.224485+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/3d-proof-4510.png --frame=4510",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 47.339,
+      "ran_at": "2026-12-24T23:04:43.563332+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/3d-wall-4660.png --frame=4660",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 38.678,
+      "ran_at": "2026-12-24T23:05:22.241733+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/3d-bridge-entry-3835.png --frame=3835",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 24.465,
+      "ran_at": "2026-12-24T23:06:48.799279+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/3d-mobile-entry-4175.png --frame=4175",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 27.242,
+      "ran_at": "2026-12-24T23:07:16.041327+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/intro3d-18.png --frame=18",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 40.736,
+      "ran_at": "2026-12-24T23:14:04.455196+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/intro3d-45.png --frame=45",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 26.396,
+      "ran_at": "2026-12-24T23:14:30.851425+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/intro3d-90.png --frame=90",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 36.862,
+      "ran_at": "2026-12-24T23:15:07.713769+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/intro3d-115.png --frame=115",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 28.072,
+      "ran_at": "2026-12-24T23:15:35.785764+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/introdesk-30.png --frame=30",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 37.316,
+      "ran_at": "2026-12-24T23:18:45.389923+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/introdesk-68.png --frame=68",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 30.46,
+      "ran_at": "2026-12-24T23:19:15.850420+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/introdesk-88.png --frame=88",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 30.732,
+      "ran_at": "2026-12-24T23:19:46.582613+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/introdesk-112.png --frame=112",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 26.151,
+      "ran_at": "2026-12-24T23:20:12.734338+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "ls src/studio",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.104,
+      "ran_at": "2026-12-24T23:22:02.751095+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git log --all --oneline -30; echo ---REFLOG---; git reflog -20; echo ---STASH---; git stash list; echo ---BRANCHES---; git branch -a",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.153,
+      "ran_at": "2026-12-24T23:23:16.447489+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git status --short; echo ---HEAD---; git show --stat --oneline HEAD | head -60; echo ---PARENT-TREE---; git ls-tree -r --name-only HEAD^ | head -120",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.519,
+      "ran_at": "2026-12-24T23:23:16.968271+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_once-20261225-002316-966784-96038.log"
+    },
+    {
+      "command": "git log --all --diff-filter=D --summary --date=short --pretty=format:'%h %ad %s' | head -160",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.318,
+      "ran_at": "2026-12-24T23:23:17.286600+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "ls -la ..; echo ---TRASH---; ls -la ~/.local/share/Trash/files 2>/dev/null | head -60",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.118,
+      "ran_at": "2026-12-24T23:23:17.404625+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git ls-files --deleted",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.051,
+      "ran_at": "2026-12-24T23:23:46.163235+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git ls-tree -r --name-only HEAD src public",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.011,
+      "ran_at": "2026-12-24T23:23:46.174391+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git log --all --oneline -30",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.012,
+      "ran_at": "2026-12-24T23:23:46.186712+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git reflog -20; echo ---STASH---; git stash list; echo ---BRANCHES---; git branch -a",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.02,
+      "ran_at": "2026-12-24T23:23:46.206660+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,80p' ai/profiles/main/diagnostics/shell_once-20261225-002316-966784-96038.log",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.007,
+      "ran_at": "2026-12-24T23:23:46.213461+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "ls .agents/skills 2>/dev/null; ls .agents/skills/remotion-best-practices 2>/dev/null",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.068,
+      "ran_at": "2026-12-24T23:23:46.281158+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git log --all --oneline; echo ---REFLOG---; git reflog | head -20; echo ---STASH---; git stash list; echo ---BRANCHES---; git branch -a",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.116,
+      "ran_at": "2026-12-24T23:24:38.257276+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git ls-files --deleted; echo ---PARENT-SRC---; git ls-tree -r --name-only HEAD^ src | head -60",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.089,
+      "ran_at": "2026-12-24T23:24:38.257362+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "rg -l --glob '*.tsx' --glob '!**/node_modules/**' --glob '!**/.agents/**' --glob '!**/video-studio/src/studio/**' 'preserve-3d|rotateY|perspective' ~/Projects 2>/dev/null | head -60 || true",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.073,
+      "ran_at": "2026-12-24T23:24:38.257397+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "find ~/Projects -maxdepth 4 \\( -iname '*draft*' -o -iname '*showcase*' -o -iname '*pillow*' \\) -not -path '*/node_modules/*' -not -path '*/.agents/*' 2>/dev/null | head -60",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 9.099,
+      "ran_at": "2026-12-24T23:24:38.257427+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git fsck --lost-found --no-reflogs 2>/dev/null | head -40; echo ---LOST---; ls .git/lost-found/commit .git/lost-found/other 2>/dev/null | head -40",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 4.19,
+      "ran_at": "2026-12-24T23:24:38.257459+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -i 'draft\\|showcase-v2\\|pillow' ai/profiles/main/memories/main.jsonl | head -30; echo ---CONTEXTS---; ls -t ai/profiles/main/contexts 2>/dev/null | head -20",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.073,
+      "ran_at": "2026-12-24T23:24:38.257499+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git show --stat --oneline 63593eb | head -50; echo ---47b---; git show --stat --oneline 47b1b9f | head -60",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.213,
+      "ran_at": "2026-12-24T23:25:22.579316+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "for f in src/Phone.tsx src/Scene.tsx src/RoundedBox.tsx src/studio/Intro.tsx src/studio/Outro.tsx; do printf \"HEAD %s \" \"$f\"; git show HEAD:$f 2>/dev/null | wc -l; printf \"63593eb %s \" \"$f\"; git show 63593eb:$f 2>/dev/null | wc -l; done",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.37,
+      "ran_at": "2026-12-24T23:25:22.579418+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git show 63593eb:src/studio/Intro.tsx | sed -n '1,110p'",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.115,
+      "ran_at": "2026-12-24T23:25:22.579531+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git show HEAD:src/Scene.tsx | sed -n '1,110p'",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.086,
+      "ran_at": "2026-12-24T23:25:22.579608+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git show HEAD:src/Phone.tsx | sed -n '1,100p'",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.074,
+      "ran_at": "2026-12-24T23:25:22.579725+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "ls ~/Projects/code-to-video/meta-web | head -40; echo ---LOG---; git -C ~/Projects/code-to-video/meta-web log --oneline -8 2>/dev/null; echo ---SRC---; ls ~/Projects/code-to-video/meta-web/src 2>/dev/null | head -40",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.273,
+      "ran_at": "2026-12-24T23:25:22.579787+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git show 63593eb:src/studio/Intro.tsx | sed -n '110,200p'",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.076,
+      "ran_at": "2026-12-24T23:25:47.281438+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git show 63593eb:src/studio/Intro.tsx | sed -n '200,279p'",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.091,
+      "ran_at": "2026-12-24T23:25:47.281575+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git show HEAD:src/helpers/layout.ts; echo ---ROUNDEDBOX---; git show HEAD:src/RoundedBox.tsx",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.095,
+      "ran_at": "2026-12-24T23:25:47.281718+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,120p' src/Root.tsx; echo ---DEPS---; grep -A30 '\"dependencies\"' package.json",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.073,
+      "ran_at": "2026-12-24T23:25:47.281827+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n 'RealRunPage\\|TitleScene\\|Sequence\\|from=' src/studio/Showcase.tsx | head -60",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.044,
+      "ran_at": "2026-12-24T23:25:47.281920+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,90p' src/studio/RealRun.tsx; echo ---REALPAGE-RUN---; grep -n 'RealRunPage' -A6 -B6 src/studio/RealPage.tsx",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.047,
+      "ran_at": "2026-12-24T23:25:47.282009+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,45p' src/studio/TitleProblem.tsx; echo ---CAPTION---; grep -n 'CaptionPill text=\"Any web' src/studio/TitleProblem.tsx",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.142,
+      "ran_at": "2026-12-24T23:26:28.008545+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git show HEAD:src/helpers/rounded-rectangle.ts; echo ---META---; git show HEAD:src/helpers/get-media-metadata.ts | head -40",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.176,
+      "ran_at": "2026-12-24T23:26:28.008710+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n 'useCurrentFrame\\|spring\\|interpolate' src/real/views/run.tsx | head -20; echo ---STATICFILE---; grep -rn 'staticFile' src/studio src/Root.tsx | head -20",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.211,
+      "ran_at": "2026-12-24T23:26:28.008821+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git show 63593eb:src/Root.tsx | sed -n '1,80p'",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.132,
+      "ran_at": "2026-12-24T23:26:28.008944+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "git checkout HEAD -- src/helpers/layout.ts src/helpers/rounded-rectangle.ts src/helpers/get-media-metadata.ts src/RoundedBox.tsx; ls src/helpers src/RoundedBox.tsx",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.176,
+      "ran_at": "2026-12-24T23:27:08.293300+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "perl -0777 -pi -e 's/      <div style=\\{\\{\\n        position: \"absolute\", left: \"calc\\(50% - 520px\\)\".*?(?=      <CaptionPill text=\"Any web AI)/      <Sequence from={46}>\\n        <Desktop3D \\/>\\n      <\\/Sequence>\\n/s' src/studio/TitleProblem.tsx; grep -n 'Desktop3D' src/studio/TitleProblem.tsx; grep -c 'calc(50% - 520px)' src/studio/TitleProblem.tsx || true",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.035,
+      "ran_at": "2026-12-24T23:27:08.328886+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still RunScreen public/run-screen.png --frame=30",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 125.479,
+      "ran_at": "2026-12-24T23:29:13.816161+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/introdesk2-58.png --frame=58",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 42.098,
+      "ran_at": "2026-12-24T23:29:55.914613+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/introdesk2-82.png --frame=82",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 41.895,
+      "ran_at": "2026-12-24T23:30:37.810069+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/introdesk2-112.png --frame=112",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 37.945,
+      "ran_at": "2026-12-24T23:31:15.755442+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "ffmpeg -y -loglevel error -i public/run-screen.png -vf \"eq=brightness=0.07:contrast=1.08:saturation=1.25\" public/run-screen-bright.png; ls -lh public/run-screen*.png",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 5.443,
+      "ran_at": "2026-12-24T23:34:48.905081+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/introdesk3-82.png --frame=82",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 48.709,
+      "ran_at": "2026-12-24T23:35:37.614520+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion still Showcase out/introdesk3-112.png --frame=112",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 57.574,
+      "ran_at": "2026-12-24T23:36:35.188726+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n -i 'audio\\|tts\\|voice\\|edge\\|gtts\\|eleven\\|kokoro\\|piper\\|speak' ~/Projects/code-to-video/meta-web/render_v2.py ~/Projects/code-to-video/meta-web/SHOWCASE.md ~/Projects/code-to-video/meta-web/requirements.txt 2>/dev/null | head -60; echo ---TOOLS---; which edge-tts piper ffmpeg espeak-ng 2>/dev/null; python3 -m pip list 2>/dev/null | grep -i 'tts\\|edge\\|kokoro\\|piper\\|gtts'",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 1,
+      "elapsed": 7.771,
+      "ran_at": "2026-12-24T23:36:42.959973+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1502,1572p' ~/Projects/code-to-video/meta-web/render_v2.py",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.062,
+      "ran_at": "2026-12-24T23:42:28.288901+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn 'CaptionPill text=\\|caption=\"' src/studio | head -50; echo ---AUDIO-SRC---; grep -rn 'Audio' src --include='*.tsx' | head -20 || true",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.611,
+      "ran_at": "2026-12-24T23:42:28.288973+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 -m venv ~/.venvs/tts && ~/.venvs/tts/bin/pip -q install edge-tts && mkdir -p out/voice && TEXT=\"Any web AI. A real codebase. No drift. This is AiScan Studio, built by Omar Smart. Watch it remember the project, run the block, and return the receipts.\" && ~/.venvs/tts/bin/edge-tts --voice en-NG-AbeoNeural --rate=-5% --text \"$TEXT\" --write-media out/voice/abeo.mp3 && ~/.venvs/tts/bin/edge-tts --voice en-NG-EzinneNeural --rate=-5% --text \"$TEXT\" --write-media out/voice/ezinne.mp3 && ~/.venvs/tts/bin/edge-tts --voice en-US-AndrewNeural --rate=-5% --text \"$TEXT\" --write-media out/voice/andrew.mp3 && for f in out/voice/*.mp3; do echo \"$f\"; ffprobe -v error -show_entries format=duration -of csv=p=0 \"$f\"; done; ls -lh out/voice",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 75.604,
+      "ran_at": "2026-12-24T23:43:43.892813+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n 'take(\\|Sequence\\|durationInFrames' src/Showcase.tsx | head -60",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.08,
+      "ran_at": "2026-12-24T23:58:54.274107+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n 'caption:\\|title:\\|kicker:' src/studio/MissingPages.tsx src/studio/Finale.tsx src/studio/TitleProblem.tsx | head -60",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.082,
+      "ran_at": "2026-12-24T23:58:54.274201+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n '^DUR\\|^SCENES\\|DUR =' ~/Projects/code-to-video/meta-web/render_v2.py | head -10",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.075,
+      "ran_at": "2026-12-24T23:58:54.274252+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "find src -name '*.tsx' | sort; echo ---ROOT---; grep -n 'Showcase\\|import' src/Root.tsx | head -30",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.116,
+      "ran_at": "2026-12-25T00:17:01.014487+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rn 'take(' src --include='*.tsx' | head -60",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.067,
+      "ran_at": "2026-12-25T00:17:01.014585+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1,170p' src/studio/Showcase.tsx",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.045,
+      "ran_at": "2026-12-25T00:39:07.639222+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n 'CaptionPill\\|title\\|kicker\\|Built\\|Omar' src/studio/Outro.tsx src/studio/Finale.tsx | head -40",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.021,
+      "ran_at": "2026-12-25T00:39:07.660487+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rnE 'export const [A-Z_]+_FRAMES|const [A-Z_]+_FRAMES =' src/studio --include='*.tsx'",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.055,
+      "ran_at": "2026-12-25T00:40:24.856632+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -rnE 'caption=|title=|kicker=' src/studio --include='*.tsx' | head -120",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.018,
+      "ran_at": "2026-12-25T00:40:24.874563+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "ls -la public/voice out/voice 2>/dev/null; ls scripts 2>/dev/null; grep -A 15 '\"scripts\"' package.json",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.14,
+      "ran_at": "2026-12-25T00:42:06.410012+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "which edge-tts ffprobe ffmpeg; python3 -m edge_tts --list-voices 2>/dev/null | grep -i \"en-NG\\|Ezinne\\|Abeo\"; ffprobe -v error -show_entries format=duration -of csv=p=0 out/voice/ezinne.mp3",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.393,
+      "ran_at": "2026-12-25T00:43:45.755937+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "find src -type f | sort",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.201,
+      "ran_at": "2026-12-25T00:44:16.971133+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "ls ~/.local/bin 2>/dev/null; which uvx uv pipx; python3 -m pip list 2>/dev/null | grep -i edge; find ~ -maxdepth 4 -iname \"*edge*tts*\" 2>/dev/null | head -20",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 4.249,
+      "ran_at": "2026-12-25T00:45:32.080691+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 scripts/make-voice.py",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 37.464,
+      "ran_at": "2026-12-25T00:46:55.991825+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "rm -f public/voice/02-problem.mp3 && python3 ./scripts/make-voice.py",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 22.836,
+      "ran_at": "2026-12-25T00:53:42.314186+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 scripts/make-voice.py --v3",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 19.274,
+      "ran_at": "2026-12-25T00:54:25.746138+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 scripts/make-voice.py --v4; ls ~/Projects/videos; find ~/Projects -maxdepth 5 -iname \"*synth*\" 2>/dev/null | head -30",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 161.703,
+      "ran_at": "2026-12-25T00:57:36.813276+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "for i in 1 2 3; do ~/.venvs/tts/bin/edge-tts --voice en-NG-EzinneNeural --rate=+6% --text \"Symbols, refs and diagnostics.\" --write-media public/voice/08-lsp.mp3 && break || sleep 3; done; for i in 1 2 3; do ~/.venvs/tts/bin/edge-tts --voice en-NG-EzinneNeural --rate=+6% --text \"Tasks, notes and reviews keep the work honest. What is doing, what was decided, what still needs fixing.\" --write-media public/voice/16-tasks-notes-reviews.mp3 && break || sleep 3; done; for f in public/voice/*.mp3; do echo -n \"$f \"; ffprobe -v error -show_entries format=duration -of csv=p=0 \"$f\"; done; ls ~/Projects; find ~ -maxdepth 6 -iname \"*synth_audio*\" 2>/dev/null | head -20; find ~/Projects -maxdepth 3 \\( -iname \"*pillow*\" -o -iname \"*showcase*\" \\) 2>/dev/null | head -20",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 46.439,
+      "ran_at": "2026-12-25T01:05:58.895576+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "for i in 1 2 3; do ~/.venvs/tts/bin/edge-tts --voice en-NG-EzinneNeural --rate=+6% --text \"Library, history, Git and packs. Skills on tap, every change tracked, context bundled and ready to send. The full record of the project, always one click away.\" --write-media public/voice/17-library-history-git-packs.mp3 && break || sleep 3; done; for i in 1 2 3; do ~/.venvs/tts/bin/edge-tts --voice en-NG-EzinneNeural --rate=+6% --text \"Bridge puts companion buttons inside web AI. No copy paste dance.\" --write-media public/voice/20-bridge.mp3 && break || sleep 3; done; for i in 1 2 3; do ~/.venvs/tts/bin/edge-tts --voice en-NG-EzinneNeural --rate=+6% --text \"Bridge on mobile, inside Qwen web AI.\" --write-media public/voice/23-mobile-bridge.mp3 && break || sleep 3; done; for f in public/voice/17-library-history-git-packs.mp3 public/voice/20-bridge.mp3 public/voice/23-mobile-bridge.mp3; do echo -n \"$f \"; ffprobe -v error -show_entries format=duration -of csv=p=0 \"$f\"; done; ls ~/Projects/code-to-video/meta-web | head -40; grep -rln \"synth_audio\" ~/Projects/code-to-video/meta-web --include=\"*.py\" 2>/dev/null | head -20",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 17.419,
+      "ran_at": "2026-12-25T01:06:48.495390+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "grep -n \"synth_audio\\|def synth\\|112\\|BPM\\|bpm\" ~/Projects/code-to-video/meta-web/render_v2.py | head -40; wc -l ~/Projects/code-to-video/meta-web/render_v2.py",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.097,
+      "ran_at": "2026-12-25T01:13:23.143736+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "sed -n '1495,1585p' ~/Projects/code-to-video/meta-web/render_v2.py",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.036,
+      "ran_at": "2026-12-25T01:14:24.401493+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 scripts/make-music.py && ffprobe -v error -show_entries format=duration -of csv=p=0 public/music-bed.mp3 && ffmpeg -i public/music-bed.mp3 -af volumedetect -f null - 2>&1 | grep -E \"mean_volume|max_volume\" && ffmpeg -i public/voice/01-title.mp3 -af volumedetect -f null - 2>&1 | grep -E \"mean_volume|max_volume\"",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 248.29,
+      "ran_at": "2026-12-25T01:23:27.895843+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion render Showcase out/voice-check.mp4 --frames=0-269 --scale=0.25 --overwrite 2>&1 | tail -15; ffprobe -v error -show_entries format=duration -of csv=p=0 out/voice-check.mp4; ffmpeg -i out/voice-check.mp4 -af volumedetect -f null - 2>&1 | grep -E \"mean_volume|max_volume\"",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 131.472,
+      "ran_at": "2026-12-25T01:28:56.713300+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "npx remotion render Showcase out/voice-check-outro.mp4 --frames=4560-4889 --scale=0.25 --overwrite 2>&1 | tail -15; ffprobe -v error -show_entries format=duration -of csv=p=0 out/voice-check-outro.mp4; ffmpeg -i out/voice-check-outro.mp4 -af volumedetect -f null - 2>&1 | grep -E \"mean_volume|max_volume\"",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 129.624,
+      "ran_at": "2026-12-25T01:35:38.534873+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "pkill -f \"remotion render Showcase\" 2>/dev/null || true; sleep 1; N=$(nproc 2>/dev/null || sysctl -n hw.ncpu 2>/dev/null || echo 8); echo \"concurrency=$N gl=angle-egl\"; npx remotion render Showcase out/showcase.mp4 --concurrency=$N --gl=angle-egl --overwrite; echo \"---render-exit=$?\"; ls -lh out/showcase.mp4; ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate -of default=noprint_wrappers=1 out/showcase.mp4; ffmpeg -i out/showcase.mp4 -af volumedetect -f null - 2>&1 | grep -E \"mean_volume|max_volume\"",
+      "cwd": ".",
+      "mode": "once",
+      "rc": -15,
+      "elapsed": 0.15,
+      "ran_at": "2026-12-25T12:24:32.342262+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "echo \"=== aiscan root ===\"; ls -la /home/omar-smart/Projects/aiscan; echo \"=== package.json ===\"; head -80 /home/omar-smart/Projects/aiscan/package.json 2>/dev/null; echo \"=== key UI files ===\"; find /home/omar-smart/Projects/aiscan -maxdepth 5 -not -path \"*/node_modules/*\" -not -path \"*/.git/*\" \\( -name \"styles.css\" -o -name \"app-shell.tsx\" -o -name \"package.json\" -o -name \"vite.config.*\" \\) 2>/dev/null; echo \"=== dirs ===\"; find /home/omar-smart/Projects/aiscan -maxdepth 3 -type d -not -path \"*/node_modules/*\" -not -path \"*/.git/*\" 2>/dev/null | head -100; echo \"=== views/components tsx ===\"; find /home/omar-smart/Projects/aiscan -maxdepth 6 -type f -name \"*.tsx\" -not -path \"*/node_modules/*\" 2>/dev/null | grep -E \"views|components|studio|src-vite\" | head -160; echo \"=== git ===\"; git -C /home/omar-smart/Projects/aiscan status --short 2>/dev/null | head -40; git -C /home/omar-smart/Projects/aiscan log --oneline -8 2>/dev/null",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 1.498,
+      "ran_at": "2026-12-25T17:28:44.472343+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_once-20261225-182844-459009-9087.log"
+    },
+    {
+      "command": "R=/home/omar-smart/Projects/aiscan/studio/src-vite; V=/home/omar-smart/Projects/videos/video-studio/src/real; echo \"=== only-in-R (<) / only-in-V (>) ===\"; diff <(cd \"$R\" && find . -type f | sort) <(cd \"$V\" && find . -type f | sort) || true; echo \"=== changed files ===\"; diff -rq \"$R\" \"$V\" 2>&1 || true; echo \"=== line counts (R vs V) for differing files ===\"; cd \"$R\" || exit 1; for f in $(find . -type f | sort); do if [ -f \"$V/$f\" ]; then rl=$(wc -l < \"$f\" 2>/dev/null || echo -); vl=$(wc -l < \"$V/$f\" 2>/dev/null || echo -); if [ \"$rl\" != \"$vl\" ]; then echo \"$f R=$rl V=$vl\"; fi; fi; done; echo \"=== styles.css diff ===\"; diff \"$R/styles.css\" \"$V/styles.css\" | head -100 || true; echo \"=== api.ts diff head ===\"; diff \"$R/lib/api.ts\" \"$V/lib/api.ts\" 2>/dev/null | head -100 || true; echo \"=== viewers in real ===\"; find \"$R/lib/viewers\" -type f 2>/dev/null | sort; echo \"=== viewers in video ===\"; find \"$V/lib/viewers\" -type f 2>/dev/null | sort; echo \"=== studio build/smoke ===\"; ls -la /home/omar-smart/Projects/aiscan/studio/ | grep -E \"build|smoke|package\"; head -40 /home/omar-smart/Projects/aiscan/studio/build.mjs 2>/dev/null",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 2,
+      "elapsed": 0.033,
+      "ran_at": "2026-12-25T17:31:08.911476+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "R=/home/omar-smart/Projects/aiscan/studio/src-vite; V=/home/omar-smart/Projects/videos/video-studio/src/real; echo \"=== only in R (real) vs only in V (video) ===\"; (cd \"$R\" && find . -type f | sort) > /tmp/r.txt; (cd \"$V\" && find . -type f | sort) > /tmp/v.txt; diff /tmp/r.txt /tmp/v.txt || true; echo \"=== diff -rq ===\"; diff -rq \"$R\" \"$V\" 2>&1 || true; echo \"=== line count differences ===\"; while IFS= read -r f; do if [ -f \"$V/$f\" ]; then rl=$(wc -l < \"$R/$f\" 2>/dev/null || echo -); vl=$(wc -l < \"$V/$f\" 2>/dev/null || echo -); if [ \"$rl\" != \"$vl\" ]; then echo \"$f R=$rl V=$vl\"; fi; fi; done < /tmp/r.txt; echo \"=== styles.css diff ===\"; diff \"$R/styles.css\" \"$V/styles.css\" 2>/dev/null | head -120 || true; echo \"=== api.ts diff head ===\"; diff \"$R/lib/api.ts\" \"$V/lib/api.ts\" 2>/dev/null | head -120 || true; echo \"=== viewers real ===\"; find \"$R/lib/viewers\" -type f 2>/dev/null | sort; echo \"=== viewers video ===\"; find \"$V/lib/viewers\" -type f 2>/dev/null | sort; echo \"=== studio build files ===\"; ls -la /home/omar-smart/Projects/aiscan/studio/ | grep -E \"build|smoke|package|vite\"; echo \"=== studio/build.mjs head ===\"; head -50 /home/omar-smart/Projects/aiscan/studio/build.mjs 2>/dev/null",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 1.911,
+      "ran_at": "2026-12-25T17:31:28.606421+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_once-20261225-183128-605850-9803.log"
+    },
+    {
+      "command": "R=/home/omar-smart/Projects/aiscan/studio/src-vite; V=/home/omar-smart/Projects/videos/video-studio/src/real; for f in views/overview.tsx views/settings.tsx views/tasks.tsx views/git.tsx views/history.tsx views/reviews.tsx views/run.tsx views/search.tsx components/app-shell.tsx components/cm-editor.tsx components/agent-markdown.tsx lib/theme.tsx; do echo \"===== $f =====\"; diff -u \"$R/$f\" \"$V/$f\" | head -70; done; echo \"===== files.tsx diff head =====\"; diff -u \"$R/views/files.tsx\" \"$V/views/files.tsx\" | head -100; echo \"===== companion-script video (20 lines) =====\"; cat \"$V/lib/companion-script.ts\"; echo \"===== studio RealPage head =====\"; head -90 /home/omar-smart/Projects/videos/video-studio/src/studio/RealPage.tsx; echo \"===== studio RealRun head =====\"; head -90 /home/omar-smart/Projects/videos/video-studio/src/studio/RealRun.tsx; echo \"===== real repo git status =====\"; git -C /home/omar-smart/Projects/aiscan status --short | head -40",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.247,
+      "ran_at": "2026-12-25T17:32:23.760298+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_once-20261225-183223-759722-10186.log"
+    },
+    {
+      "command": "R=/home/omar-smart/Projects/aiscan; V=/home/omar-smart/Projects/videos/video-studio; echo \"=== style blocks in video studio ===\"; grep -rn \"<style\" \"$V/src/studio\" | head -40; echo \"=== RealPage lines ===\"; wc -l \"$V/src/studio/RealPage.tsx\"; echo \"=== RealPage full ===\"; cat \"$V/src/studio/RealPage.tsx\"; echo \"=== real theme.tsx ===\"; cat \"$R/studio/src-vite/lib/theme.tsx\"; echo \"=== real styles.css 1-200 ===\"; sed -n '1,200p' \"$R/studio/src-vite/styles.css\"; echo \"=== real theme selectors ===\"; grep -n \"data-theme\\|:root\\|studio-shell\\|prefers-color\" \"$R/studio/src-vite/styles.css\" | head -80; echo \"=== real app.tsx ===\"; sed -n '1,160p' \"$R/studio/src-vite/app.tsx\"; echo \"=== app-shell classes ===\"; grep -n \"studio-shell\\|studio-sidebar\\|studio-main\" \"$R/studio/src-vite/components/app-shell.tsx\" | head -30; echo \"=== real git status ===\"; git -C \"$R\" status --short | head -60; echo \"=== real git diff stat ===\"; git -C \"$R\" diff --stat | tail -25",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.247,
+      "ran_at": "2026-12-25T17:33:07.471876+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_once-20261225-183307-470822-10380.log"
+    },
+    {
+      "command": "R=/home/omar-smart/Projects/aiscan/studio/src-vite; echo \"=== @media lines ===\"; grep -n \"@media\" \"$R/styles.css\"; echo \"=== agent-card / agent-reply-box / ab-main / run-status / actionbar ===\"; grep -n \"\\.agent-card\\|\\.agent-reply-box\\|\\.ab-main\\|\\.run-status\\|\\.actionbar\\|\\.run-pane\\|\\.packbox\\|\\.od-bar\\|\\.ab-opts\\|\\.log-head\\|\\.run-toolbar\" \"$R/styles.css\" | head -80; echo \"=== lines 200-280 ===\"; sed -n '200,280p' \"$R/styles.css\"; echo \"=== tail 40 ===\"; tail -40 \"$R/styles.css\"; echo \"=== count @media ===\"; grep -c \"@media\" \"$R/styles.css\"",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.118,
+      "ran_at": "2026-12-25T17:36:51.839805+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_once-20261225-183651-839263-11042.log"
+    },
+    {
+      "command": "cd /home/omar-smart/Projects/aiscan && git status --short && git add studio/src-vite/styles.css studio/src-vite/lib/theme.tsx aiscan/_data/studio_assets.py dev.py && git commit -m \"feat(studio): vibrant Aurora dark palette and dense-control polish\" -m \"Port the showcase skin into Studio: vibrant dark tokens (accent #7c6cff, surfaces #15152e/#23234d, radial glow backdrop), 16px agent cards, denser .ib/.btn/.chip/.input metrics; light/contrast themes get matching --bg/--pane variables. Frame-only showcase hacks excluded.\" && git log --oneline -2 && git status --short; echo \"=== video render check ===\"; cd /home/omar-smart/Projects/videos/video-studio && ls -lh out/ 2>/dev/null; pgrep -af \"remotion render\" | head -5; ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate -of default=noprint_wrappers=1 out/showcase.mp4 2>&1 | head -12; ffmpeg -i out/showcase.mp4 -af volumedetect -f null - 2>&1 | grep -E \"mean_volume|max_volume\" | head -4; rm -f out/test-gl.mp4 && echo \"removed out/test-gl.mp4\"",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 25.218,
+      "ran_at": "2026-12-25T17:47:52.761129+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "cd /home/omar-smart/Projects/aiscan && echo \"=== :root dark tokens ===\"; sed -n '1,70p' studio/src-vite/styles.css; echo \"=== theme custom branch ===\"; grep -n \"choice === 'custom'\\|setProperty\" studio/src-vite/lib/theme.tsx; echo \"=== specificity conflicts ===\"; grep -n \"\\.run-pane \\.ib\\|\\.run-pane \\.actionbar \\.ib\\|\\.ab-main.*btn\\.primary\\|\\.log-head \\.chip\\|\\.check input\\|\\.studio-topbar\" studio/src-vite/styles.css | head -40; echo \"=== frame-only SKIN classes still absent (expected) ===\"; grep -n \"\\.agent-float-log\\|\\.agent-timeline\\|\\.agent-card-user\\|\\.agent-card-agent\\|\\.agent-outcome-pill\\|\\.agent-jump-btn\" studio/src-vite/styles.css | head -20",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.064,
+      "ran_at": "2026-12-25T17:59:24.389595+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_once-20261225-185924-389106-17780.log"
+    },
+    {
+      "command": "cd /home/omar-smart/Projects/aiscan && echo \"=== theme.tsx full ===\"; cat studio/src-vite/lib/theme.tsx; echo \"=== theme UI in settings.tsx ===\"; grep -n \"contrast\\|BuiltInTheme\\|setChoice\\|ThemeChoice\\|useTheme\\|custom\\|Aurora\\|dark\\b\" studio/src-vite/views/settings.tsx | head -80; echo \"=== theme refs across studio ===\"; grep -rn \"data-theme\\|'contrast'\\|\\\"contrast\\\"\\|ThemeChoice\\|BuiltInTheme\\|aiscan.studio.theme\" studio/src-vite studio/smoke.mjs tests 2>/dev/null | head -80; echo \"=== settings theme section context ===\"; grep -n \"Theme\" studio/src-vite/views/settings.tsx | head -40",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.95,
+      "ran_at": "2026-12-25T18:01:35.778133+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_once-20261225-190135-777717-18199.log"
+    },
+    {
+      "command": "cd /home/omar-smart/Projects/aiscan && echo \"=== settings 175-198 ===\"; sed -n '175,198p' studio/src-vite/views/settings.tsx; echo \"=== app-shell 335-352 ===\"; sed -n '335,352p' studio/src-vite/components/app-shell.tsx; echo \"=== styles 40-100 ===\"; sed -n '40,100p' studio/src-vite/styles.css; echo \"=== --pane usage ===\"; grep -rn \"var(--pane)\\|var(--bg)\\|var(--accent-soft)\\|var(--teal)\" studio/src-vite/styles.css studio/src-vite/views studio/src-vite/components | head -30",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.064,
+      "ran_at": "2026-12-25T18:01:55.283886+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "python3 scripts/port_classic_theme.py && cd /home/omar-smart/Projects/aiscan && git status --short && npm run build:studio > /tmp/build-studio.log 2>&1 && tail -6 /tmp/build-studio.log && npm run check:studio > /tmp/check-studio.log 2>&1 && tail -4 /tmp/check-studio.log && npm run test:studio > /tmp/studio-test.log 2>&1; rc=$?; tail -30 /tmp/studio-test.log; echo TEST_EXIT=$rc; if [ $rc -eq 0 ]; then git add studio/src-vite/styles.css studio/src-vite/lib/theme.tsx studio/src-vite/views/settings.tsx studio/src-vite/components/app-shell.tsx aiscan/_data/studio_assets.py && git commit -m \"feat(studio): restore Classic dark theme and complete custom theme vars\" -m \"Add classic built-in theme with the pre-port slate palette (plus shell/sidebar/card overrides), wire it into Settings and the command palette, and set the new bg/pane/dim/hover/sel/border-2/accent-soft/teal vars in custom themes. Minor .check input polish.\" && git log --oneline -2 && git status --short; else echo COMMIT_SKIPPED_TESTS_FAILED; fi",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 92.995,
+      "ran_at": "2026-12-25T18:03:56.393306+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "cd /home/omar-smart/Projects/aiscan && sed -n '500,560p' tests/test_studio.py && python3 -m unittest tests.test_studio.TestRound3.test_always_roundtrip_and_hardening > /tmp/one-test.log 2>&1; rc=$?; tail -25 /tmp/one-test.log; echo SINGLE_EXIT=$rc",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 4.861,
+      "ran_at": "2026-12-25T18:04:38.285587+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "cd /home/omar-smart/Projects/aiscan && echo \"=== always impl ===\"; grep -rn \"nextIn\" aiscan dev.py | head -40; echo \"=== always route ===\"; grep -rn \"/api/always\" aiscan dev.py | head -20; echo \"=== git log test file ===\"; git log --oneline -5 -- tests/test_studio.py; echo \"=== git diff HEAD on always-related ===\"; git diff HEAD --stat; echo \"=== is failure pre-existing? check file at HEAD ===\"; git show HEAD:tests/test_studio.py | sed -n '536,550p'",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.246,
+      "ran_at": "2026-12-25T18:09:17.953257+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "cd /home/omar-smart/Projects/aiscan && sed -n '1980,2040p' aiscan/studio/api.py && echo \"=== stash & test at HEAD ===\" && git stash push -q -m \"theme-wip\" && python3 -m unittest tests.test_studio.TestRound3.test_always_roundtrip_and_hardening > /tmp/head-test.log 2>&1; rc=$?; tail -12 /tmp/head-test.log; echo HEAD_TEST_EXIT=$rc; git stash pop -q && git status --short",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 4.608,
+      "ran_at": "2026-12-25T18:09:39.737197+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "cd /home/omar-smart/Projects/aiscan && git add studio/src-vite/styles.css studio/src-vite/lib/theme.tsx studio/src-vite/views/settings.tsx studio/src-vite/components/app-shell.tsx aiscan/_data/studio_assets.py && git commit -m \"feat(studio): restore Classic dark theme and complete custom theme vars\" -m \"Add classic built-in theme with pre-port slate palette (plus shell/sidebar/card overrides), wire it into Settings and the command palette, and set bg/pane/dim/hover/sel/border-2/accent-soft/teal vars for custom themes. Minor .check input polish.\" && git log --oneline -2 && git status --short && node studio/smoke.mjs > /tmp/smoke.log 2>&1; rc=$?; tail -20 /tmp/smoke.log; echo SMOKE_EXIT=$rc",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 43.107,
+      "ran_at": "2026-12-25T18:10:44.480364+00:00",
+      "full_output_path": null
+    },
+    {
+      "command": "cd /home/omar-smart/Projects/aiscan && echo \"=== light block ===\"; sed -n '42,70p' studio/src-vite/styles.css; echo \"=== light selectors anywhere ===\"; grep -rn 'data-theme=\"light\"\\|data-theme=.light.' studio/src-vite | head -40; echo \"=== hardcoded whites in views/components ===\"; grep -rn \"#fff\\b\\|#ffffff\\|white\\b\\|bg-white\\|text-black\" studio/src-vite/views studio/src-vite/components studio/src-vite/lib | grep -v \"var(--\" | head -60; echo \"=== companion script light/contrast theme block ===\"; grep -n \"data-as-theme=\\|as-surface\\|auto.*dark.*light\" studio/src-vite/lib/companion-script.ts | head -30; echo \"=== swatches + theme labels ===\"; sed -n '180,188p' studio/src-vite/views/settings.tsx",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 0.096,
+      "ran_at": "2026-12-25T18:19:17.469526+00:00",
+      "full_output_path": "/home/omar-smart/Projects/videos/video-studio/ai/profiles/main/diagnostics/shell_once-20261225-191917-469165-24343.log"
+    },
+    {
+      "command": "python3 scripts/port_light_themes.py && cd /home/omar-smart/Projects/aiscan && git diff --stat && npm run build:studio > /tmp/build-light.log 2>&1 && npm run check:studio > /tmp/check-light.log 2>&1 && node studio/smoke.mjs > /tmp/smoke-light.log 2>&1; rc=$?; echo CHAIN_EXIT=$rc; tail -5 /tmp/build-light.log 2>/dev/null; tail -3 /tmp/check-light.log 2>/dev/null; tail -20 /tmp/smoke-light.log 2>/dev/null; if [ $rc -eq 0 ]; then python3 -m unittest tests.test_companion_ui_280 > /tmp/comp-light.log 2>&1; crc=$?; echo COMPANION_TEST_EXIT=$crc; tail -10 /tmp/comp-light.log; if [ $crc -eq 0 ]; then git add studio/src-vite/styles.css studio/src-vite/lib/theme.tsx studio/src-vite/views/settings.tsx studio/src-vite/components/app-shell.tsx studio/src-vite/lib/companion-script.ts aiscan/_data/studio_assets.py && git commit -m \"feat(studio): warm Paper and cool Mist light themes\" -m \"Replace clinical white light theme with warm low-glare Paper (#f4f0e8/#fffcf4) and add cool Mist (#eef2f6/#fbfdff). Tone down light shell glows and agent card shadows, soften custom light-theme line/shadow, align companion dock light theme, and wire Mist into Settings, command palette, and companion theme cycle.\" && git log --oneline -2 && git status --short; else echo COMMIT_SKIPPED_COMPANION_TEST; fi; else echo COMMIT_SKIPPED; fi",
+      "cwd": ".",
+      "mode": "once",
+      "rc": 0,
+      "elapsed": 58.628,
+      "ran_at": "2026-12-25T18:21:34.845281+00:00",
+      "full_output_path": null
     }
   ],
   "acked_anchor_rot": [],
-  "pack_runs": 15,
+  "pack_runs": 95,
   "aiscan_runs": {
-    "hash": "d7ee60cbabbb6440",
+    "hash": "eef4243c6db04942",
     "count": 1,
-    "first_at": "2026-12-24T02:41:26",
-    "last_at": "2026-12-24T02:41:26"
+    "first_at": "2026-12-25T19:36:07",
+    "last_at": "2026-12-25T19:36:07"
   },
   "section_hashes": {
-    "prompts": "227db230",
-    "memory": "9b2ed03b",
-    "git_head": "22dc743b",
+    "prompts": "6bfd3470",
+    "memory": "800cab71",
+    "git_head": "f4595054",
     "file:README.md:full": "e21f5ee5",
-    "file:package.json:full": "8b5dc641",
-    "file:remotion.config.ts:full": "dd20cafb",
-    "file:src/Root.tsx:full": "b52847a6",
+    "file:package.json:full": "cb0e43d3",
+    "file:remotion.config.ts:full": "fc6a24b9",
+    "file:src/Root.tsx:full": "eb50e2b3",
     "file:src/helpers/get-media-metadata.ts:full": "a2cfd091",
     "file:src/helpers/layout.ts:full": "28fdff03",
     "file:src/helpers/rounded-rectangle.ts:full": "98e5a68f",
     "file:src/index.ts:full": "957e481d",
     "file:tsconfig.json:full": "7ea819d1",
-    "tasks": "0bea4efe",
+    "tasks": "54a636ca",
     "file:ai/profiles/main/diagnostics/shell_every-20261224-003951-863563-17343.log:1-90": "7e662c10",
     "file:src/Phone.tsx:full": "2eb566ef",
     "file:src/RoundedBox.tsx:full": "f555b99b",
@@ -660,19 +4986,64 @@
     "file:scripts/transplant-patch.py:1-70": "2aafb5ea",
     "file:scripts/transplant-patch.py:95-136": "2aafb5ea",
     "file:src/real/lib/api.ts:135-165": "00e39e69",
-    "file:src/studio/RealRun.tsx:full": "9c5c6a2a",
-    "file:src/studio/Showcase.tsx:full": "bb9cbb27",
-    "file:src/studio/HookIntro.tsx:full": "98ff0640",
+    "file:src/studio/RealRun.tsx:full": "93aec17d",
+    "file:src/studio/Showcase.tsx:full": "e545d5cd",
+    "file:src/studio/HookIntro.tsx:full": "7893bad4",
     "file:src/studio/RunPage.tsx:full": "0348209f",
-    "reviews": "484043cd"
+    "reviews": "458cfa51",
+    "memory_index": "c1e5d2de",
+    "file:src/studio/Outro.tsx:full": "4fb60a51",
+    "file:src/studio/tokens.ts:full": "6bf6fbaf",
+    "file:src/real/lib/theme.tsx:full": "47f8973f",
+    "file:src/studio/RealRun.tsx:1-220": "9c5c6a2a",
+    "file:src/real/lib/api.ts:780-835": "c343e8a5",
+    "file:src/real/views/settings.tsx:160-240,390-480": "0f25e53b",
+    "file:src/studio/RealPage.tsx:88-100": "4748b19b",
+    "file:src/real/views/settings.tsx:260-390,640-740,1170-1300": "0f25e53b",
+    "file:src/studio/Finale.tsx:1-170": "a03970d4",
+    "file:src/studio/Showcase.tsx:1-120": "28b3fa9b",
+    "file:src/studio/Finale.tsx:1-120": "91c0e573",
+    "file:src/studio/Finale.tsx:120-302": "91c0e573",
+    "file:src/studio/Showcase.tsx:1-130": "6ac3a29e",
+    "file:src/studio/ContextSafe.tsx:1-210": "37482268",
+    "file:src/studio/Finale.tsx:400-510": "ae680d94",
+    "file:src/studio/MemoryModes.tsx:1-210": "448ddd34",
+    "file:src/studio/Showcase.tsx:1-115": "6ac3a29e",
+    "file:src/studio/RealRun.tsx:1-140": "93aec17d",
+    "file:src/studio/RealPage.tsx:1-180": "cbeb4280",
+    "file:src/real/views/run.tsx:760-1010": "9c1afe4f",
+    "file:src/studio/RealPage.tsx:300-436": "cbeb4280",
+    "file:src/real/styles.css:140-175,260-330": "144a24a0",
+    "file:src/real/styles.css:330-475": "144a24a0",
+    "file:src/studio/Finale.tsx:55-170": "ff5a0304",
+    "file:src/studio/Outro.tsx:190-266": "4fb60a51",
+    "file:src/studio/RealPage.tsx:350-405": "568e808d",
+    "file:src/studio/BridgeReal.tsx:1-70": "42302390",
+    "file:src/studio/Mobile.tsx:1-90": "95a9aaad",
+    "file:src/studio/MissingPages.tsx:1-80": "c497fd2d",
+    "file:src/studio/RealPage.tsx:318-345": "568e808d",
+    "file:src/studio/Finale.tsx:1-164": "faed8a91",
+    "file:src/studio/Mobile.tsx:90-160": "95a9aaad",
+    "file:src/studio/TitleProblem.tsx:1-105": "a7d6f880",
+    "file:src/studio/Showcase.tsx:1-220": "3a751c6a",
+    "file:src/studio/Finale.tsx:1-140": "72be2cd1",
+    "git": "c16c17c0",
+    "file:src/studio/RealPage.tsx:full": "568e808d",
+    "file:src/studio/RealPage.tsx:1-543": "568e808d",
+    "file:src/real/views/run.tsx:1-140": "9c1afe4f",
+    "file:src/real/styles.css:138-150": "144a24a0",
+    "file:src/real/components/terminal-pane.tsx:1-87": "4e290388",
+    "file:src/real/views/git.tsx:1-160": "7abecc4a",
+    "file:src/studio/RealPage.tsx:1-30,168-200,245-335": "8b66bb63"
   },
   "section_last_shown": {
-    "prompts": 2,
-    "memory": 15,
-    "tasks": 15,
-    "usage": 14,
-    "reviews": 15
+    "prompts": 83,
+    "memory": 91,
+    "tasks": 94,
+    "usage": 93,
+    "reviews": 81,
+    "memory_index": 82
   },
   "validators_notice_shown": true,
-  "last_usage_hash": "4852b701be31"
+  "last_usage_hash": "e75e07d38745"
 }

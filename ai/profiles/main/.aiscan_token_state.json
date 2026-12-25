@@ -3,10 +3,10 @@
   "window_limit": 1000000,
   "warn_pct": 75,
   "assume_multiplier": 0.5,
-  "cumulative_pack_tokens": 50460,
-  "cumulative_aiscan_tokens": 2142,
-  "last_pack_tokens": 2165,
-  "last_aiscan_tokens": 73,
-  "run_count": 15,
-  "last_run_at": "2026-12-24T01:39:11.699246+00:00"
+  "cumulative_pack_tokens": 373676,
+  "cumulative_aiscan_tokens": 18726,
+  "last_pack_tokens": 3057,
+  "last_aiscan_tokens": 23,
+  "run_count": 97,
+  "last_run_at": "2026-12-25T18:35:20.521912+00:00"
 }

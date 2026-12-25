@@ -16,10 +16,9 @@ import {
   Zap,
 } from "lucide-react";
 
-const FONT = "system-ui, -apple-system, 'Segoe UI', sans-serif";
+const FONT = "【entity-Inter¦canonical_name=Inter】, system-ui, -apple-system, 'Segoe UI', sans-serif";
 const MONO = "ui-monospace, 'SF Mono', Menlo, Consolas, monospace";
 const BG = "#090918";
-const RAISED = "#15152e";
 const TEXT = "#e8e8f4";
 const MUTED = "#c9c9dc";
 const ACCENT = "#7c6cff";
@@ -88,10 +87,10 @@ export const HookIntro: React.FC<any> = () => {
     height: 528,
     boxSizing: "border-box",
     overflow: "hidden",
-    borderRadius: 24,
-    backgroundColor: RAISED,
-    border: "1px solid rgba(124, 108, 255, 0.38)",
-    boxShadow: "0 40px 120px rgba(0,0,0,0.55)",
+    borderRadius: 28,
+    backgroundImage: "linear-gradient(160deg, rgba(32,32,68,0.94), rgba(17,17,42,0.97))",
+    border: "1px solid rgba(124, 108, 255, 0.48)",
+    boxShadow: "0 44px 130px rgba(0,0,0,0.62), inset 0 1px 0 rgba(255,255,255,0.09)",
     fontFamily: FONT,
   };
 
@@ -102,7 +101,7 @@ export const HookIntro: React.FC<any> = () => {
         overflow: "hidden",
         fontFamily: FONT,
         backgroundImage:
-          "radial-gradient(1000px 560px at 18% -12%, rgba(124,108,255,0.45), rgba(9,9,24,0) 62%), radial-gradient(900px 520px at 88% 112%, rgba(126,226,168,0.22), rgba(9,9,24,0) 60%)",
+          "radial-gradient(1250px 720px at 50% 42%, rgba(0,0,0,0) 52%, rgba(0,0,0,0.44) 100%), radial-gradient(1000px 560px at 18% -12%, rgba(124,108,255,0.50), rgba(9,9,24,0) 62%), radial-gradient(900px 520px at 88% 112%, rgba(126,226,168,0.24), rgba(9,9,24,0) 60%)",
       }}
     >
       <div
@@ -110,7 +109,7 @@ export const HookIntro: React.FC<any> = () => {
           position: "absolute",
           inset: 0,
           backgroundImage:
-            "linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px)",
+            "linear-gradient(rgba(255,255,255,0.022) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.022) 1px, transparent 1px)",
           backgroundSize: "72px 72px",
         }}
       />
@@ -264,7 +263,8 @@ export const HookIntro: React.FC<any> = () => {
                   gap: 12,
                   padding: "16px 18px",
                   borderRadius: 14,
-                  backgroundColor: "rgba(124,108,255,0.12)",
+                  backgroundImage: "linear-gradient(150deg, rgba(124,108,255,0.20), rgba(124,108,255,0.07))",
+                  border: "1px solid rgba(124,108,255,0.30)",
                   color: TEXT,
                   fontSize: 24,
                   fontWeight: 650,
@@ -330,8 +330,10 @@ export const HookIntro: React.FC<any> = () => {
             fontWeight: 800,
             letterSpacing: -3,
             lineHeight: 1,
-            color: TEXT,
-            textShadow: "0 0 70px rgba(124,108,255,0.55)",
+            backgroundImage: "linear-gradient(92deg, #ffffff 8%, #c9c2ff 56%, #9fd8c9 100%)",
+            WebkitBackgroundClip: "text",
+            color: "transparent",
+            filter: "drop-shadow(0 0 46px rgba(124,108,255,0.45))",
           }}
         >
           AiScan
@@ -353,7 +355,7 @@ export const HookIntro: React.FC<any> = () => {
           </span>
         </div>
         <div style={{ marginTop: 30, fontSize: 37, color: MUTED }}>
-          Buttons in your web AI. Automation in your repo.
+          Your web AI just got a repo.
         </div>
         <div
           style={{
@@ -363,15 +365,16 @@ export const HookIntro: React.FC<any> = () => {
             gap: 12,
             padding: "16px 30px",
             borderRadius: 999,
-            backgroundColor: RAISED,
-            border: "1px solid rgba(124,108,255,0.5)",
+            backgroundImage: "linear-gradient(120deg, rgba(38,34,92,0.96), rgba(21,21,46,0.96))",
+            border: "1px solid rgba(124,108,255,0.68)",
+            boxShadow: "0 26px 70px rgba(0,0,0,0.50), inset 0 1px 0 rgba(255,255,255,0.10)",
             color: TEXT,
-            fontSize: 27,
+            fontSize: 26,
             fontWeight: 650,
           }}
         >
           <Sparkles size={28} color={ACCENT_STRONG} />
-          Made with AiScan × Meta Muse 1.2, web version
+          Video Made with AiScan x Web version of Muse 1.3
         </div>
       </div>
     </AbsoluteFill>

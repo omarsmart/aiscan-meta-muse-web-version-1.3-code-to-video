@@ -1,6 +1,2 @@
---no-tree
---shell-timeout 300
-src/studio/RealRun.tsx
-outline real-src-vite/views/agent.tsx
-shell --every ls -R src/real | head -80; echo STUDIO_FILES; ls src/studio; echo AGENT_IMPORTS; grep -hE '^import' real-src-vite/views/agent.tsx; echo AGENT_ENDPOINTS; grep -RhoE '/api/automation/[a-z-]+' real-src-vite/views/agent.tsx real-src-vite/components/agent-*.tsx | sort -u; echo AGENT_COMPONENTS; ls real-src-vite/components/agent-*
-git commit chore(video): remove starter Scene composition -- Preview error surface removed. Six compositions remain: StudioTasks, Intro, Outro, StudioRun, RealRun, Showcase. TSC ok. Pinned credit memory updated to companion buttons automation story.
+task done T17 -- Fixed Studio render stutter: studio-scoped animation/transition kill switch, useLayoutEffect style writes + memoized offsetHeight reflow, deterministic cancel-safe delayRender release.
+git commit fix(studio): remove render-time stutter causes from harness -- Replace wall-clock delayRender settle with deterministic fonts-ready + cancel-safe double-rAF release; inject studio-scoped animation/transition:none override so statusPulse/agentSpin/agentCaret/toastIn no longer sample against real time; move per-frame style writes from post-paint useEffect to useLayoutEffect and memoize offsetHeight measurement. Fixes stutter on run and git pages in rendered video.

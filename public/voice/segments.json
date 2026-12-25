@@ -1,0 +1,177 @@
+[
+  {
+    "name": "01-title",
+    "from": 4,
+    "text": "Any web AI, real codebase, no drift. Long chats drift, decisions vanish, edits break.",
+    "duration": 8.112,
+    "endFrame": 247
+  },
+  {
+    "name": "03-install",
+    "from": 274,
+    "text": "One curl, zero pip dependencies.",
+    "duration": 3.336,
+    "endFrame": 374
+  },
+  {
+    "name": "04-run",
+    "from": 394,
+    "text": "Paste, run, and the Studio applies it. Buttons first, automation when you want it.",
+    "duration": 6.84,
+    "endFrame": 599
+  },
+  {
+    "name": "05-directives",
+    "from": 634,
+    "text": "One AiScan file, every verb accounted for.",
+    "duration": 3.624,
+    "endFrame": 743
+  },
+  {
+    "name": "06-context",
+    "from": 754,
+    "text": "Token budgeted packs. Exactly the code that matters.",
+    "duration": 4.776,
+    "endFrame": 897
+  },
+  {
+    "name": "07-safe",
+    "from": 904,
+    "text": "Edits are validated before they ever touch disk.",
+    "duration": 3.456,
+    "endFrame": 1008
+  },
+  {
+    "name": "08-lsp",
+    "from": 1054,
+    "text": "Symbols, refs, callers and diagnostics.",
+    "duration": 4.176,
+    "endFrame": 1179
+  },
+  {
+    "name": "09-profiles",
+    "from": 1174,
+    "text": "Many brains, one project, no cross talk.",
+    "duration": 3.84,
+    "endFrame": 1289
+  },
+  {
+    "name": "10-token",
+    "from": 1294,
+    "text": "Tokens counted cumulatively, in every pack header.",
+    "duration": 3.864,
+    "endFrame": 1410
+  },
+  {
+    "name": "11-memory",
+    "from": 1414,
+    "text": "Memory, tasks and reviews survive every session.",
+    "duration": 3.936,
+    "endFrame": 1532
+  },
+  {
+    "name": "12-modes",
+    "from": 1564,
+    "text": "Companion driven here. Autonomous when you want.",
+    "duration": 4.296,
+    "endFrame": 1693
+  },
+  {
+    "name": "13-project-modes",
+    "from": 1714,
+    "text": "Start, continue, review, fixer.",
+    "duration": 3.696,
+    "endFrame": 1825
+  },
+  {
+    "name": "14-agent",
+    "from": 1834,
+    "text": "The agent page. Timeline, log, every action visible.",
+    "duration": 5.232,
+    "endFrame": 1991
+  },
+  {
+    "name": "15-files-search-memory",
+    "from": 2014,
+    "text": "Files, search and memory. The whole project, findable, remembered across sessions. Nothing buried, nothing forgotten, nothing re-explained.",
+    "duration": 11.28,
+    "endFrame": 2352
+  },
+  {
+    "name": "16-tasks-notes-reviews",
+    "from": 2374,
+    "text": "Tasks, notes and reviews keep the work honest. What is doing, what was decided, what still needs fixing.",
+    "duration": 8.16,
+    "endFrame": 2619
+  },
+  {
+    "name": "17-library-history-git-packs",
+    "from": 2734,
+    "text": "Library, history, Git and packs. Skills on tap, every change tracked, context bundled and ready to send. The full record of the project, always one click away.",
+    "duration": 12.24,
+    "endFrame": 3101
+  },
+  {
+    "name": "18-overview-settings",
+    "from": 3214,
+    "text": "Overview and settings. The whole Studio at a glance, tuned exactly how you work.",
+    "duration": 6.24,
+    "endFrame": 3401
+  },
+  {
+    "name": "19-remote-export",
+    "from": 3514,
+    "text": "Q R paired remote, offline on LAN. Export HTML, JSON, zip and history.",
+    "duration": 7.176,
+    "endFrame": 3729
+  },
+  {
+    "name": "20-bridge",
+    "from": 3754,
+    "text": "Bridge puts companion buttons inside web AI. No copy paste dance.",
+    "duration": 5.712,
+    "endFrame": 3925
+  },
+  {
+    "name": "21-mobile-terminals",
+    "from": 3964,
+    "text": "On Android, AiScan in Acode and Termux.",
+    "duration": 3.72,
+    "endFrame": 4076
+  },
+  {
+    "name": "22-mobile-studio",
+    "from": 4084,
+    "text": "The full Studio on your phone, page by page.",
+    "duration": 3.48,
+    "endFrame": 4188
+  },
+  {
+    "name": "23-mobile-bridge",
+    "from": 4294,
+    "text": "Bridge on mobile, inside Qwen web AI.",
+    "duration": 3.288,
+    "endFrame": 4393
+  },
+  {
+    "name": "24-proof",
+    "from": 4414,
+    "text": "Not a mockup. Built through AiScan itself.",
+    "duration": 4.2,
+    "endFrame": 4540
+  },
+  {
+    "name": "25-wall",
+    "from": 4564,
+    "text": "Everything in one file, zero pip dependencies.",
+    "duration": 3.96,
+    "endFrame": 4683
+  },
+  {
+    "name": "26-outro",
+    "from": 4714,
+    "text": "AiScan, by Omar Smart, founder of Amade Tech. Try it today.",
+    "duration": 4.752,
+    "endFrame": 4857
+  }
+]

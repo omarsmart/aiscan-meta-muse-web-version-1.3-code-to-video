@@ -8,10 +8,9 @@ import {
 } from "remotion";
 import { GitBranch, Play, Send, Sparkles, Zap } from "lucide-react";
 
-const FONT = "system-ui, -apple-system, 'Segoe UI', sans-serif";
+const FONT = "Inter, system-ui, -apple-system, 'Segoe UI', sans-serif";
 const MONO = "ui-monospace, 'SF Mono', Menlo, Consolas, monospace";
 const BG = "#090918";
-const RAISED = "#15152e";
 const TEXT = "#e8e8f4";
 const MUTED = "#c9c9dc";
 const ACCENT_STRONG = "#c9c2ff";
@@ -52,7 +51,7 @@ export const Outro: React.FC<any> = () => {
         overflow: "hidden",
         fontFamily: FONT,
         backgroundImage:
-          "radial-gradient(1000px 560px at 82% -12%, rgba(124,108,255,0.45), rgba(9,9,24,0) 62%), radial-gradient(900px 520px at 12% 112%, rgba(126,226,168,0.22), rgba(9,9,24,0) 60%)",
+          "radial-gradient(1250px 720px at 50% 42%, rgba(0,0,0,0) 52%, rgba(0,0,0,0.44) 100%), radial-gradient(1000px 560px at 82% -12%, rgba(124,108,255,0.50), rgba(9,9,24,0) 62%), radial-gradient(900px 520px at 12% 112%, rgba(126,226,168,0.24), rgba(9,9,24,0) 60%)",
       }}
     >
       <div
@@ -60,7 +59,7 @@ export const Outro: React.FC<any> = () => {
           position: "absolute",
           inset: 0,
           backgroundImage:
-            "linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px)",
+            "linear-gradient(rgba(255,255,255,0.022) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.022) 1px, transparent 1px)",
           backgroundSize: "72px 72px",
         }}
       />
@@ -107,8 +106,10 @@ export const Outro: React.FC<any> = () => {
             fontWeight: 800,
             letterSpacing: -3,
             lineHeight: 1,
-            color: TEXT,
-            textShadow: "0 0 70px rgba(124,108,255,0.55)",
+            backgroundImage: "linear-gradient(92deg, #ffffff 8%, #c9c2ff 56%, #9fd8c9 100%)",
+            WebkitBackgroundClip: "text",
+            color: "transparent",
+            filter: "drop-shadow(0 0 42px rgba(124,108,255,0.45))",
           }}
         >
           AiScan
@@ -168,8 +169,8 @@ export const Outro: React.FC<any> = () => {
                 boxSizing: "border-box",
                 overflow: "hidden",
                 padding: "22px 26px",
-                borderRadius: 24,
-                backgroundColor: RAISED,
+                borderRadius: 26,
+                backgroundImage: "linear-gradient(160deg, rgba(32,32,68,0.94), rgba(17,17,42,0.97))",
                 border: active
                   ? "1px solid rgba(126,226,168,0.85)"
                   : "1px solid rgba(124,108,255,0.55)",
@@ -221,10 +222,10 @@ export const Outro: React.FC<any> = () => {
           transform: `translateY(${(1 - creditIn) * 30}px)`,
         }}
       >
-        <div style={{ fontSize: 44, fontWeight: 800, color: TEXT }}>
-          Omar Smart
+        <div style={{ fontSize: 44, fontWeight: 800, letterSpacing: -0.5, color: TEXT }}>
+          AiScan built by Omar Smart
         </div>
-        <div style={{ marginTop: 6, fontSize: 28, color: MUTED }}>
+        <div style={{ marginTop: 8, fontSize: 26, letterSpacing: 1.5, color: MUTED }}>
           Founder of AmadeTech
         </div>
         <div
@@ -243,17 +244,18 @@ export const Outro: React.FC<any> = () => {
             display: "inline-flex",
             alignItems: "center",
             gap: 12,
-            padding: "14px 28px",
+            padding: "16px 32px",
             borderRadius: 999,
-            backgroundColor: RAISED,
-            border: "1px solid rgba(124,108,255,0.65)",
+            backgroundImage: "linear-gradient(120deg, rgba(38,34,92,0.96), rgba(21,21,46,0.96))",
+            border: "1px solid rgba(124,108,255,0.68)",
+            boxShadow: "0 26px 70px rgba(0,0,0,0.50), inset 0 1px 0 rgba(255,255,255,0.10)",
             color: TEXT,
-            fontSize: 26,
+            fontSize: 25,
             fontWeight: 650,
           }}
         >
           <Sparkles size={27} color={ACCENT_STRONG} />
-          Made with AiScan × Meta Muse 1.2, web version
+          Video Made with AiScan x Web version of Muse 1.3
         </div>
       </div>
       <AbsoluteFill

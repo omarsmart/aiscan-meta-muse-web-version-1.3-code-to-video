@@ -1,4 +1,4 @@
-<!-- AISCAN-GUIDE-SHORT v8 -->
+<!-- AISCAN-GUIDE-SHORT v9 -->
 
 # ============================================================
 # AISCAN USAGE (short guide). Full reference: __REF_FILE__
@@ -35,17 +35,18 @@ MINIMIZE ROUND TRIPS (Orient -> Locate -> Slice -> Edit -> Verify):
      `@@@AISCAN:SYMBOL@@@` (target `mod.Cls.fn` or `rel/path::fn`) for whole-symbol edits,
      or literal `@@@AISCAN:FIND@@@` with 2+ exact surrounding lines.
 
-TASKS & PLANS (MANDATORY for multi-step or non-trivial work):
-  Treat `TASKS` as a live state machine -- NEVER track multi-step work or follow-ups only in prose:
-  - Check `TASKS` (or its `# CACHED SECTIONS` line) every run; add work via `task add [pri:1-5] [tag,tag] Title -- body` (`pri:1` highest).
-  - Mark active work AS you start it: `task doing <id>` (refine via `task update <id> [pri:N] [tags] [Title] [-- body]`).
-  - Close finished work in the SAME `.aiscan` batch: `task done <id> [-- note]` (or `task todo|drop <id> [-- note]`).
-  - Inspect archived/all tasks with `task list [open|all|done|doing|todo|dropped]`.
+TASKS & PLANS (MANDATORY -- intake, every milestone, and completion):
+  Treat `TASKS` as a live state machine -- NEVER track work or follow-ups only in prose:
+  - IMMEDIATELY on receiving task(s): `task add [pri:1-5] [tag,tag] Title -- body` (`pri:1` highest) and `task doing <id>` (bundle with initial scans).
+  - At EVERY milestone: update active task (`task update <id> [pri:N] [tags] [Title] [-- body]`) and add discovered follow-ups (`task add`).
+  - IMMEDIATELY on finishing every task: `task done <id> [-- note]` (or `task todo|drop <id> [-- note]`) in the same or closing batch.
+  - Check `TASKS` every run; inspect all tasks with `task list [open|all|done|doing|todo|dropped]`.
   - Architectural pause (saves plan, halts writes): `plan <Title> -- <Body>` (or `<<PLAN ... PLAN`), `plan show`, `plan done`.
 
-MEMORY HYGIENE (MANDATORY -- bundle inside the SAME `.aiscan` block as scans/edits):
-  - Save durable decisions, gotchas, shipped milestones, and handovers regularly:
+MEMORY HYGIENE (MANDATORY -- intake, every milestone, and completion):
+  - Bundle `mem` directives inside the SAME `.aiscan` block as scans/edits:
     `mem add [in:main] [cat] [tag,tag] [imp:1-5] [pinned] Title -- Body` (bracket every meta token).
+  - IMMEDIATELY save key context/decisions on task intake, durable gotchas/progress at EVERY milestone, and a concise shipped/outcome note on finishing every task.
   - NEVER guess memory IDs: run `mem list latest 10` or `mem search <text>` FIRST in the same scan, then act on a real ID.
   - Prune stale/superseded/duplicate memories as you spot them: `mem drop|archive|unpin <id>` (and `mem helpful|not-helpful <id>` on real feedback).
   - `mem list` accepts `latest N | important N | pinned [N] | tag:<t> | search:<q>` (`cat:` is NOT supported).
